@@ -18,7 +18,8 @@ _**Website**_
 
 •	Promotional poster – teaser for the movie 
 
-## Brainstorming methods explored
+## _Brainstorming Methods Explored_
+
 _**Disney method (The Realists) –**_
 
 In the beginning of our research process, our group initially explored pre-existing products and ideas. We looked at user interactive products such as apps and games as well as various films and movies. After discussing our ideas, we decided on a mobile app promoting a movie. Once we had decided on a specific area, we explored various types of games such as online RPG’s, arcade, strategy, roll-playing, and video puzzle styled games.  We eventually decided on a more action and horror-based style game to fit the theme of our movie.
