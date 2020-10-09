@@ -8,9 +8,9 @@ Link to full Brainstorming Mind Map - The group’s initial idea(s) is highlight
 
 https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 
-Idea 1 – mobile app / website to promote a movie
-Mobile app and movie
-Gaming App (based on the animated movie) –The genre of the movie will be both action and horror. The style of movie we will create is a Japanese styled animated film (anime). The movie will be inspired from the horror/ sci-fi film: A quite Place but will explore the current pandemic Covid.
+_**Idea 1 – mobile app / website to promote a movie**_
+
+Mobile app and movie Gaming App (based on the animated movie) – The genre of the movie will be both action and horror. The style of movie we will create is a Japanese styled animated film (anime). The movie will be inspired from the horror/ sci-fi film: A quite Place but will explore the current pandemic Covid.
 
 _**Website**_
 
