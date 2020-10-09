@@ -6,7 +6,7 @@ _**Mind Map of initial ideas**_
 
 Link to full Brainstorming Mind Map - The group’s initial idea(s) is highlighted in green alongside our other product/ service ideas for the project.
 
-https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
+* https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 
 _**Idea 1 – mobile app / website to promote a movie**_
 
@@ -25,4 +25,4 @@ In the beginning of our research process, our group initially explored pre-exist
 
 _**Bootlegging technique –**_
 
- During the brainstorming process, our group generated several ideas based off subjects that were of collective enjoyment such as games, movies, designing and anime. Through our shared interests, we decided to brainstorm a product that incorporated each of our individual ideas which we could ultimately create for our project. Additionally, we took into consideration each group member’s strengths, weaknesses, and areas of expertise which we will utilise when producing the final project.
+During the brainstorming process, our group generated several ideas based off subjects that were of collective enjoyment such as games, movies, designing and anime. Through our shared interests, we decided to brainstorm a product that incorporated each of our individual ideas which we could ultimately create for our project. Additionally, we took into consideration each group member’s strengths, weaknesses, and areas of expertise which we will utilise when producing the final project.
