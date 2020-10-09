@@ -1,4 +1,4 @@
-## _**Digital Media Production project ideas**_
+## _**Digital Media Production Project Ideas**_
 
 The product/ service we are creating is an animated anime movie. The genre of the movie will be both action and horror based. To promote our product, we will be creating a mobile app with gameplay inspired from the movie and a website to promote both the film and app. The website will contain screenshots from the game, a promotional video trailer from the movie, and information regarding both products.
 
