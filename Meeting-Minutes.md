@@ -44,7 +44,7 @@
 > * Vanessa : Video Editing/Effects
 > * Vanessa: Recording/Directing Voice Acting (if any is required)
 
-**Next Meeting Friday 9th October **
+**Next Meeting Friday 9th October**
 
 _Before next meeting everyone is to research inspiration for trailer, consider if it is a serious or parody piece, consider and look into ethical implications on using Covid 19 as the monster_
 
