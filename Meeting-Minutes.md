@@ -16,4 +16,7 @@
 - Bring ideas together during next meeting.
 - When brain storming alone and bringing all the ideas together use techniques discussed during lecture.
 
-- Next Meeting Scheduled Sunday 3rd October 2020, 6pm, Microsoft Teams.
+- Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.
+
+
+# Meeting 2 - Sunday 4th October 2020
