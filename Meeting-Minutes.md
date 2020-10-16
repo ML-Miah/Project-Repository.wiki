@@ -1,8 +1,6 @@
-# Meeting
+# Meeting 1 - Friday 2nd October 2020, 10am, Microsoft Teams
 
-## Friday 2nd October 2020, 10am, Microsoft Teams
-
-### Attendees: Daisy, Mia & Vanessa
+## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Roles, Specialties & Interests
 A Group discussion took place in which roles were taken a deeper look in to. Along with what areas within each given role each person prefers/specializes in. To help create a base idea for the project we also had a discussion into each others interests within the digital media field.
@@ -85,33 +83,4 @@ _3. Each of us to take a role as either the realist and the spoiler/the critic._
 
 **Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
 
-
-# Meeting 2 - Sunday 4th October 2020
-
-- Ideas expanded further
-- Flow chart of ideas created and expanded.
-
-- Group consensus on the preferred idea due to our knowledge on the theme and skill sets: Anime Trailer, with app/website that holds a mini game and poster design.
-
-- Taking the horror genre and mixing it with current events. Possibly Covid 19 (Ethical Implications need to be considered - Futher discussion to be had in meeting 3).
-
-- Horror of a killer/threat that is invisible/hidden (Research into retro low budget horror movies where the threat wasn't visible to at least the audience).
-
-- Consideration of using a pre-existing horror movie/monster.
-
-- When it comes to material under copy write it is possible to use it as long as what is created under fair use/fair deal. **(Will insert definition of fair use later)**
-
-- Movie Trailer creation roles:
-> * Mia & Daisy : Base Storyboard
-> * Mia : Drawing
-> * Mia & Vanessa : Animation
-> * Daisy : Script
-> * Daisy : Sound Design/Music (Choosing Style and theme)
-> * Vanessa : Sound/Music mixing & implementation.
-> * Vanessa : Video Editing/Effects
-> * Vanessa: Recording/Directing Voice Acting (if any is required)
-
-**Next Meeting Friday 9th October**
-
-_Before next meeting everyone is to research inspiration for trailer, consider if it is a serious or parody piece, consider and look into ethical implications on using Covid 19 as the monster_
 
