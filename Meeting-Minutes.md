@@ -2,7 +2,7 @@
 
 ## Friday 2nd October 2020, 10am, Microsoft Teams
 
-## Attendees: Daisy, Mia & Vanessa
+### Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Roles, Specialties & Interests
 A Group discussion took place in which roles were taken a deeper look in to. Along with what areas within each given role each person prefers/specializes in. To help create a base idea for the project we also had a discussion into each others interests within the digital media field.
@@ -75,15 +75,11 @@ After these ideas where taken on board we then brainstormed another set of ideas
 >* Promotional Poster
 >* Collection of art for games, etc.
 
-### Item 4 - Before Next Meeting
+### Item 4 - Next Meeting
 
-Everyone to try to Disney Method. Starting off with everyone being the dreamers to start with.
-
-### Item 5 - Next Meeting Plans
-
-1. Move on to the next stage of the bootlegging technique of combining use/user ideas with technology/specific domain.
-1. Bring everyone ideas from the Disney Method together.
-1. Each of us to take a role as either the realist and the spoiler/the critic.
+_1. Move on to the next stage of the bootlegging technique of combining use/user ideas with technology/specific domain._
+_1. Bring everyone ideas from the Disney Method together._
+_1. Each of us to take a role as either the realist and the spoiler/the critic._
 
 **Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
 
