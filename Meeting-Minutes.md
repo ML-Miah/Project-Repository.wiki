@@ -224,10 +224,10 @@ A small RPG Survival game.
 > * Doki Doki Literature Club
 An interactive narrative game. More of a psychological horror. Gore heavy and unsettling imagery
 
-> *Corpse Party Series
+> * Corpse Party Series
 Another RPG style game, with player choice and multiple endings. Has a total of five games. Includes a four part mini series taking place in an alternate time line. Uses Japanese folklore for the story. Gore Heavy.
 
-> *Silent Hill Series
+> * Silent Hill Series
 Spanning over multiple games and movies which tie together. Each game plays on the player characters mental state (fears, depression, etc). A world that changes from normal and somewhat safe, to dark, deadly and scary. Ionic sound design and music. Games are also quite cinematic.
 
 
@@ -268,7 +268,7 @@ _2. Conceptual Model_
 
 ### Item 1 - Task List Management
 
-Group and task list board created on Freelo. Trailer Tasks (Listed in meeting 3) added to the board. More general tasks added to the board (Poster, Website/App and Games Task). Tasks split up into each person and their role, along with general tasks that everyone could do or needs to do. 
+Group and task list board created on Treelo. Trailer Tasks (Listed in meeting 3) added to the board. More general tasks added to the board (Poster, Website/App and Games Task). Tasks split up into each person and their role, along with general tasks that everyone could do or needs to do. 
 
 This will be further discussed, expanded and refined. Deadline dates will also need to be added.
 
