@@ -7,7 +7,7 @@
 1. Manipulation and Navigation
 2. Exploring and Browsing
 
-#Interface Paradigms
+# Interface Paradigms
 
 1. Graphical User Interfaces (GUIs)
 2. Multimedia
