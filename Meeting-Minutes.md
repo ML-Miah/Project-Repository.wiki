@@ -106,13 +106,13 @@ We have found there are multiple cross overs between the two different brainstor
 >* Game
 >* Trailer
 
-These points were chosen due to our groups overall knowledge, interests and skills. This will result in everyone having a good understand of the target user audience and the ability to create a good, workable product.
+These points were chosen due to our groups overall knowledge, interests and skills. This will result in everyone having a good understand of the target user audience and the ability to create a good, workable Artefact.
 
 Taking these key points will allow us to move into the realist and spoiler/critic stage of the Disney method to see which of these are actually feasible to accomplish. 
 
 ### Item 2 - Building on Idea & Disney Method - The Realist
 
-Moving onto the Realist stage we looked into the key words/points and started combining them together to create realistic ideas. After some discussion the idea for the overall product is:
+Moving onto the Realist stage we looked into the key words/points and started combining them together to create realistic ideas. After some discussion the idea for the overall Artefact is:
 >* Anime Movie Trailer
 >* Promotional Website/App for Movie
 >* Game based upon the movie
@@ -154,3 +154,57 @@ _2. Mini Trailer Design/Creation Roles to be assigned_
 _3. Present research on horror genre_
 
 **Next Meeting Friday 9th October 2020, 10am, Microsoft Teams**
+
+
+# Meeting 3 - Friday 9th October 2020, 10am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - GitHub Wiki Set Up
+
+GitHub Wiki was set up and required pages were created. Drafts of the first couple of meetings were added and the draft for the Artefact Concept And Vision was created. The full version of the Artefact and Concept page will be finalised and updated during the gaps between meetings. After each meeting the basic notes of the minutes will be added and then later updated and expanded to better reflect the meeting.
+
+### Item 2 - Mini Trailer Roles
+
+A discussion was had on each persons tasks and roles when it comes to the mini trailer. However these are subject to change.
+
+Daisy:
+> * Storyboard - Shot details & SFX/Music
+> * Script
+> * Sound Design/Music - Selecting style and theme
+
+Mia:
+> * Storyboard - Art
+> * Assets - Characters and Backgrounds
+> * Animation
+
+Vanessa:
+> * Animation Editing
+> * Assistance with Script formatting
+> * Video, SFX and Music Editing
+> * Recording Voice Acting (if any required)
+
+Quang:
+> * Video Editing
+> * Animation Editing
+
+
+### Item 3 - Horror Research
+
+The general research into the horror genre was pulled together and placed into a diagram.
+>INSERT LINK<
+
+Everyone will look into the games/movies in the diagram that they are unfamiliar with so that everyone has a base understanding on themes, style and mechanics. This will be important to do before the next meeting so that a fuller discussion on everyone's preferences can be had.
+
+
+### Item 4 - Next Meeting
+
+_1. Horror Research cont._
+
+_2. Group Work Style/Ethic Plan_
+
+**Next Meeting Sunday 11th October 2020, Microsoft Teams**
+
+
+
+
