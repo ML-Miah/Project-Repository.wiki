@@ -199,12 +199,63 @@ Everyone will look into the games/movies in the diagram that they are unfamiliar
 
 ### Item 4 - Next Meeting
 
-_1. Horror Research cont._
+_1. Horror Research cont - Sub-genre and Style._
 
 _2. Group Work Style/Ethic Plan_
 
 **Next Meeting Sunday 11th October 2020, Microsoft Teams**
 
 
+# Meeting 4 - Sunday 11th October 2020, 2pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Sub Genre & Style Research
+
+After taking a deeper look into the different horror sub genres and different styles the general group consensus was for the movie and game to definitely be 2D rather than using 3D models. This decision was come to because having the movie and game in the 2D Anime style (rather than 3D) would allow for a more flexible approach when it comes to design and implementation. As well as each member of the team having more experience working in 2D games and general art. 
+
+The disussion continued looking into the sub-genre of horror we wish to achive. Going with the Anime art style it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
+
+Narrowing down the items on the diagram (link in previous meetings mintues) we decided that before the next non-lecture based meeting we would all do research into the design, style, tropes and themes of these four games in particular.
+
+> *  Mad Father (insert ref?)
+A small RPG Survival game.
+
+> * Doki Doki Literature Club
+An interactive narrative game. More of a psychological horror. Gore heavy and unsettling imagery
+
+> *Corpse Party Series
+Another RPG style game, with player choice and multiple endings. Has a total of five games. Includes a four part mini series taking place in an alternate time line. Uses Japanese folklore for the story. Gore Heavy.
+
+> *Silent Hill Series
+Spanning over multiple games and movies which tie together. Each game plays on the player characters mental state (fears, depression, etc). A world that changes from normal and somewhat safe, to dark, deadly and scary. Ionic sound design and music. Games are also quite cinematic.
 
 
+### Item 2 - Group Work Style / Ethic Discussion
+
+There was a brief discussion on if there was a particular work style or ethic we wished to use when working as team. Rather than having a team leader we decided to lean more towards the Agile Method.
+
+Delivering little and often, making it possible to test frequently. 
+Delivering smaller but better Quality pieces of work rather than lots of lower quality pieces.
+Being flexible and adaptable to possible changes in the deliverable's and work environment.
+Self Organisation
+Open and honest with the team if help is needed
+Open and honest with the team if there is a reason as to why work can't/isn't done.
+
+There was also a discussion about the possibility of working as only a three man team. With this possibility in mind taking small realistic steps will be the way forward. Everyone is open to the idea of possibility some very small overlap in roles to help with the work load, and the possibility of having to down scale the idea to be more manageable.
+
+
+### Item 3 - Other Business
+
+A group google drive account was set up and shared to make it easier to share and edit other documents and files that can't necessarily be done through gitHub or other group management means.
+
+Twice a week meetings are agreed on working well so far. Fridays and Sundays are acceptable for everyone. Open to possible mid-week or early week meetings on top of the current meeting plan to ensure less time between each meeting. Mondays or Wednesdays would be ideal.
+
+
+### Item 4 - Next Meeting
+
+_1.Task List Management_
+
+_2. Interaction Modes and Interface Paradime_
+
+**Next Meeting Friday 16th October 2020, 10am, Microsoft Teams**
