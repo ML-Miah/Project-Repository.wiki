@@ -214,9 +214,9 @@ _2. Group Work Style/Ethic Plan_
 
 After taking a deeper look into the different horror sub genres and different styles the general group consensus was for the movie and game to definitely be 2D rather than using 3D models. This decision was come to because having the movie and game in the 2D Anime style (rather than 3D) would allow for a more flexible approach when it comes to design and implementation. As well as each member of the team having more experience working in 2D games and general art. 
 
-The disussion continued looking into the sub-genre of horror we wish to achive. Going with the Anime art style it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
+The discussion continued looking into the sub-genre of horror we wish to achieve. Going with the Anime art style it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
 
-Narrowing down the items on the diagram (link in previous meetings mintues) we decided that before the next non-lecture based meeting we would all do research into the design, style, tropes and themes of these four games in particular.
+Narrowing down the items on the diagram (link in previous meetings minutes) we decided that before the next non-lecture based meeting we would all do research into the design, style, tropes and themes of these four games in particular.
 
 > *  Mad Father (insert ref?)
 A small RPG Survival game.
@@ -256,6 +256,47 @@ Twice a week meetings are agreed on working well so far. Fridays and Sundays are
 
 _1.Task List Management_
 
-_2. Interaction Modes and Interface Paradime_
+_2. Conceptual Model_
 
 **Next Meeting Friday 16th October 2020, 10am, Microsoft Teams**
+
+
+
+# Meeting 5 - Friday 16th October 2020, 10am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Task List Management
+
+Group and task list board created on Freelo. Trailer Tasks (Listed in meeting 3) added to the board. More general tasks added to the board (Poster, Website/App and Games Task). Tasks split up into each person and their role, along with general tasks that everyone could do or needs to do. 
+
+This will be further discussed, expanded and refined. Deadline dates will also need to be added.
+
+The possibility of scaling down to just having a website with the trailer, poster and game on rather than having a website and an app due was addressed. We were heavily encouraged to do so, especially with there being a real possibility that we might be becoming a three person team.
+
+### Item 2 - Conceptual Model
+
+For the conceptual model interaction modes and interface paradigms where discussed today. When it comes to the key parts of the Artefact that we are creating we concluded that we would be using a hybrid of interaction modes.
+
+* Manipulation/Navigation:
+> * Game
+> * Website
+
+* Exploring/Browsing
+>* Website
+>* Trailer
+>* Poster
+
+
+Next was the interface paradigms. With our in mind Artefact the two Interface Paradigms that we plan to use are Graphical User Interface & Multimedia. The base idea of having a website with a game and trailer in-bedding within automatically makes the project multimedia where graphical user interfaces will be needed to function
+
+
+### Item 3 - Next Meeting
+
+_1. Discussion & Decision on base style/sub-genre of game/movie_
+
+_2. Discussion on base pages on website_
+
+_3. Expansion on task list & management_
+
+**Next Meeting Sunday 18th October 2020, 6pm, Microsoft Teams**
