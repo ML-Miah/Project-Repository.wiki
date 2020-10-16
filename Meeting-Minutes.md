@@ -78,7 +78,9 @@ After these ideas where taken on board we then brainstormed another set of ideas
 ### Item 4 - Next Meeting
 
 _1. Move on to the next stage of the bootlegging technique of combining use/user ideas with technology/specific domain._
+
 _2. Bring everyone ideas from the Disney Method together._
+
 _3. Each of us to take a role as either the realist and the spoiler/the critic._
 
 **Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
