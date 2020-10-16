@@ -84,3 +84,73 @@ _3. Each of us to take a role as either the realist and the spoiler/the critic._
 **Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
 
 
+# Meeting 2 - Sunday 4th October 2020, 6pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Combine Ideas from Bootlegging Technique & Disney Method - Dreamer Stage
+
+The previous ideas that were discussed during the bootlegging technique were combined together into workable ideas and sections. A flow chart of these ideas were created to have more of visual view for everyone.
+>PUT LINK HERE<
+
+After this was done the ideas from the dreamer stage of the Disney Method were all put together into another flow chart (again so everyone could have a visual view)
+
+>PUT LINK HERE<
+
+We have found there are multiple cross overs between the two different brainstorming techniques. Looking into these cross overs we found the generally preferred key words/points were:
+>* Anime
+>* Movie
+>* Website
+>* App
+>* Promotional
+>* Game
+>* Trailer
+
+These points were chosen due to our groups overall knowledge, interests and skills. This will result in everyone having a good understand of the target user audience and the ability to create a good, workable product.
+
+Taking these key points will allow us to move into the realist and spoiler/critic stage of the Disney method to see which of these are actually feasible to accomplish. 
+
+### Item 2 - Building on Idea & Disney Method - The Realist
+
+Moving onto the Realist stage we looked into the key words/points and started combining them together to create realistic ideas. After some discussion the idea for the overall product is:
+>* Anime Movie Trailer
+>* Promotional Website/App for Movie
+>* Game based upon the movie
+
+During this stage there was also a discussion on the theme of the "movie". On the Dreamer flow chart there is a list of genres, after some discussion on what genres and themes everyone is familiar and interested in. The final choice was Horror.
+
+This time rather than going with something everyone has familiarity in, the group went with a genre that will require everyone to do more research.
+
+There was also discussion on what the horror would be based around. We considered looking into current events that could be used:
+
+>* Global Warming
+>* War
+>* Covid-19
+>* Dystopia?
+
+Along with his a discussion of using/basing the "movie" on a pre-existing horror media piece. This could possibly be done as long as what is created comes under fair use/fair deal **(Will insert definition later)**. However that could still come back to bite us.
+
+### Item 3 - Disney Method Spoiler/Critic
+
+Moving on the Spoiler/Critic stage we had a serious discussion on the ethical implications of creating a horror film/game based around current events. In part because they are still on-going and a very raw subject. It would be very easily to create something that would be offensive and hurtful. However with Covid-19 in mind, the idea of having a monster that is not seen or visible is an interesting idea.
+
+When it comes to the general idea of a movie trailer, creating and animating a full 2-3 minute trailer along with a full game and promotional website/app will probably not be feasible. Scaling it down would be best. To do this the trailer should be no more than one minute, the game should be no longer than 5-10 minutes of game play, and the website/app should be simple and not over filled.
+
+Assets created should be re-used where possible. Examples:
+> * Sprites from game should be used as promotion on the website/app.
+> * Animation/Screen shots from the trailer to used as posters
+> * Music & Sound created/used - Every media type.
+> * Pre-Production storyboards, character designs, etc to be used as promotion on the website/app. 
+
+More research is needed into the horror genre (games, anime and movies) before any final decisions can be made on what style of horror.
+
+
+### Item 4 - Next Meeting
+
+_1. Set up GitHub Wiki Page_
+
+_2. Mini Trailer Design/Creation Roles to be assigned_
+
+_3. Present research on horror genre_
+
+**Next Meeting Friday 9th October 2020, 10am, Microsoft Teams**
