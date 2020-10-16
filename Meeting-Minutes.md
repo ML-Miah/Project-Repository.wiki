@@ -77,13 +77,13 @@ After these ideas where taken on board we then brainstormed another set of ideas
 
 ### Item 4 - Before Next Meeting
 
-- Everyone to try to Disney Method. Starting off with everyone being the dreamers to start with.
+Everyone to try to Disney Method. Starting off with everyone being the dreamers to start with.
 
 ### Item 5 - Next Meeting Plans
 
-- Move on to the next stage of the bootlegging technique of combining use/user ideas with technology/specific domain.
-- Bring everyone ideas from the Disney Method together.
-- Each of us to take a role as either the realist and the spoiler/the critic.
+1. Move on to the next stage of the bootlegging technique of combining use/user ideas with technology/specific domain.
+1. Bring everyone ideas from the Disney Method together.
+1. Each of us to take a role as either the realist and the spoiler/the critic.
 
 **Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
 
