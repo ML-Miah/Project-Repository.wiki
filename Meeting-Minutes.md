@@ -299,4 +299,32 @@ _2. Discussion on base pages on website_
 
 _3. Expansion on task list & management_
 
-**Next Meeting Sunday 18th October 2020, 6pm, Microsoft Teams**
+**Next Meeting Sunday 18th October 2020, 8pm, Microsoft Teams**
+
+
+# Meeting 6 - Sunday 18th October 2020, 8am, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa & Quang
+
+### Item 1 - Style/Sub-genre 
+
+The group had a discussion on different styles and sub genres of horror, and different styles game play. The overall consensus was that the games style will be an 2D Survival/Puzzle game, taking heavy inspiration from the game series Corpse Party. As for the sub genre of the movie trailer (which the game will be based around) a zombie genre was suggested, and the group agreed to more research into this sub genre in particular. 
+
+### Item 2 - Website Pages
+
+To get an idea of look of the website, the group discussed what pages on the website would be necessary and what other ideas could be implemented if time allows. The four pages which are a must have are home, trailer, game and about. The about page will include the poster and other art work promoting the movie. Pages that the group would like to have, but will only implement if there is time for it are; a shop and possibly the ability to create a personal profile.
+
+### Item 3 - Task List & Management
+
+Quang shared what his skills are the group discussed the best possible tasks for his roles. His skills include coding (for games and websites), video editing, some sound editing and implementing animation in Adobe After Effects. 
+
+Since the development of an App has been dropped from the Artefact, Quang will need new tasks to do and the Treelo task management page will need to be updated to reflect this. This will be done in the coming week by Vanessa.
+
+### Item 4 - Next Meeting
+
+_1. Before the next meeting everyone is do research further into the zombie genre of horror_
+
+_2. MoSCoW list created_
+
+**Next Meeting Friday 23rd October 2020, 10am, Microsoft Teams**
+
