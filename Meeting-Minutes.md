@@ -97,7 +97,7 @@ https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
 After this was done the ideas from the dreamer stage of the Disney Method were all put together into another flow chart (again so everyone could have a visual view)
 
->PUT LINK HERE<
+https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 
 We have found there are multiple cross overs between the two different brainstorming techniques. Looking into these cross overs we found the generally preferred key words/points were:
 >* Anime
