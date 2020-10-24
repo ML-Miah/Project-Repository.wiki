@@ -69,6 +69,7 @@ After these ideas where taken on board we then brainstormed another set of ideas
 
 4: Art/E-Book
 >* Manga
+>* Comics
 >* Children's Book
 >* Promotional Poster
 >* Collection of art for games, etc.
@@ -92,7 +93,7 @@ _3. Each of us to take a role as either the realist and the spoiler/the critic._
 
 The previous ideas that were discussed during the bootlegging technique were combined together into workable ideas and sections. A flow chart of these ideas were created to have more of visual view for everyone.
 
-![](https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp)
+https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
 After this was done the ideas from the dreamer stage of the Disney Method were all put together into another flow chart (again so everyone could have a visual view)
 
