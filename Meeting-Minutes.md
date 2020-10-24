@@ -328,3 +328,29 @@ _2. MoSCoW list created_
 
 **Next Meeting Friday 23rd October 2020, 10am, Microsoft Teams**
 
+
+# Meeting 7 - Friday 23rd October 2020, 10am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - MoSCow List
+
+During this meeting the main focus was on starting the MoSCow list. Putting all of our Functional and Non-Functional requirements on to one form and labeling each part with how vital they are to complete in this project. The list was not completed during this meeting, so over the next couple of days everyone in the group will be thinking about what functional and non-functional requirements the Artefact will (or we would at least like) it to have. Everyone will bring their ideas together during the next meetings and the MoSCoW list will be mostly finished. 
+
+The list will also need maintaining and updating as the project develops. Everyone has agree to all chip in on keeping the list as up to date as possible and informing the group when they have updated it.
+
+### Item 2 - Other Business
+
+A discussion was had on a key part of the Artefact, the movie trailer. The discussion was about possibly changing the Animated movie trailer, to a trailer for the game. Vanessa brought it to attention when Mia mentioned drawing the animation frame by frame, which would result in Mia alone needing to draw several hundred frames on her own, while also making assets for the game, website and any other projects she would be working on at the time of development. 
+
+Having a animated movie trailer was then deemed un-realistic by the group overall, and agreed it would be putting far to much pressure and work onto Mia as the solo Artist of the group. 
+
+The group decided switch from an Animated movie trailer, to a trailer for the game. The small game on the website will be a demo of the full game the trailer adversities.  
+
+### Item 3 - Next Meeting
+
+_1. Finish Up the MoSCoW List_
+
+_2. Finish the overall list of tasks for each person/role within the group_
+
+**Next Meeting Sunday 25th October 2020, 6pm, Microsoft Teams**
