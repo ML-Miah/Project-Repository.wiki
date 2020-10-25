@@ -1,29 +1,107 @@
-## _**Digital Media Production Project Ideas**_
+# Brainstorming
 
-The product/ service we are creating is an animated anime movie. The genre of the movie will be both action and horror based. To promote our product, we will be creating a mobile app with gameplay inspired from the movie and a website to promote both the film and app. The website will contain screenshots from the game, a promotional video trailer from the movie, and information regarding both products.
+When it came to brainstorming for an initial idea the group decided to use a combination of two different brainstorming techniques. This was done to generate the a lot of different ideas quite quickly. Combining two different techniques together would also allow the group to look at each brainstorming session and see which themes, technology, domains, etc were reoccurring. This would help narrow down which ideas and thoughts were most prevalent and which the group seemed to be leaning more towards for the initial idea of the Artefact.
 
-_**Mind Map of initial ideas**_
+## Bootlegging Technique 
 
-Link to full Brainstorming Mind Map - The group’s initial idea(s) is highlighted in green alongside our other product/ service ideas for the project.
+The first technique used was the Bootlegging technique. This is a technique where participants create a number of ideas that are then randomly combined together. The first set of ideas are based around uses and users, the second set reflects technology and/or specific domains that are relevant to the project at hand.
 
-* https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
+The group used keywords to help identify different areas of uses, users, technology and domains to help with initial prompts for ideas and discussion. As well as using our own personal interests and knowledge to help get the ideas flowing.
 
-_**Idea 1 – mobile app / website to promote a movie**_
+The following is a list of basic ideas surrounding uses and users:
+1: Searching:
+>* Dating
+>* Shoppers
+>* Promotional
+>* Comparison (Combines with dating and shoppers)
 
-Mobile app and movie Gaming App (based on the animated movie) – The genre of the movie will be both action and horror. The style of movie we will create is a Japanese styled animated film (anime). The movie will be inspired from the horror/ sci-fi film: A quite Place but will explore the current pandemic Covid.
+2: Educational:
+>* Toddlers
+>* Parents
+>* Teachers
+>* Tools to help disabled students
+>* Students who have to distance learn
+>* Someone wanting to learn how to do something
 
-_**Website**_
+3: Entertainment:
+>* TV/Film Buffs
+>* Theatre/Theatre goers
+>* Cosplayers 
+>* LARPers
+>* D&D Players.
+>* Games/Gamers
+>* Game Developers
 
-•	Gameplay screenshots from the app as well as a demo from the promotional mobile app.
+4: Activists
+>* Black Lives Matter
+>* LGBTQ+
+>* Feminism
+>* Veganism
 
-•	Promotional poster – teaser for the movie 
+Once this set of ideas where complete the group moved on to brainstorming ideas around technology and specific domains:
 
-## _Brainstorming Methods Explored_
+1: Website/App:
+>* Shopping
+>* Dating
+>* Comparison
+>* Promotional
+>* Portfolio Presentation
+>* Informational
 
-_**Disney method (The Realists) –**_
+2: Interactive 3D Models:
+>* Titanic
+>* Walk through history
 
-In the beginning of our research process, our group initially explored pre-existing products and ideas. We looked at user interactive products such as apps and games as well as various films and movies. After discussing our ideas, we decided on a mobile app promoting a movie. Once we had decided on a specific area, we explored various types of games such as online RPG’s, arcade, strategy, roll-playing, and video puzzle styled games.  We eventually decided on a more action and horror-based style game to fit the theme of our movie.
+3: Video
+>* Movie Trailer
+>* Discussion on something Educational - Animated/Interactive
+>* Cartoon Mini Series
+>* Anime Series
+>* Youtube style how to's/Vlogs/Life Hacks
 
-_**Bootlegging technique –**_
+4: Art/E-Book
+>* Manga
+>* Comics
+>* Children's Book
+>* Promotional Poster
+>* Collection of art for games, etc.
 
-During the brainstorming process, our group generated several ideas based off subjects that were of collective enjoyment such as games, movies, designing and anime. Through our shared interests, we decided to brainstorm a product that incorporated each of our individual ideas which we could ultimately create for our project. Additionally, we took into consideration each group member’s strengths, weaknesses, and areas of expertise which we will utilise when producing the final project.
+For a more clear view of the ideas brought together through the brainstorming session a mind map was created and is linked below.
+
+https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
+
+> INSERT SOMETHING ABOUT THE IDEAS BEING RANDOMLY COMBINED?<
+
+## The Disney Method
+
+The second brainstorming session used the Disney Method. In the Disney method there are three different roles which can be individuals taking on a different role or the group together goes step by step through each role. These three roles are the dreamer; who comes up with lots of different ideas, being creative as possible, where nothing is strange or off limits. The realist who take another look at the ideas and works them into something more practical. Finally there is the spoiler/critic who will go through the ideas, bullet proofing them and will scrutinize the ideas as to whether they are feasible or not.
+
+Vanessa began as the dreamer, writing down any idea they could think of, going down many different avenues of ideas, regardless of practicality. As well as putting down anything that might of inspired the idea or something within the same field that already existed that the group could base the Artefact on. 
+
+After this stage, the group together looked at which key words and points also appeared in the bootlegging technique. When looking at which ideas crossed over from each of the brainstorming methods, the group took into consideration each persons knowledge, interests and skills. These needed to be taken into consideration so that everyone within the group is confident in their role when producing the artefact for the project. The keywords/ideas that were selected and crossed over are:
+> * Anime
+> * Movie
+> * Website
+> * App
+> * Promotional
+> * Game
+> * Trailer
+
+Once these points were selected the group moved on the the realist stage, to fine tune these ideas into something workable and piratical.
+
+Mia was the realist, taking the initial ideas and themes and working them into something more manageable and piratical. Taking a deep look into the themes that were suggests during the dreamer stage, and thinking about which would be best suited to the potential artefact being created. The key ideas that were taken and reworked were: A movie/TV show (Anime Horror theme), Promotional Poster on a website/app and a game on the website and app as well.
+
+Daisy then took on the role of the spoiler. When looking at these ideas further it was clear there was no realistic way the group could produce a full movie movie or TV show in the time span given for the project so it was changed into a trailer lasting 30 seconds to 1 minute. The promotional poster on a website and app was viewed a feasible, given that artwork created for this would be able to reused to some degree in the game. As for the game it was decided that creating a full game, would not be feasible for this project so instead was turned into a game demo lasting roughly five minutes.
+
+This is a mindmap of the Disney method process, showing all dreamer ideas with the realist and spoiler choices highlighted in green.
+
+https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
+
+After this initial brainstorming session was over a couple of weeks later the group came back to it, to further discuss the practicality of the ideas. This time all taking the role of the spoiler/critic. After some discussion group come to the conclusion that creating a fully animated trailer, even one that is short than most conventional trailers was not piratical. Within only one artist within the group, it would create an impossible work load. The group decided that there will still be trailer, but not for a movie, a trailer for a full game. This will create a more even work loads between the artist, designer and developers. The game itself will still be using the horror theme and anime art style that was originally planned. 
+
+The group also had to discuss the possibility in dropping the app part of the artefact due to potential time constraints. The group decided this would be for the best. Removing the app integration would allow for more time and work to go into the website, game and trailer which are the key three elements of the artefact being created. 
+
+
+# Conceptual Design
+
+
