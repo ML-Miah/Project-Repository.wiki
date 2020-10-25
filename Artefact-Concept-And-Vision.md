@@ -108,4 +108,20 @@ The group discussed the possibility of using current events and linking them int
 
 # Conceptual Design
 
+The product/service that is going to be created is a website, that is designed to promote a Game. The website will host a small demo of the game in question, along with a trailer for the full game, information about the game using text and images, a poster and other artwork work promoting the game and if time allows there will be a store selling merchandise feature artwork and designs used within the game and other promotional material. The style of the game will be a 2D RPG survival horror with puzzle elements. The genre being used is horror, specifically using zombie horror as the key inspiration. The art style used through the artefact will be Japanese animation (commonly referred to as anime).
+
+## Interactive Modes – Users actions when interacting with the systems
+The artefact will use a hybrid between manipulation/navigation and exploring/browsing. 
+The website will rely on the mixture of the two interaction modes as the user will be required to navigate through the website, while exploring all the different website pages and browsing through what the website will have to offer. The user will have full control when it comes to navigating the website, with the website giving immediate feedback and having a clear layout that will make it clear to the user what will happen when the user clicks on the different UI buttons/links. 
+The demo game will have the user manipulate the game through it’s game play, while navigating through the game to complete it. The game will need the user to explore through all the different part of the game to complete it. The game will use traditional controls that are commonly seen within this field of media. There will be elements similar to things within the physical world, which will make it clear to the user how to manipulate and navigate the game and the game world.
+
+## Interface Paradigms – Interaction design
+
+A hybrid between two interface paradigms will also be used. These two-interface paradigm are graphical user interfaces (commonly known as GUI) and multimedia.
+
+Through out the website GUIs will be present. There will be icons/buttons for the user to navigate through the website along with menus. Through out the website there will be a darker colour theme to fit in with the horror theme. Sound could potentially be included throughout the website to help the user feel and experience the theme the artefact is based upon.  The game demo will also require its own GUI’s for menus, text box and potential inventory (if inventory is implemented into the game).
+
+Multimedia will also be used on the website. Within the website there will be a game demo that the user will be able to play, a trailer for the full game and throughout the website there will be art/screen shots promoting the game, with the possibility of having these images as downloadable. If time allows the website will also include a store where the user will be able to purchase merchandise. 
+
+
 
