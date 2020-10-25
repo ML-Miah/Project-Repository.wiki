@@ -76,7 +76,7 @@ https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
 The second brainstorming session used the Disney Method. In the Disney method there are three different roles which can be individuals taking on a different role or the group together goes step by step through each role. These three roles are the dreamer; who comes up with lots of different ideas, being creative as possible, where nothing is strange or off limits. The realist who take another look at the ideas and works them into something more practical. Finally there is the spoiler/critic who will go through the ideas, bullet proofing them and will scrutinize the ideas as to whether they are feasible or not.
 
-Vanessa began as the dreamer, writing down any idea they could think of, going down many different avenues of ideas, regardless of practicality. As well as putting down anything that might of inspired the idea or something within the same field that already existed that the group could base the Artefact on. 
+Vanessa began as the dreamer, writing down any idea they could think of, going down many different avenues of ideas, regardless of practicality. As well as putting down anything that might of inspired the idea or something within the same field that already existed that the group could base the Artefact on.
 
 After this stage, the group together looked at which key words and points also appeared in the bootlegging technique. When looking at which ideas crossed over from each of the brainstorming methods, the group took into consideration each persons knowledge, interests and skills. These needed to be taken into consideration so that everyone within the group is confident in their role when producing the artefact for the project. The keywords/ideas that were selected and crossed over are:
 > * Anime
@@ -100,6 +100,10 @@ https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 After this initial brainstorming session was over a couple of weeks later the group came back to it, to further discuss the practicality of the ideas. This time all taking the role of the spoiler/critic. After some discussion group come to the conclusion that creating a fully animated trailer, even one that is short than most conventional trailers was not piratical. Within only one artist within the group, it would create an impossible work load. The group decided that there will still be trailer, but not for a movie, a trailer for a full game. This will create a more even work loads between the artist, designer and developers. The game itself will still be using the horror theme and anime art style that was originally planned. 
 
 The group also had to discuss the possibility in dropping the app part of the artefact due to potential time constraints. The group decided this would be for the best. Removing the app integration would allow for more time and work to go into the website, game and trailer which are the key three elements of the artefact being created. 
+
+## Brainstorming themes
+
+The group discussed the possibility of using current events and linking them into the horror theme. The four main areas that were considered were global warming, war, covid 19 and dystopian futures. However the ethical implications had to be considered and directly using an event currently taking place would be risky and could easy offend, upset or cause at the very least emotional harm to someone. Taking this into consideration we used these events to look into existing media using such things. When thinking of a virus plaguing humanity The Last of Us (>INSERT REFERENCE<) was researching into. The horror element within this game uses Zombies. Like many zombie themed media, the zombies are created from the virus taking control of a person. This concluded with the group deciding to use zombies as the horror element of the game.
 
 
 # Conceptual Design
