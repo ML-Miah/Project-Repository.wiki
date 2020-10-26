@@ -7,7 +7,7 @@ A Group discussion took place in which roles were taken a deeper look in to. Alo
 
 > * Mia (Artist): Anime/Manga Style Artwork
 > * Daisy (Designer): Previous Experience with Video Production (Creation, Storyboards, Scripts), along with web coding and website design
-> * Vanessa (Developer): Game Coding (C#), Video and Sound recording/editing, previous experiences working with scripts and promotional work for theater and film.
+> * Vanessa (Developer): Game Coding (C#), Video and Sound recording/editing, previous experiences working with scripts and promotional work for theatre and film.
 
 ### Item 2 - Brain Storming
 
@@ -65,7 +65,7 @@ After these ideas where taken on board we then brainstormed another set of ideas
 >* Discussion on something Educational - Animated/Interactive
 >* Cartoon Mini Series
 >* Anime Series
->* Youtube style how to's/Vlogs/Life Hacks
+>* YouTube style how to's/Vlogs/Life Hacks
 
 4: Art/E-Book
 >* Manga
@@ -249,7 +249,7 @@ There was also a discussion about the possibility of working as only a three man
 
 ### Item 3 - Other Business
 
-A group google drive account was set up and shared to make it easier to share and edit other documents and files that can't necessarily be done through gitHub or other group management means.
+A group google drive account was set up and shared to make it easier to share and edit other documents and files that can't necessarily be done through GitHub or other group management means.
 
 Twice a week meetings are agreed on working well so far. Fridays and Sundays are acceptable for everyone. Open to possible mid-week or early week meetings on top of the current meeting plan to ensure less time between each meeting. Mondays or Wednesdays would be ideal.
 
@@ -270,7 +270,7 @@ _2. Conceptual Model_
 
 ### Item 1 - Task List Management
 
-Group and task list board created on Treelo. Trailer Tasks (Listed in meeting 3) added to the board. More general tasks added to the board (Poster, Website/App and Games Task). Tasks split up into each person and their role, along with general tasks that everyone could do or needs to do. 
+Group and task list board created on Trello. Trailer Tasks (Listed in meeting 3) added to the board. More general tasks added to the board (Poster, Website/App and Games Task). Tasks split up into each person and their role, along with general tasks that everyone could do or needs to do. 
 
 This will be further discussed, expanded and refined. Deadline dates will also need to be added.
 
@@ -337,7 +337,7 @@ _2. MoSCoW list created_
 
 ### Item 1 - MoSCow List
 
-During this meeting the main focus was on starting the MoSCow list. Putting all of our Functional and Non-Functional requirements on to one form and labeling each part with how vital they are to complete in this project. The list was not completed during this meeting, so over the next couple of days everyone in the group will be thinking about what functional and non-functional requirements the Artefact will (or we would at least like) it to have. Everyone will bring their ideas together during the next meetings and the MoSCoW list will be mostly finished. 
+During this meeting the main focus was on starting the MoSCow list. Putting all of our Functional and Non-Functional requirements on to one form and labelling each part with how vital they are to complete in this project. The list was not completed during this meeting, so over the next couple of days everyone in the group will be thinking about what functional and non-functional requirements the Artefact will (or we would at least like) it to have. Everyone will bring their ideas together during the next meetings and the MoSCoW list will be mostly finished. 
 
 The list will also need maintaining and updating as the project develops. Everyone has agree to all chip in on keeping the list as up to date as possible and informing the group when they have updated it.
 
