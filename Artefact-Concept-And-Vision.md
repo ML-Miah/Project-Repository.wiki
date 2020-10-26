@@ -89,11 +89,11 @@ After this stage, the group together looked at which key words and points also a
 
 Once these points were selected the group moved on the the realist stage, to fine tune these ideas into something workable and piratical.
 
-Mia was the realist, taking the initial ideas and themes and working them into something more manageable and piratical. Taking a deep look into the themes that were suggests during the dreamer stage, and thinking about which would be best suited to the potential artefact being created. The key ideas that were taken and reworked were: A movie/TV show (Anime Horror theme), Promotional Poster on a website/app and a game on the website and app as well.
+Mia was the realist, taking the initial ideas and themes and working them into something more manageable and piratical. Taking a deep look into the themes that were suggested during the dreamer stage, and thinking about which would be best suited to the potential artefact being created. The key ideas that were taken and reworked were: A movie/TV show (Anime Horror theme), Promotional Poster on a website/app and a game on the website and app as well.
 
 Daisy then took on the role of the spoiler. When looking at these ideas further it was clear there was no realistic way the group could produce a full movie movie or TV show in the time span given for the project so it was changed into a trailer lasting 30 seconds to 1 minute. The promotional poster on a website and app was viewed a feasible, given that artwork created for this would be able to reused to some degree in the game. As for the game it was decided that creating a full game, would not be feasible for this project so instead was turned into a game demo lasting roughly five minutes.
 
-This is a mindmap of the Disney method process, showing all dreamer ideas with the realist and spoiler choices highlighted in green.
+This is a mind map of the Disney method process, showing all dreamer ideas with the realist and spoiler choices highlighted in green.
 
 https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 
@@ -103,7 +103,7 @@ The group also had to discuss the possibility in dropping the app part of the ar
 
 ## Brainstorming themes
 
-The group discussed the possibility of using current events and linking them into the horror theme. The four main areas that were considered were global warming, war, covid 19 and dystopian futures. However the ethical implications had to be considered and directly using an event currently taking place would be risky and could easy offend, upset or cause at the very least emotional harm to someone. Taking this into consideration we used these events to look into existing media using such things. When thinking of a virus plaguing humanity The Last of Us (>INSERT REFERENCE<) was researching into. The horror element within this game uses Zombies. Like many zombie themed media, the zombies are created from the virus taking control of a person. This concluded with the group deciding to use zombies as the horror element of the game.
+The group discussed the possibility of using current events and linking them into the horror theme. The four main areas that were considered were global warming, war, covid 19 and dystopian futures. However the ethical implications had to be considered and directly using an event currently taking place would be risky and could easy offend, upset or cause at the very least emotional harm to someone. Taking this into consideration we used these events to look into existing media using such things. When thinking of a virus plaguing humanity The Last of Us (>INSERT REFERENCE<) was researched into. The horror element within this game uses Zombies. Like many zombie themed media, the zombies are created from the virus taking control of a person. This resulted in the group deciding to use zombies as the horror element of the game.
 
 
 # Conceptual Design
@@ -112,8 +112,9 @@ The product/service that is going to be created is a website, that is designed t
 
 ## Interactive Modes – Users actions when interacting with the systems
 The artefact will use a hybrid between manipulation/navigation and exploring/browsing. 
-The website will rely on the mixture of the two interaction modes as the user will be required to navigate through the website, while exploring all the different website pages and browsing through what the website will have to offer. The user will have full control when it comes to navigating the website, with the website giving immediate feedback and having a clear layout that will make it clear to the user what will happen when the user clicks on the different UI buttons/links. 
-The demo game will have the user manipulate the game through it’s game play, while navigating through the game to complete it. The game will need the user to explore through all the different part of the game to complete it. The game will use traditional controls that are commonly seen within this field of media. There will be elements similar to things within the physical world, which will make it clear to the user how to manipulate and navigate the game and the game world.
+The website will rely on the mixture of the two interaction modes as the user will be required to navigate through the website, while exploring all the different website pages and browsing through what the website will have to offer. The user will have full control when it comes to navigating the website, with the website giving immediate feedback and having a clear layout that will make it clear to the user what will happen when the user clicks on the different UI buttons/links.
+ 
+The demo version of the game will enable the user to manipulate the game through it’s gameplay, while navigating through the game to complete it. The game will need the user to explore through all the different part of the game to complete it. The game will use traditional controls that are commonly seen within this field of media. There will be elements similar to things within the physical world, which will make it clear to the user how to manipulate and navigate the game and the game world.
 
 ## Interface Paradigms – Interaction design
 
