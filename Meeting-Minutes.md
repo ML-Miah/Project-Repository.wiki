@@ -367,6 +367,10 @@ The group brought together all the individual thoughts and ideas, and complied t
 
 Daisy and Mia checked through Vanessa's edited version of the Artefact Concept And Vision.
 
+The group discussed and agreed that it would be better beneficial to hold meeting mid week (Tuesday or Wednesday), rather than Sundays or Mondays to allow more time between the Friday meeting and next. This will allow for more work/research to be done in-between the two meetings.
+
 ### Item 3 - Next Meeting
 
 _1. Complete Research into websites that host game demos and/or promote a game_
+
+**Next Meeting Friday 30th October 2020, 10am, Microsoft Teams**
