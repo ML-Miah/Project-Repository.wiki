@@ -353,6 +353,20 @@ The group decided switch from an Animated movie trailer, to a trailer for the ga
 
 _1. Finish Up the MoSCoW List_
 
-_2. Finish the overall list of tasks for each person/role within the group_
+**Next Meeting Monday 26th October 2020, 6pm, Microsoft Teams**
 
-**Next Meeting Sunday 25th October 2020, 6pm, Microsoft Teams**
+# Meeting 8 - Monday 26th October 2020, 6pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - MoSCoW List
+
+The group brought together all the individual thoughts and ideas, and complied them onto the single MoSCoW document. This document has been placed within the groups google doc drive, for everyone to access and edit until it is completed and ready to be placed onto the wiki. On Friday 30th October the group will present the list and receive feedback to make sure the information on it is correct and presented well.
+
+### Item 2 - Other Business
+
+Daisy and Mia checked through Vanessa's edited version of the Artefact Concept And Vision.
+
+### Item 3 - Next Meeting
+
+_1. Complete Research into websites that host game demos and/or promote a game_
