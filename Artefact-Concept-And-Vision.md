@@ -6,7 +6,7 @@ When it came to brainstorming for an initial idea the group decided to use a com
 
 The first technique used was the Bootlegging technique. This is a technique where participants create a number of ideas that are then randomly combined together. The first set of ideas are based around uses and users, the second set reflects technology and/or specific domains that are relevant to the project at hand.
 
-The group used keywords to help identify different areas of uses, users, technology and domains to help with initial prompts for ideas and discussion. As well as using our own personal interests and knowledge to help get the ideas flowing.
+The group used keywords to help identify different areas of uses, users, technology and domains to help with initial prompts for ideas and discussions. As well as using our own personal interests and knowledge to help get the ideas flowing.
 
 The following is a list of basic ideas surrounding uses and users:
 1: Searching:
@@ -57,7 +57,7 @@ Once this set of ideas where complete the group moved on to brainstorming ideas 
 >* Discussion on something Educational - Animated/Interactive
 >* Cartoon Mini Series
 >* Anime Series
->* Youtube style how to's/Vlogs/Life Hacks
+>* YouTube style and how to /Vlogs/Life Hacks
 
 4: Art/E-Book
 >* Manga
@@ -66,7 +66,7 @@ Once this set of ideas where complete the group moved on to brainstorming ideas 
 >* Promotional Poster
 >* Collection of art for games, etc.
 
-For a more clear view of the ideas brought together through the brainstorming session a mind map was created and is linked below.
+For a more clear view of the ideas brought together through the brainstorming session, a mind map was created and is linked below.
 
 https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
