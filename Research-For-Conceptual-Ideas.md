@@ -2,12 +2,12 @@ Research Notes:
 
 Game Demo Promotion Websites - layout and information
 
-	*Among Us: https://among-us.io/
-	*F1 Game: https://www.formula1game.com/2020
-	*Corpse Party: http://www.corpsepartygame.com/cp/
-	*Call of Duty: https://www.callofduty.com/home
-	*Five Nights at Freddy’s: https://fnafar.com/
-	*Fall Guys: https://fallguys.com/
+*       Among Us: https://among-us.io/
+* 	F1 Game: https://www.formula1game.com/2020
+* 	Corpse Party: http://www.corpsepartygame.com/cp/
+* 	Call of Duty: https://www.callofduty.com/home
+* 	Five Nights at Freddy’s: https://fnafar.com/
+* 	Fall Guys: https://fallguys.com/
 
 Most new games are either promoted through large platforms, such as social media, YouTube and collective gaming websites such as Steam. Therefore, our design needs to be bold and interactive so that the user does not loose interest.
 
