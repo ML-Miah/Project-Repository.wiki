@@ -70,7 +70,7 @@ For a more clear view of the ideas brought together through the brainstorming se
 
 https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
-> INSERT SOMETHING ABOUT THE IDEAS BEING RANDOMLY COMBINED?<
+Many different types of ideas were formed, so that it was clear what areas each individual has strengths and weaknesses for, as well as personal interests. Therefore, if small ideas are combined, then each party present in production can use their skills to the maximum potential possible. 
 
 ## The Disney Method
 
