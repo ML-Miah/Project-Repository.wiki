@@ -373,4 +373,23 @@ The group discussed and agreed that it would be better beneficial to hold meetin
 
 _1. Complete Research into websites that host game demos and/or promote a game_
 
-**Next Meeting Friday 30th October 2020, 10am, Microsoft Teams**
+**Next Meeting Friday 30th October 2020, 10pm, Microsoft Teams**
+
+# Meeting 9 - Friday 30th October 2020, 10pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Prototyping
+
+Sketches and design for website layout has begun. Discussion into existing website designs and styles is had, and the information on that has been added to the wiki.
+
+Story boarding for the trailer and website navigation is started. For the trailer storyboard, the games characters and location need a decision even if it is not the final one.
+
+Mechanics that must be included within the alpha build was discussed, and how for the alpha build the level won't be a complete version but rather a place holder purely show casing the mechanics.
+
+### Item 2 - Next Meeting
+
+_1. Wire frame for website to be completed_
+_2. Level Design Discussion_
+
+**Next Meeting Friday 6th November 2020, 12pm, Microsoft Teams**
