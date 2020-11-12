@@ -18,3 +18,7 @@ Store Checkout Page: https://snipboard.io/Fkd4J7.jpg
 Main Menu: https://snipboard.io/Cv4quo.jpg
 
 Pause Menu: https://snipboard.io/Yualx9.jpg
+
+Gave Over Menu: https://snipboard.io/4vQcma.jpg
+
+Settings Menu: https://snipboard.io/b9Jnl1.jpg
