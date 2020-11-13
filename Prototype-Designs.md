@@ -26,4 +26,6 @@ Settings Menu: https://snipboard.io/b9Jnl1.jpg
 Controls Menu: https://snipboard.io/AJYgBy.jpg
 
 
-# Storyboard Concept for Trailer 
+# Storyboard Concept 
+
+Game Trailer: https://pasteboard.co/JA9ZqLt.jpg
