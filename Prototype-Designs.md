@@ -25,7 +25,7 @@ Settings Menu: https://snipboard.io/b9Jnl1.jpg
 
 Controls Menu: https://snipboard.io/AJYgBy.jpg
 
-Loading Screen: 
+Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
 
 # Storyboard Concept 
