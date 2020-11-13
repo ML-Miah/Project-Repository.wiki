@@ -23,4 +23,4 @@ Gave Over Menu: https://snipboard.io/4vQcma.jpg
 
 Settings Menu: https://snipboard.io/b9Jnl1.jpg
 
-Controls Menu: 
+Controls Menu: https://snipboard.io/AJYgBy.jpg
