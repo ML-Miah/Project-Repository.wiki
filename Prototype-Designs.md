@@ -17,13 +17,13 @@ Store Checkout Page: https://snipboard.io/Fkd4J7.jpg
 
 Main Menu: https://snipboard.io/ed7t4k.jpg
 
-Pause Menu: https://snipboard.io/Yualx9.jpg
+Pause Menu: https://snipboard.io/D2bkQx.jpg
 
-Game Over Menu: https://snipboard.io/4vQcma.jpg
+Game Over Menu: https://snipboard.io/e13y4g.jpg
 
-Settings Menu: https://snipboard.io/b9Jnl1.jpg
+Settings Menu: hhttps://snipboard.io/41Jnyz.jpg
 
-Controls Menu: https://snipboard.io/AJYgBy.jpg
+Controls Menu: https://snipboard.io/1H6ngw.jpg
 
 Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
