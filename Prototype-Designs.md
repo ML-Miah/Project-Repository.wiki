@@ -21,7 +21,7 @@ Pause Menu: https://snipboard.io/D2bkQx.jpg
 
 Game Over Menu: https://snipboard.io/e13y4g.jpg
 
-Settings Menu: https://snipboard.io/41Jnyz.jpg
+Settings Menu: https://snipboard.io/pru6aB.jpg
 
 Controls Menu: https://snipboard.io/1H6ngw.jpg
 
