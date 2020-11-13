@@ -15,7 +15,7 @@ Store Checkout Page: https://snipboard.io/Fkd4J7.jpg
 
 # Game Menu Designs
 
-Main Menu: https://snipboard.io/95wJf0.jpg
+Main Menu: https://snipboard.io/ed7t4k.jpg
 
 Pause Menu: https://snipboard.io/Yualx9.jpg
 
