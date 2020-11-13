@@ -19,7 +19,7 @@ Main Menu: https://snipboard.io/95wJf0.jpg
 
 Pause Menu: https://snipboard.io/Yualx9.jpg
 
-Gave Over Menu: https://snipboard.io/4vQcma.jpg
+Game Over Menu: https://snipboard.io/4vQcma.jpg
 
 Settings Menu: https://snipboard.io/b9Jnl1.jpg
 
