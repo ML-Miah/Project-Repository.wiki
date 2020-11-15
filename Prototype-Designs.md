@@ -14,8 +14,6 @@ Store Checkout Page: https://snipboard.io/Fkd4J7.jpg
 
 
 
-https://www.hipdf.com/download-file?share_id=Io6_VqgbRah6en8j9ElcFg
-
 
 # Game Menu Designs
 
