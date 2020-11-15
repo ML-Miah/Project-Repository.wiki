@@ -51,55 +51,66 @@ Controls Menu: https://snipboard.io/1H6ngw.jpg
 
 Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
-# Game Map
+# Game Maps
 
-Overall Map Low:
+**Overall:**
 
-Overall Map Medium: https://snipboard.io/zqV3JM.jpg
+Low:
 
-Overall Map High:
+Medium: https://snipboard.io/zqV3JM.jpg
 
-Entrance Hall Map Low:
+High:
 
-Entrance Hall Map Medium: https://snipboard.io/lHSdBM.jpg
+** Entrance Hall: **
 
-Entrance Hall Map High:
+Low:
 
-Dining Hall/Kitchen Map Low:
+Medium: https://snipboard.io/lHSdBM.jpg
 
-Dining Hall/Kitchen Map Medium: https://snipboard.io/WyIFEK.jpg
+High:
 
-Dining Hall/Kitchen High: 
+**Dining Hall & Kitchen: **
 
-East Hall Floor 1 Map: Low
+Low:
 
-East Hall Floor 1 Map Medium: https://snipboard.io/uBYrhw.jpg
+Medium: https://snipboard.io/WyIFEK.jpg
 
-East Hall Floor 1 Map High:
+High: 
 
-East Passage Floor 2 Map Low:
+** East Hall - Floor 1 & Basement: **
 
-East Passage Floor 2 Map Medium: https://snipboard.io/cQbydp.jpg
+Low:
 
-East Passage Floor 2 Map High:
+(East Hall) Medium: https://snipboard.io/uBYrhw.jpg
 
-West Hall Floor 1 Map Low:
+(Basement) Medium: https://snipboard.io/G4Sg05.jpg
 
-West Hall Floor 1 Map Medium: https://snipboard.io/y1hmkP.jpg
+High:
 
-West Hall Floor 1 Map High:
+** East Passage - Floor 2: **
 
-West Passage Floor 2 Map Low:
+Low:
 
-West Passage Floor 2 Map Medium: https://snipboard.io/tdD8Ac.jpg
+Medium: https://snipboard.io/cQbydp.jpg
 
-West Passage Floor 2 Map High:
+High:
 
-Basement Map Low:
+** West Hall - Floor 1: **
 
-Basement Map Medium: https://snipboard.io/G4Sg05.jpg
+Low:
 
-Basement Map High:
+Medium: https://snipboard.io/y1hmkP.jpg
+
+High:
+
+** West Passage - Floor 2: **
+
+Low:
+
+Medium: https://snipboard.io/tdD8Ac.jpg
+
+High:
+
 
 # Storyboard Concept 
 
