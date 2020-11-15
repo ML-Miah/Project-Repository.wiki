@@ -62,5 +62,23 @@ Quality
 2.	No Loss of pixel picture quality in Game	S
 3.	Image quality on Website	S
 4.	Sound quality 	S
+
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+
+
+
+
+
+
+
+
+
+
 	
 
