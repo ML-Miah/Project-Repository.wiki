@@ -28,13 +28,13 @@ Medium Fidelity: https://snipboard.io/MJWDhT.jpg
 
 Low Fidelity: https://pasteboard.co/JzbxrBs.png
 
-Medium Fidelity: https://snipboard.io/Dkfe6m.jpg
+Medium Fidelity: https://snipboard.io/Zb2zrB.jpg
 
 **Store Checkout Page:**
 
 Low Fidelity: https://snipboard.io/Fkd4J7.jpg
 
-Medium Fidelity: https://snipboard.io/DlSfre.jpg
+Medium Fidelity: https://snipboard.io/xy0pZW.jpg
 
 
 # Game Menu Designs
