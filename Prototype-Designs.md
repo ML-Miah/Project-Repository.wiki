@@ -61,7 +61,7 @@ Medium: https://snipboard.io/zqV3JM.jpg
 
 High:
 
-** Entrance Hall: **
+**Entrance Hall:**
 
 Low:
 
@@ -69,7 +69,7 @@ Medium: https://snipboard.io/lHSdBM.jpg
 
 High:
 
-**Dining Hall & Kitchen: **
+**Dining Hall & Kitchen:**
 
 Low:
 
@@ -77,7 +77,7 @@ Medium: https://snipboard.io/WyIFEK.jpg
 
 High: 
 
-** East Hall - Floor 1 & Basement: **
+**East Hall - Floor 1 & Basement:**
 
 Low:
 
@@ -87,7 +87,7 @@ Low:
 
 High:
 
-** East Passage - Floor 2: **
+**East Passage - Floor 2:**
 
 Low:
 
@@ -95,7 +95,7 @@ Medium: https://snipboard.io/cQbydp.jpg
 
 High:
 
-** West Hall - Floor 1: **
+**West Hall - Floor 1:**
 
 Low:
 
@@ -103,7 +103,7 @@ Medium: https://snipboard.io/y1hmkP.jpg
 
 High:
 
-** West Passage - Floor 2: **
+**West Passage - Floor 2:**
 
 Low:
 
