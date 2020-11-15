@@ -16,7 +16,7 @@ Medium Fidelity: https://snipboard.io/N5vW3A.jpg
 
 Low Fidelity: https://pasteboard.co/Jzbx1S1.png
 
-Medium Fidelity: https://snipboard.io/MJWDhT.jpg
+Medium Fidelity: https://snipboard.io/FWd9Qs.jpg
 
 **Assets Page:** 
 
