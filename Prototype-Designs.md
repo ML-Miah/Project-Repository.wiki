@@ -1,18 +1,34 @@
 # Wire Frame Website Designs
 
-Home Page: https://pasteboard.co/JzbwlXa.png
+**Home Page:** 
+Low Fidelity: https://pasteboard.co/JzbwlXa.png
 
-About Page: https://pasteboard.co/JzbwQc7.png
+Medium Fidelity: https://snipboard.io/T95MZh.jpg
 
-Game Page: https://pasteboard.co/Jzbx1S1.png
+**About Page:** 
+Low Fidelity: https://pasteboard.co/JzbwQc7.png
 
-Assets Page: https://pasteboard.co/JzbxgCb.png
+Medium Fidelity: https://snipboard.io/3MZDaq.jpg
 
-Store Page: https://pasteboard.co/JzbxrBs.png
+* Game Page: 
+Low Fidelity: https://pasteboard.co/Jzbx1S1.png
 
-Store Checkout Page: https://snipboard.io/Fkd4J7.jpg
+Medium Fidelity: https://snipboard.io/btUw18.jpg
 
+**Assets Page:** 
+Low Fidelity: https://pasteboard.co/JzbxgCb.png
 
+Medium Fidelity: https://snipboard.io/Y2XhAu.jpg
+
+**Store Page: **
+Low Fidelity: https://pasteboard.co/JzbxrBs.png
+
+Medium Fidelity: https://snipboard.io/Dkfe6m.jpg
+
+**Store Checkout Page: **
+Low Fidelity: https://snipboard.io/Fkd4J7.jpg
+
+Medium Fidelity: https://snipboard.io/DlSfre.jpg
 
 
 # Game Menu Designs
