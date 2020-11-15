@@ -10,7 +10,7 @@ Medium Fidelity: https://snipboard.io/KrB2PL.jpg
 
 Low Fidelity: https://pasteboard.co/JzbwQc7.png
 
-Medium Fidelity: https://snipboard.io/3MZDaq.jpg
+Medium Fidelity: https://snipboard.io/N5vW3A.jpg
 
 **Game Page:**
 
