@@ -373,9 +373,9 @@ The group discussed and agreed that it would be better beneficial to hold meetin
 
 _1. Complete Research into websites that host game demos and/or promote a game_
 
-**Next Meeting Friday 30th October 2020, 10pm, Microsoft Teams**
+**Next Meeting Friday 30th October 2020, 10am, Microsoft Teams**
 
-# Meeting 9 - Friday 30th October 2020, 10pm, Microsoft Teams
+# Meeting 9 - Friday 30th October 2020, 10am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
