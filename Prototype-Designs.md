@@ -1,31 +1,37 @@
 # Wire Frame Website Designs
 
 **Home Page:** 
+
 Low Fidelity: https://pasteboard.co/JzbwlXa.png
 
 Medium Fidelity: https://snipboard.io/T95MZh.jpg
 
 **About Page:** 
+
 Low Fidelity: https://pasteboard.co/JzbwQc7.png
 
 Medium Fidelity: https://snipboard.io/3MZDaq.jpg
 
-* Game Page: 
+**Game Page:**
+
 Low Fidelity: https://pasteboard.co/Jzbx1S1.png
 
 Medium Fidelity: https://snipboard.io/btUw18.jpg
 
 **Assets Page:** 
+
 Low Fidelity: https://pasteboard.co/JzbxgCb.png
 
 Medium Fidelity: https://snipboard.io/Y2XhAu.jpg
 
 **Store Page: **
+
 Low Fidelity: https://pasteboard.co/JzbxrBs.png
 
 Medium Fidelity: https://snipboard.io/Dkfe6m.jpg
 
 **Store Checkout Page: **
+
 Low Fidelity: https://snipboard.io/Fkd4J7.jpg
 
 Medium Fidelity: https://snipboard.io/DlSfre.jpg
