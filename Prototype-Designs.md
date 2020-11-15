@@ -6,7 +6,7 @@ Low Fidelity: https://pasteboard.co/JzbwlXa.png
 
 Medium Fidelity1: https://snipboard.io/T95MZh.jpg
 
-Medium Fidelity2: https://snipboard.io/T95MZh.jpg
+Medium Fidelity2: https://snipboard.io/KrB2PL.jpg
 
 **About Page:** 
 
