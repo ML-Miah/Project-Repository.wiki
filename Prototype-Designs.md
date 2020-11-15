@@ -22,7 +22,7 @@ Medium Fidelity: https://snipboard.io/MJWDhT.jpg
 
 Low Fidelity: https://pasteboard.co/JzbxgCb.png
 
-Medium Fidelity: https://snipboard.io/Y2XhAu.jpg
+Medium Fidelity: https://snipboard.io/MJWDhT.jpg
 
 **Store Page:**
 
