@@ -24,13 +24,13 @@ Low Fidelity: https://pasteboard.co/JzbxgCb.png
 
 Medium Fidelity: https://snipboard.io/Y2XhAu.jpg
 
-**Store Page: **
+**Store Page:**
 
 Low Fidelity: https://pasteboard.co/JzbxrBs.png
 
 Medium Fidelity: https://snipboard.io/Dkfe6m.jpg
 
-**Store Checkout Page: **
+**Store Checkout Page:**
 
 Low Fidelity: https://snipboard.io/Fkd4J7.jpg
 
