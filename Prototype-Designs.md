@@ -55,9 +55,51 @@ Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
 Overall Map Low:
 
-Overall Map Medium: https://snipboard.io/lHSdBM.jpg
+Overall Map Medium: https://snipboard.io/zqV3JM.jpg
 
 Overall Map High:
+
+Entrance Hall Map Low:
+
+Entrance Hall Map Medium: https://snipboard.io/lHSdBM.jpg
+
+Entrance Hall Map High:
+
+Dining Hall/Kitchen Map Low:
+
+Dining Hall/Kitchen Map Medium: https://snipboard.io/WyIFEK.jpg
+
+Dining Hall/Kitchen High: 
+
+East Hall Floor 1 Map: Low
+
+East Hall Floor 1 Map Medium: https://snipboard.io/uBYrhw.jpg
+
+East Hall Floor 1 Map High:
+
+East Passage Floor 2 Map Low:
+
+East Passage Floor 2 Map Medium: https://snipboard.io/cQbydp.jpg
+
+East Passage Floor 2 Map High:
+
+West Hall Floor 1 Map Low:
+
+West Hall Floor 1 Map Medium: https://snipboard.io/y1hmkP.jpg
+
+West Hall Floor 1 Map High:
+
+West Passage Floor 2 Map Low:
+
+West Passage Floor 2 Map Medium: https://snipboard.io/tdD8Ac.jpg
+
+West Passage Floor 2 Map High:
+
+Basement Map Low:
+
+Basement Map Medium: https://snipboard.io/G4Sg05.jpg
+
+Basement Map High:
 
 # Storyboard Concept 
 
