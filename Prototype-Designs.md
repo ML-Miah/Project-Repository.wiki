@@ -51,6 +51,13 @@ Controls Menu: https://snipboard.io/1H6ngw.jpg
 
 Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
+# Game Map
+
+Overall Map Low:
+
+Overall Map Medium: https://snipboard.io/lHSdBM.jpg
+
+Overall Map High:
 
 # Storyboard Concept 
 
