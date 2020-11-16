@@ -475,3 +475,29 @@ The group acknowledged that during this week in particular, that the group may b
 _1. Drafts of level Design to be presented and discussed
 
 **Next Meeting Wednesday 11th November 2020, 5 pm, Microsoft Teams**
+
+# Meeting 12 - Wednesday 11th November 2020, 5 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Level Map Design
+
+Two different level layouts were presented to the group. This was not to make the final decision on the entire level map but to get an idea of what kind of map and level flow the group wanted for the user to explore. For each map, there was a discussion on the pros and cons.
+
+Map 1: https://snipboard.io/a2Kvsr.jpg
+
+For map one the size of it was a pro and a con, this is because the smaller map makes it easier for the player to explore and requires less processing power. However, with such a small map, this would potentially limit linked puzzles and would not require much exploration on the players part. The size of the map also creates a risk for the player to complete the game too quickly and create a potentially dull experience. In this map as well there are a few small empty rooms which could hold an item or some type of interaction but does not leave much room for exploration. With every role connecting to multiple other rooms, this makes it extremely easy to explore, as the player would have multiple routes to each room.
+
+Map 2: https://snipboard.io/bk0Hv2.jpg
+
+Map 2 is much larger in scale, and there are no empty, non labelled rooms. The size will allow the player to explore more and give a chance for more interaction. If this map were to be used, each section would need to be within its own loading zone so reduce the processing power required. The general layout of the map is clear and non-maze like which means the player will not be confused as to where they are and how to get to a specific room. The size, however, does run the risk of boring the player if they have to continue going back and forth between different rooms on opposite sides of the building. If this map is to be used, then it will be vital to make it clear to the player, where they need to go and that they do not need to go back and forth continuously to the same room.
+
+After this discussion, the group came to the consensus that the second map would create a better experience for the user, as long as navigation remains simple and straightforward.
+
+### Item 2 - Next Meeting
+
+_1. Get feedback on the wiki_
+
+_2. Discussion on the heuristic evaluation_ 
+
+**Next Meeting Friday 13th November 2020, 10 am, Microsoft Teams**
