@@ -383,7 +383,7 @@ _1. Complete Research into websites that host game demos and/or promote a game_
 
 ### Item 1 - Website Wire Frame, Navigation and Research
 
-Rough sketches for the website wireframe is started by discussing existing website designs and styles. The websites that were researched were all created for the promotion of a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme throughout making the brand and genre of the series easily recognisable.
+Rough sketches for the website wire frame is started by discussing existing website designs and styles. The websites that were researched were all created for the promotion of a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme throughout making the brand and genre of the series easily recognisable.
 
 Once the research had been completed, the storyboarding for website navigation has begun.
 
@@ -400,7 +400,7 @@ Location: Haunted Mansion & grounds
 
 Story:  Group of friends visit a haunted mansion, where a girl once died. Stories of zombies and ghosts haunting the building are known far and wide. The friends decide to check the place out and stay the night. One of the friends go missing, and the group splits off into smaller groups to find their friend. They talk to and also get attacked by ghosts and what appears to be zombies during their search.
 
-In turn, this will help when it comes to designing the level map and how the level will flow/what will happen within the game. It was decided before a full storyboard would be made, a mood board will be created. Once the mood board has been created, these images can be reused for the trailer and possibly cut scenes/still shots within the game itself. The mood board images will be paired with gameplay visuals for the final creation for the trailer.
+In turn, this will help when it comes to designing the level map and how the level will flow/what will happen within the game. It was decided before a full storyboard would be made, a mood board will be created. Once the mood board has been created, these images can be reused for the trailer and possibly cut scenes/still shots within the game itself. The mood board images will be paired with game-play visuals for the final creation for the trailer.
 
 ### Item 3 - Game Mechanics
 
@@ -420,7 +420,8 @@ The core mechanics that needed to be within the game were discussed. A list was 
 
 ### Item 4 - Next Meeting
 
-_1. Wireframe for the website to be completed (Low Fidelity)_
+_1. Wire frame for the website to be completed (Low Fidelity)_
+
 _2. Level Design Discussion_
 
 **Next Meeting Wednesday 4th November 2020, 3 pm, Microsoft Teams**
@@ -446,6 +447,7 @@ The MoSCoW list was updated adding the functions the user will be able to perfor
 ### Item 4 - Next Meeting
 
 _1. Go over what has been completed so far_
+
 _2. Expand on Trello what exactly needs to be completed_
 
 **Next Meeting Friday 6th November 2020, 12 pm, Microsoft Teams**
