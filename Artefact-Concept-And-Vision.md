@@ -9,6 +9,7 @@ The first technique used was the Bootlegging technique. This is a technique wher
 The group used keywords to help identify different areas of uses, users, technology and domains to help with initial prompts for ideas and discussions. As well as using our own personal interests and knowledge to help get the ideas flowing.
 
 The following is a list of basic ideas surrounding uses and users:
+
 1: Searching:
 >* Dating
 >* Shoppers
