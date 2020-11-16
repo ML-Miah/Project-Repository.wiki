@@ -379,17 +379,35 @@ _1. Complete Research into websites that host game demos and/or promote a game_
 
 ## Attendees: Daisy, Mia & Vanessa
 
-### Item 1 - Prototyping
+### Item 1 - Website Wire Frame, Navigation and Research
 
-Sketches and design for website layout has begun. Discussion into existing website designs and styles is had, and the information on that has been added to the wiki.
+Rough sketches for the website wire frame is started by discussing existing website designs and styles. The websites that were researched, all fitted around the idea and theme of promoting a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme through out making the brand and genre of the series easily recognisable.
 
-Story boarding for the trailer and website navigation is started. For the trailer storyboard, the games characters and location need a decision even if it is not the final one.
+Once the research had been completed the story boarding for the website navigation has begun.
 
-Mechanics that must be included within the alpha build was discussed, and how for the alpha build the level won't be a complete version but rather a place holder purely show casing the mechanics.
 
-### Item 2 - Next Meeting
+### Item 2 - Storyboard - Trailer
 
-_1. Wire frame for website to be completed_
+For the trailer storyboard, the games characters, location and a rough story were created to help in decide what imagery and information would be required for the storyboard. This in turn will help when it comes to designing the level map and how the level will flow/what will happen within the game. It was decided before a full storyboard would be made, a mood board will be created. Once the mood board has been created these images can be reused for the trailer and possibly cut scenes/still shots within the game itself. The mood board images will be paired with game play visuals for the final creation for the trailer.
+
+### Item 3 - Game Mechanics
+
+The core mechanics that needed to be within the game were discussed. A list was created and placed on Trello to help keep track of which ones (if any) are finalised and implemented into the build of the game:
+>* Movement (WSAD)
+>* Inventory (I) 
+>* Dialogue (Space = Next) 
+>* Use Items (Text box asking if you wish to use item will appear)
+>* Enemy AI (Patrol, Follow, Teleport and Run Away)
+>* Game Over (Player dies, return to check point?)
+>* Restart
+>* Save & Load /Check Point
+>* Quick Time Event ( Pressing X)
+>* Trigger Cut Scene
+>* Entering and Exit Rooms
+
+### Item 4 - Next Meeting
+
+_1. Wire frame for website to be completed (High Fidelity)_
 _2. Level Design Discussion_
 
 **Next Meeting Friday 6th November 2020, 12pm, Microsoft Teams**
