@@ -501,3 +501,38 @@ _1. Get feedback on the wiki_
 _2. Discussion on the heuristic evaluation_ 
 
 **Next Meeting Friday 13th November 2020, 10 am, Microsoft Teams**
+
+# Meeting 13 - Friday 13th November 2020, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Wiki Feedback
+
+The group received feedback on the progress of the wiki thus far and what edits can be made to improve it. Within the concept and vision page more discussion on the concept and inspiration of Japanese Horror Animes needs to be added. This is so that anyone unfamiliar looking at the wiki will be a better understanding of what it means.
+
+It was brought to the group's attention that we still need to upload the MoSCoW list, especially if we wish to have feedback on it soon. During the next meeting, the group together will take a final look at the list and upload it to the wiki.
+
+The group also checked as to whether we needed to add references and a reference page to this wiki. Anything mentioned on here needs to have reference attached and be placed within the references page. A reference page was created in within the next couple of weeks everything on the wiki that needs referencing will be referenced. 
+
+### Item 2 - Heuristic Evaluation
+
+The group currently is not ready to begin the Heuristic evaluation of the prototypes, as the high fidelity ones are not completed as of yet. The group's goal will be to complete all the fidelity prototypes within the next week in hopes of getting back on track as soon as possible.
+
+### Item 3 - Other Business
+
+The following things MUST be completed by the next meeting:
+> * Level Design - Maps, How the level will play, item placement
+> * Website Navigation Storyboard - Uploaded
+> * Inventory UI
+> * Loading Screen UI
+> * Poster - Draft
+
+Item 4 - Next Meeting
+
+_1. The majority of prototypes to be completed
+
+_2. Go through exact colours and fonts that will be used
+
+_3. Discussion on tasks to be completed
+
+**Next Meeting Sunday 15th November 2020, 10 am, Microsoft Teams**
