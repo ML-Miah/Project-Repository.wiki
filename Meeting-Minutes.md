@@ -393,6 +393,7 @@ For the trailer storyboard, the games characters, location and a rough story wer
 ### Item 3 - Game Mechanics
 
 The core mechanics that needed to be within the game were discussed. A list was created and placed on Trello to help keep track of which ones (if any) are finalised and implemented into the build of the game:
+
 >* Movement (WSAD)
 >* Inventory (I) 
 >* Dialogue (Space = Next) 
@@ -407,7 +408,33 @@ The core mechanics that needed to be within the game were discussed. A list was 
 
 ### Item 4 - Next Meeting
 
-_1. Wire frame for website to be completed (High Fidelity)_
+_1. Wire frame for website to be completed (Low Fidelity)_
 _2. Level Design Discussion_
 
+**Next Meeting Wednesday 4th November 2020, 3pm, Microsoft Teams**
+
+# Meeting 10 - Wednesday 4th November 2020, 3pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Website Wire Frame
+
+The low fidelity of the website wire frame are completed, and uploaded to the wiki. Discussion on the final choices for the colours of the website are had. The decision was to stick with the darker blues and reds as the core colours, with having the text in a contrasting colour, either white or grey. After looking at a couple of designs using these colours white was chosen as it would be easy for the user to see against the dark backgrounds and buttons. 
+
+A set font type still needs to be chosen, the group will individually do research on different fonts that can be used within the website, game and trailer so that these can be added to the prototypes and cataloged for later use. 
+
+### Item 2 - Game UI
+
+For the games the UI the same colours that are on the website will be used. Creating consistency when it comes to theme and brand identity. The UI will feature designs using classic horror tropes and themes such as gravestones, bats and dead trees. The start page for the game will feature the building that the game will be taking place in, along with having the title placed above it. 
+
+### Item 3 - Update MoSCoW List
+
+The MoSCoW list was updated adding in the functions the user will be able to perform within the games, along with expanding on the non-functional requirements further as the group realised this area of the list had previously been neglected. Before uploading the list to the wiki for feedback, the group decided in a future meeting (within the next couple of weeks) the list will be revisited and finalised. Overall the group is still unsure all the requirements on the list have been met and will seek feedback.
+
+### Item 4 - Next Meeting
+
+_1. Go over what has been completed so far_
+_2. Expand on Trello what exactly need to be completed_
+
 **Next Meeting Friday 6th November 2020, 12pm, Microsoft Teams**
+
