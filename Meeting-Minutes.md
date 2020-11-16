@@ -529,10 +529,10 @@ The following things MUST be completed by the next meeting:
 
 Item 4 - Next Meeting
 
-_1. The majority of prototypes to be completed
+_1. The majority of prototypes to be completed_
 
-_2. Go through exact colours and fonts that will be used
+_2. Go through exact colours and fonts that will be used_
 
-_3. Discussion on tasks to be completed
+_3. Discussion on tasks to be completed_
 
 **Next Meeting Sunday 15th November 2020, 10 am, Microsoft Teams**
