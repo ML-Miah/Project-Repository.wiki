@@ -385,7 +385,7 @@ _1. Complete Research into websites that host game demos and/or promote a game_
 
 Rough sketches for the website wire frame is started by discussing existing website designs and styles. The websites that were researched were all created for the promotion of a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme throughout making the brand and genre of the series easily recognisable.
 
-Once the research had been completed, the storyboarding for website navigation has begun.
+Once the research had been completed, the story boarding for website navigation has begun.
 
 
 ### Item 2 - Storyboard - Trailer
@@ -432,7 +432,7 @@ _2. Level Design Discussion_
 
 ### Item 1 - Website Wire Frame
 
-The low fidelity of the website wireframes are completed and uploaded to the wiki. Discussion on the final choices for the colours of the website is had. The decision was to stick with the darker blues and reds as the core colours, with having the text in a contrasting colour, either white or grey. After looking at a couple of designs using these colours, white was chosen as it would be easy for the user to see against the dark backgrounds and buttons. 
+The low fidelity of the website wire frames are completed and uploaded to the wiki. Discussion on the final choices for the colours of the website is had. The decision was to stick with the darker blues and reds as the core colours, with having the text in a contrasting colour, either white or grey. After looking at a couple of designs using these colours, white was chosen as it would be easy for the user to see against the dark backgrounds and buttons. 
 
 Font types still need to be chosen; the group will individually research different fonts that can be used within the website, game and trailer so that these can be added to the prototypes and catalogued for later use. 
 
@@ -452,3 +452,26 @@ _2. Expand on Trello what exactly needs to be completed_
 
 **Next Meeting Friday 6th November 2020, 12 pm, Microsoft Teams**
 
+# Meeting 11 - Friday 6th November 2020, 12 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - What has been completed & What is in progress
+
+The prototype design section on the wiki has been updated with the prototypes that have been completed. Wireframes have been uploaded, low to medium fidelity. A mood board/non-gameplay elements of the trailers storyboard have been uploaded. Website transition storyboard has been completed and needs to be finished and uploaded.
+
+The high fidelity website was being created during this meeting, along with further discussions into the length and layout of the trailer for the game. The game trailer should last no longer than a minute at most. Draft storyboards were brought forward and discussed throughout the meeting.
+
+### Item 2 - Trello
+
+The whole group revisited Trello to re-organised it and make sure that all tasks were on there. Once it had been updated with all tasks, any tasks completed were moved into the done pile, with people who completed the tasks tagged in it. This gave the group a clearer view of what still needed to be finished and where the group was falling behind.
+
+### Item 3 - Other Business
+
+The group acknowledged that during this week in particular, that the group may be falling behind with the prototyping phase and may require a little bit of extra time on this stage before moving on to evaluating the prototypes.
+
+### Item 4 - Next Meeting
+
+_1. Drafts of level Design to be presented and discussed
+
+**Next Meeting Wednesday 11th November 2020, 5 pm, Microsoft Teams**
