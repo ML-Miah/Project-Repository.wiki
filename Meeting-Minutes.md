@@ -1,9 +1,10 @@
-# Meeting 1 - Friday 2nd October 2020, 10am, Microsoft Teams
+# Meeting 1 - Friday 2nd October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Roles, Specialties & Interests
-A Group discussion took place in which roles were taken a deeper look in to. Along with what areas within each given role each person prefers/specializes in. To help create a base idea for the project we also had a discussion into each others interests within the digital media field.
+
+A Group discussion took place in which roles had a more in-depth look in to. Along with what areas within each given role, each person prefers/specializes in. To help create a base idea for the project, we also had a discussion into each other's interests within the digital media field.
 
 > * Mia (Artist): Anime/Manga Style Artwork
 > * Daisy (Designer): Previous Experience with Video Production (Creation, Storyboards, Scripts), along with web coding and website design
@@ -28,12 +29,12 @@ The first set of ideas based around uses and the users were:
 >* Parents
 >* Teachers
 >* Tools to help disabled students
->* Students who have to distance learn
+>* Students who are required to learn digitally
 >* Someone wanting to learn how to do something
 
 3: Entertainment:
 >* TV/Film Buffs
->* Theatre/Theatre goers
+>* Theatre/Theatregoers
 >* Cosplayers 
 >* LARPers
 >* D&D Players.
@@ -46,7 +47,7 @@ The first set of ideas based around uses and the users were:
 >* Feminisim
 >* Veganism
 
-After these ideas where taken on board we then brainstormed another set of ideas based around technology and/or a specific domain.
+After these ideas were taken on board, we then brainstormed another set of ideas based around technology and/or a specific domain.
 
 1: Website/App:
 >* Shopping
@@ -63,9 +64,9 @@ After these ideas where taken on board we then brainstormed another set of ideas
 3: Video
 >* Movie Trailer
 >* Discussion on something Educational - Animated/Interactive
->* Cartoon Mini Series
+>* Cartoon Mini-Series
 >* Anime Series
->* YouTube style how to's/Vlogs/Life Hacks
+>* YouTube-style how to's/Vlogs/Life Hacks
 
 4: Art/E-Book
 >* Manga
@@ -82,24 +83,24 @@ _2. Bring everyone ideas from the Disney Method together._
 
 _3. Each of us to take a role as either the realist and the spoiler/the critic._
 
-**Next Meeting Scheduled Sunday 4th October 2020, 6pm, Microsoft Teams.**
+**Next Meeting Scheduled Sunday 4th October 2020, 6 pm, Microsoft Teams.**
 
 
-# Meeting 2 - Sunday 4th October 2020, 6pm, Microsoft Teams
+# Meeting 2 - Sunday 4th October 2020, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Combine Ideas from Bootlegging Technique & Disney Method - Dreamer Stage
 
-The previous ideas that were discussed during the bootlegging technique were combined together into workable ideas and sections. A flow chart of these ideas were created to have more of visual view for everyone.
+The previous ideas that were discussed during the bootlegging technique were combined into workable ideas and sections. A flow chart of these ideas was created to have more of visual view for everyone.
 
 https://share.mindmanager.com/#publish/qAowMclJ-48VtvWlBxjYJIYxvHYaTMs_9Q6CoYpp
 
-After this was done the ideas from the dreamer stage of the Disney Method were all put together into another flow chart (again so everyone could have a visual view)
+Once this was completed, the ideas from the dreamer stage were all put together into a flow chart (so everyone could have a visual view).
 
 https://share.mindmanager.com/#publish/wxtM2rJPzzbGVnIGdQWxThVqgfJN2UGcKcOhGDvd
 
-We have found there are multiple cross overs between the two different brainstorming techniques. Looking into these cross overs we found the generally preferred key words/points were:
+We have found there are multiple cross overs between the two different brainstorming techniques. Looking into these cross overs, we found the generally preferred keywords/points were:
 >* Anime
 >* Movie
 >* Website
@@ -108,43 +109,43 @@ We have found there are multiple cross overs between the two different brainstor
 >* Game
 >* Trailer
 
-These points were chosen due to our groups overall knowledge, interests and skills. This will result in everyone having a good understand of the target user audience and the ability to create a good, workable Artefact.
+These points were chosen due to our group's overall knowledge, interests and skills. This will result in everyone having a good understanding of the target user audience and the ability to create a useful, workable Artefact.
 
-Taking these key points will allow us to move into the realist and spoiler/critic stage of the Disney method to see which of these are actually feasible to accomplish. 
+Taking these key points will allow us to move into the realist and spoiler/critic stage of the Disney method to see which of these are feasible to accomplish. 
 
 ### Item 2 - Building on Idea & Disney Method - The Realist
 
-Moving onto the Realist stage we looked into the key words/points and started combining them together to create realistic ideas. After some discussion the idea for the overall Artefact is:
+Moving onto the Realist stage, we looked into the keywords/points and started combining them to create realistic ideas. After some discussion, the idea for the overall Artefact is:
 >* Anime Movie Trailer
 >* Promotional Website/App for Movie
 >* Game based upon the movie
 
-During this stage there was also a discussion on the theme of the "movie". On the Dreamer flow chart there is a list of genres, after some discussion on what genres and themes everyone is familiar and interested in. The final choice was Horror.
+During this stage, there was also a discussion on the theme of the "movie". On the Dreamer flow chart, there is a list of genres, after some discussion on what genres and themes everyone is familiar and interested in. The final choice was Horror.
 
 This time rather than going with something everyone has familiarity in, the group went with a genre that will require everyone to do more research.
 
-There was also discussion on what the horror would be based around. We considered looking into current events that could be used:
+There was also discussion on what the Horror would be based around. We considered looking into current events that could be used:
 
 >* Global Warming
 >* War
 >* Covid-19
 >* Dystopia?
 
-Along with his a discussion of using/basing the "movie" on a pre-existing horror media piece. This could possibly be done as long as what is created comes under fair use/fair deal **(Will insert definition later)**. However that could still come back to bite us.
+Along with this, a discussion was had on basing the "movie" on a pre-existing horror media piece. This could be done as long as what is created comes under fair use/fair deal **(Will insert definition later)**. However, that could still come back to bite us.
 
 ### Item 3 - Disney Method Spoiler/Critic
 
-Moving on the Spoiler/Critic stage we had a serious discussion on the ethical implications of creating a horror film/game based around current events. In part because they are still on-going and a very raw subject. It would be very easily to create something that would be offensive and hurtful. However with Covid-19 in mind, the idea of having a monster that is not seen or visible is an interesting idea.
+Moving on the Spoiler/Critic stage, we had a serious discussion on the ethical implications of creating a horror film/game based around current events. In part because they are still on-going and a very raw subject. It would be very easy to create something that would be offensive and hurtful. However, with Covid-19 in mind, the idea of having a monster that is not seen or visible is interesting.
 
-When it comes to the general idea of a movie trailer, creating and animating a full 2-3 minute trailer along with a full game and promotional website/app will probably not be feasible. Scaling it down would be best. To do this the trailer should be no more than one minute, the game should be no longer than 5-10 minutes of game play, and the website/app should be simple and not over filled.
+When it comes to the general idea of a movie trailer, creating and animating a full 2-3 minute trailer along with a full game and promotional website/app will probably not be feasible. Scaling it down would be best. To do this, the trailer should be no more than one minute, the game should be no longer than 5-10 minutes of gameplay, and the website/app should be simple and not overfilled.
 
 Assets created should be re-used where possible. Examples:
-> * Sprites from game should be used as promotion on the website/app.
-> * Animation/Screen shots from the trailer to used as posters
+> * Sprites from the game should be used as promotion on the website/app.
+> * Animation/Screenshots from the trailer to use as posters
 > * Music & Sound created/used - Every media type.
-> * Pre-Production storyboards, character designs, etc to be used as promotion on the website/app. 
+> * Pre-Production storyboards, character designs, etc. Will be used as promotion on the website/app. 
 
-More research is needed into the horror genre (games, anime and movies) before any final decisions can be made on what style of horror.
+More research is needed into the horror genre (games, anime and movies) before any final decisions can be made on what style of Horror.
 
 
 ### Item 4 - Next Meeting
@@ -155,20 +156,20 @@ _2. Mini Trailer Design/Creation Roles to be assigned_
 
 _3. Present research on horror genre_
 
-**Next Meeting Friday 9th October 2020, 10am, Microsoft Teams**
+**Next Meeting Friday 9th October 2020, 10 am, Microsoft Teams**
 
 
-# Meeting 3 - Friday 9th October 2020, 10am, Microsoft Teams
+# Meeting 3 - Friday 9th October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - GitHub Wiki Set Up
 
-GitHub Wiki was set up and required pages were created. Drafts of the first couple of meetings were added and the draft for the Artefact Concept And Vision was created. The full version of the Artefact and Concept page will be finalised and updated during the gaps between meetings. After each meeting the basic notes of the minutes will be added and then later updated and expanded to better reflect the meeting.
+GitHub Wiki was set up, and required pages were created. Drafts of the first couple of meetings were added, and the draft for the Artefact Concept And Vision was created. The full version of the Artefact and Concept page will be finalised and updated during the gaps between meetings. After each meeting, the basic notes of the minutes will be added and then later updated and expanded to reflect the meeting better.
 
 ### Item 2 - Mini Trailer Roles
 
-A discussion was had on each persons tasks and roles when it comes to the mini trailer. However these are subject to change.
+A discussion was had on each person's tasks and roles when it comes to the mini trailer. However, these are subject to change.
 
 Daisy:
 > * Storyboard - Shot details & SFX/Music
@@ -196,7 +197,7 @@ Quang:
 The general research into the horror genre was pulled together and placed into a diagram.
 >INSERT LINK<
 
-Everyone will look into the games/movies in the diagram that they are unfamiliar with so that everyone has a base understanding on themes, style and mechanics. This will be important to do before the next meeting so that a fuller discussion on everyone's preferences can be had.
+Everyone will look into the games/movies in the diagram that they are unfamiliar with so that everyone has a base understanding of the themes, style and mechanics. This will be important to do before the next meeting so that a fuller discussion on everyone's preferences can be had.
 
 
 ### Item 4 - Next Meeting
@@ -208,48 +209,48 @@ _2. Group Work Style/Ethic Plan_
 **Next Meeting Sunday 11th October 2020, Microsoft Teams**
 
 
-# Meeting 4 - Sunday 11th October 2020, 2pm, Microsoft Teams
+# Meeting 4 - Sunday 11th October 2020, 2 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Sub Genre & Style Research
 
-After taking a deeper look into the different horror sub genres and different styles the general group consensus was for the movie and game to definitely be 2D rather than using 3D models. This decision was come to because having the movie and game in the 2D Anime style (rather than 3D) would allow for a more flexible approach when it comes to design and implementation. As well as each member of the team having more experience working in 2D games and general art. 
+After taking a more in-depth look into the different horror sub-genres and different styles, the general group consensus was for the movie and game to be in 2D rather than using 3D models. This decision was come to because having the movie and game in the 2D Anime style would allow for a more flexible approach, especially when it comes to design and implementation. As well, each member of the team has more experience working in 2D games and art. 
 
-The discussion continued looking into the sub-genre of horror we wish to achieve. Going with the Anime art style it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
+The discussion continued looking into the sub-genre of horror we wish to achieve. Going with the Anime art style, it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
 
-Narrowing down the items on the diagram (link in previous meetings minutes) we decided that before the next non-lecture based meeting we would all do research into the design, style, tropes and themes of these four games in particular.
+Narrowing down the items on the diagram (link in previous meetings minutes) we decided that before the next non-lecture based meeting we would all research the design, style, tropes and themes of these four games in particular.
 
-> *  Mad Father (insert ref?)
+> *  Mad Father (REF)
 A small RPG Survival game.
 
-> * Doki Doki Literature Club
+> * Doki Doki Literature Club (REF)
 An interactive narrative game. More of a psychological horror. Gore heavy and unsettling imagery
 
-> * Corpse Party Series
-Another RPG style game, with player choice and multiple endings. Has a total of five games. Includes a four part mini series taking place in an alternate time line. Uses Japanese folklore for the story. Gore Heavy.
+> * Corpse Party Series (REF)
+Another RPG style game, with player choice and multiple endings. Has a total of five games. Includes a four-part mini-series taking place in an alternate timeline. Uses Japanese folklore for the story. Gore Heavy.
 
-> * Silent Hill Series
-Spanning over multiple games and movies which tie together. Each game plays on the player characters mental state (fears, depression, etc). A world that changes from normal and somewhat safe, to dark, deadly and scary. Ionic sound design and music. Games are also quite cinematic.
+> * Silent Hill Series (REF)
+It is spanning over multiple games and movies which tie together. Each game plays on the player characters mental state (fears, depression, etc.). A world that changes from a familiar and somewhat safe place, into a dark, deadly and scary. Ionic sound design and music. Games are also quite cinematic.
 
 
 ### Item 2 - Group Work Style / Ethic Discussion
 
-There was a brief discussion on if there was a particular work style or ethic we wished to use when working as team. Rather than having a team leader we decided to lean more towards the Agile Method.
+There was a brief discussion on if there was a particular work style or ethic we wished to use when working as a team. Rather than having a team leader, we decided to lean more towards the Agile Method.
 
 Delivering little and often, making it possible to test frequently. 
 Delivering smaller but better Quality pieces of work rather than lots of lower quality pieces.
-Being flexible and adaptable to possible changes in the deliverable's and work environment.
+Being flexible and adaptable to possible changes in the deliverables and work environment.
 Self Organisation
 Open and honest with the team if help is needed
-Open and honest with the team if there is a reason as to why work can't/isn't done.
+Open and honest with the team if there is a reason as to why work can't/ isn't done.
 
-There was also a discussion about the possibility of working as only a three man team. With this possibility in mind taking small realistic steps will be the way forward. Everyone is open to the idea of possibility some very small overlap in roles to help with the work load, and the possibility of having to down scale the idea to be more manageable.
+There was also a discussion about the possibility of working as only a three-person team. With this possibility in mind taking small, realistic steps will be the way forward. Everyone is open to the idea of possibility some minimal overlap in roles to help with the workload and the possibility of having to scale the idea down to be more manageable.
 
 
 ### Item 3 - Other Business
 
-A group google drive account was set up and shared to make it easier to share and edit other documents and files that can't necessarily be done through GitHub or other group management means.
+A group google drive account was set up and shared to make it easier to share and edit other documents and files that cannot necessarily be done through GitHub or other group management means.
 
 Twice a week meetings are agreed on working well so far. Fridays and Sundays are acceptable for everyone. Open to possible mid-week or early week meetings on top of the current meeting plan to ensure less time between each meeting. Mondays or Wednesdays would be ideal.
 
@@ -260,11 +261,10 @@ _1.Task List Management_
 
 _2. Conceptual Model_
 
-**Next Meeting Friday 16th October 2020, 10am, Microsoft Teams**
+**Next Meeting Friday 16th October 2020, 10 am, Microsoft Teams**
 
 
-
-# Meeting 5 - Friday 16th October 2020, 10am, Microsoft Teams
+# Meeting 5 - Friday 16th October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
@@ -274,11 +274,11 @@ Group and task list board created on Trello. Trailer Tasks (Listed in meeting 3)
 
 This will be further discussed, expanded and refined. Deadline dates will also need to be added.
 
-The possibility of scaling down to just having a website with the trailer, poster and game on rather than having a website and an app due was addressed. We were heavily encouraged to do so, especially with there being a real possibility that we might be becoming a three person team.
+The possibility of scaling down to just having a website with the trailer, poster and game on rather than having a website and an app due was addressed. We were heavily encouraged to do so, especially with there being a real possibility that we might be becoming a three-person team.
 
 ### Item 2 - Conceptual Model
 
-For the conceptual model interaction modes and interface paradigms where discussed today. When it comes to the key parts of the Artefact that we are creating we concluded that we would be using a hybrid of interaction modes.
+For the conceptual model, interaction modes and interface paradigms were discussed today. When it comes to the key parts of the Artefact that we are creating, we concluded that we would be using a hybrid of interaction modes.
 
 * Manipulation/Navigation:
 > * Game
@@ -290,116 +290,128 @@ For the conceptual model interaction modes and interface paradigms where discuss
 >* Poster
 
 
-Next was the interface paradigms. With our in mind Artefact the two Interface Paradigms that we plan to use are Graphical User Interface & Multimedia. The base idea of having a website with a game and trailer in-bedding within automatically makes the project multimedia where graphical user interfaces will be needed to function
+Next was the interface paradigms. With our in mind Artefact, the two Interface Paradigms that we plan to use are Graphical User Interface & Multimedia. The base idea of having a website with a game and trailer in-bedding within automatically makes the project multimedia where graphical user interfaces will be needed to function
 
 
 ### Item 3 - Next Meeting
 
 _1. Discussion & Decision on base style/sub-genre of game/movie_
 
-_2. Discussion on base pages on website_
+_2. Discussion on-base pages on website_
 
 _3. Expansion on task list & management_
 
-**Next Meeting Sunday 18th October 2020, 8pm, Microsoft Teams**
+**Next Meeting Sunday 18th October 2020, 8 pm, Microsoft Teams**
 
 
-# Meeting 6 - Sunday 18th October 2020, 8am, Microsoft Teams
+# Meeting 6 - Sunday 18th October 2020, 8 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa & Quang
 
 ### Item 1 - Style/Sub-genre 
 
-The group had a discussion on different styles and sub genres of horror, and different styles game play. The overall consensus was that the games style will be an 2D Survival/Puzzle game, taking heavy inspiration from the game series Corpse Party. As for the sub genre of the movie trailer (which the game will be based around) a zombie genre was suggested, and the group agreed to more research into this sub genre in particular. 
+The group discussed different styles and sub-genres of horror and different styles of gameplay. The overall consensus was that the style of the game would be a 2D Survival/Puzzle game, taking heavy inspiration from the game series Corpse Party. As for the sub-genre of the movie trailer (which the game will be based around), a zombie genre was suggested. The group agreed to do more research into this sub-genre in particular. 
 
 ### Item 2 - Website Pages
 
-To get an idea of look of the website, the group discussed what pages on the website would be necessary and what other ideas could be implemented if time allows. The four pages which are a must have are home, trailer, game and about. The about page will include the poster and other art work promoting the movie. Pages that the group would like to have, but will only implement if there is time for it are; a shop and possibly the ability to create a personal profile.
+To get an idea of the look of the website, the group discussed what pages on the website would be necessary and what other ideas could be implemented if time allows. The four pages which are a must-have are home, trailer, game and about. The about page will include the poster and other artwork promoting the movie. Pages that the group would like to have, but will only implement if there is time for it; a shop and possibly the ability to create a personal profile.
 
 ### Item 3 - Task List & Management
 
 Quang shared what his skills are the group discussed the best possible tasks for his roles. His skills include coding (for games and websites), video editing, some sound editing and implementing animation in Adobe After Effects. 
 
-Since the development of an App has been dropped from the Artefact, Quang will need new tasks to do and the Treelo task management page will need to be updated to reflect this. This will be done in the coming week by Vanessa.
+Since the development of an App has been dropped from the Artefact, Quang will need new tasks to do, and the Treelo task management page will need to be updated to reflect this. This will be done in the coming week by Vanessa.
 
 ### Item 4 - Next Meeting
 
-_1. Before the next meeting everyone is do research further into the zombie genre of horror_
+_1. Before the next meeting, everyone is doing research further into the zombie genre of horror_
 
 _2. MoSCoW list created_
 
-**Next Meeting Friday 23rd October 2020, 10am, Microsoft Teams**
+**Next Meeting Friday 23rd October 2020, 10 am, Microsoft Teams**
 
 
-# Meeting 7 - Friday 23rd October 2020, 10am, Microsoft Teams
+# Meeting 7 - Friday 23rd October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - MoSCow List
 
-During this meeting the main focus was on starting the MoSCow list. Putting all of our Functional and Non-Functional requirements on to one form and labelling each part with how vital they are to complete in this project. The list was not completed during this meeting, so over the next couple of days everyone in the group will be thinking about what functional and non-functional requirements the Artefact will (or we would at least like) it to have. Everyone will bring their ideas together during the next meetings and the MoSCoW list will be mostly finished. 
+During this meeting, the main focus was on starting the MoSCow list. Putting all of our Functional and Non-Functional requirements on one form and labelling each part with how vital they are to complete in this project. The list was not completed during this meeting, so over the next couple of days, everyone in the group will be thinking about what functional and non-functional requirements the Artefact will (or we would at least like) it to have. Everyone will bring their ideas together during the next meetings, and the MoSCoW list will be mostly finished. 
 
-The list will also need maintaining and updating as the project develops. Everyone has agree to all chip in on keeping the list as up to date as possible and informing the group when they have updated it.
+The list will also need maintaining and updating as the project develops. Everyone has agreed to all chip in on keeping the list as up to date as possible and informing the group when they have updated it.
 
 ### Item 2 - Other Business
 
-A discussion was had on a key part of the Artefact, the movie trailer. The discussion was about possibly changing the Animated movie trailer, to a trailer for the game. Vanessa brought it to attention when Mia mentioned drawing the animation frame by frame, which would result in Mia alone needing to draw several hundred frames on her own, while also making assets for the game, website and any other projects she would be working on at the time of development. 
+A discussion was had on a vital part of the Artefact, the movie trailer. The discussion was about possibly changing the Animated movie trailer, to a trailer for the game. 
 
-Having a animated movie trailer was then deemed un-realistic by the group overall, and agreed it would be putting far to much pressure and work onto Mia as the solo Artist of the group. 
+It was brought to attention when Mia mentioned drawing the animation frame by frame. This would result in Mia, alone needing to draw several hundred frames on her own, while also making assets for the game, website and any other projects she would be working on at the time of development. 
 
-The group decided switch from an Animated movie trailer, to a trailer for the game. The small game on the website will be a demo of the full game the trailer adversities.  
+Having an animated movie trailer was then deemed un-realistic by the group overall, and agreed it would be putting far to much pressure and work onto Mia as the Solo Artist of the group. 
+
+The group decided to switch from an Animated movie trailer to a trailer for the game. The small game on the website will be a demo of the full game the trailer adversities.  
 
 ### Item 3 - Next Meeting
 
 _1. Finish Up the MoSCoW List_
 
-**Next Meeting Monday 26th October 2020, 6pm, Microsoft Teams**
+**Next Meeting Monday 26th October 2020, 6 pm, Microsoft Teams**
 
-# Meeting 8 - Monday 26th October 2020, 6pm, Microsoft Teams
+# Meeting 8 - Monday 26th October 2020, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - MoSCoW List
 
-The group brought together all the individual thoughts and ideas, and complied them onto the single MoSCoW document. This document has been placed within the groups google doc drive, for everyone to access and edit until it is completed and ready to be placed onto the wiki. On Friday 30th October the group will present the list and receive feedback to make sure the information on it is correct and presented well.
+The group brought together all the individual thoughts and ideas and complied them onto the single MoSCoW document. This document has been placed within the group's google doc drive, for everyone to access and edit until it is completed and ready to be placed onto the wiki. On Friday 30th October the group will present the list and receive feedback to make sure the information on it is correct and presented well.
 
 ### Item 2 - Other Business
 
 Daisy and Mia checked through Vanessa's edited version of the Artefact Concept And Vision.
 
-The group discussed and agreed that it would be better beneficial to hold meeting mid week (Tuesday or Wednesday), rather than Sundays or Mondays to allow more time between the Friday meeting and next. This will allow for more work/research to be done in-between the two meetings.
+The group discussed and agreed that it would be better beneficial to hold meeting mid-week (Tuesday or Wednesday), rather than Sundays or Mondays to allow more time between the Friday meeting and next. This will allow for more work/research to be done in-between the two meetings.
 
 ### Item 3 - Next Meeting
 
 _1. Complete Research into websites that host game demos and/or promote a game_
 
-**Next Meeting Friday 30th October 2020, 10am, Microsoft Teams**
+**Next Meeting Friday 30th October 2020, 10 am, Microsoft Teams**
 
-# Meeting 9 - Friday 30th October 2020, 10am, Microsoft Teams
+# Meeting 9 - Friday 30th October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Website Wire Frame, Navigation and Research
 
-Rough sketches for the website wire frame is started by discussing existing website designs and styles. The websites that were researched, all fitted around the idea and theme of promoting a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme through out making the brand and genre of the series easily recognisable.
+Rough sketches for the website wireframe is started by discussing existing website designs and styles. The websites that were researched were all created for the promotion of a game. The conclusion that was reached was the layout would be similar to the following websites: F1 (REF), Among Us (REF), FNAF AR (REF) and Call of Duty (REF). These websites have a clean and clear layout, making navigating the website simple for the user. When it comes to style and the use of colour and typography, the Corpse Party (REF?) website would be a strong inspiration. Corpse Party as a brand, game series and website have a constant theme throughout making the brand and genre of the series easily recognisable.
 
-Once the research had been completed the story boarding for the website navigation has begun.
+Once the research had been completed, the storyboarding for website navigation has begun.
 
 
 ### Item 2 - Storyboard - Trailer
 
-For the trailer storyboard, the games characters, location and a rough story were created to help in decide what imagery and information would be required for the storyboard. This in turn will help when it comes to designing the level map and how the level will flow/what will happen within the game. It was decided before a full storyboard would be made, a mood board will be created. Once the mood board has been created these images can be reused for the trailer and possibly cut scenes/still shots within the game itself. The mood board images will be paired with game play visuals for the final creation for the trailer.
+The games characters, location and a rough story were created to help in deciding what imagery and information would be required for the trailers storyboard. 
+
+Amount of character: 8
+Protagonists: 7
+Antagonist: 1
+
+Location: Haunted Mansion & grounds
+
+Story:  Group of friends visit a haunted mansion, where a girl once died. Stories of zombies and ghosts haunting the building are known far and wide. The friends decide to check the place out and stay the night. One of the friends go missing, and the group splits off into smaller groups to find their friend. They talk to and also get attacked by ghosts and what appears to be zombies during their search.
+
+In turn, this will help when it comes to designing the level map and how the level will flow/what will happen within the game. It was decided before a full storyboard would be made, a mood board will be created. Once the mood board has been created, these images can be reused for the trailer and possibly cut scenes/still shots within the game itself. The mood board images will be paired with gameplay visuals for the final creation for the trailer.
 
 ### Item 3 - Game Mechanics
 
-The core mechanics that needed to be within the game were discussed. A list was created and placed on Trello to help keep track of which ones (if any) are finalised and implemented into the build of the game:
+The core mechanics that needed to be within the game were discussed. A list was created and placed on Trello to help keep track of which ones will be used.
 
 >* Movement (WSAD)
 >* Inventory (I) 
 >* Dialogue (Space = Next) 
 >* Use Items (Text box asking if you wish to use item will appear)
 >* Enemy AI (Patrol, Follow, Teleport and Run Away)
->* Game Over (Player dies, return to check point?)
+>* Game Over (Player dies, returns to the checkpoint?)
 >* Restart
 >* Save & Load /Check Point
 >* Quick Time Event ( Pressing X)
@@ -408,33 +420,33 @@ The core mechanics that needed to be within the game were discussed. A list was 
 
 ### Item 4 - Next Meeting
 
-_1. Wire frame for website to be completed (Low Fidelity)_
+_1. Wireframe for the website to be completed (Low Fidelity)_
 _2. Level Design Discussion_
 
-**Next Meeting Wednesday 4th November 2020, 3pm, Microsoft Teams**
+**Next Meeting Wednesday 4th November 2020, 3 pm, Microsoft Teams**
 
-# Meeting 10 - Wednesday 4th November 2020, 3pm, Microsoft Teams
+# Meeting 10 - Wednesday 4th November 2020, 3 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
 ### Item 1 - Website Wire Frame
 
-The low fidelity of the website wire frame are completed, and uploaded to the wiki. Discussion on the final choices for the colours of the website are had. The decision was to stick with the darker blues and reds as the core colours, with having the text in a contrasting colour, either white or grey. After looking at a couple of designs using these colours white was chosen as it would be easy for the user to see against the dark backgrounds and buttons. 
+The low fidelity of the website wireframes are completed and uploaded to the wiki. Discussion on the final choices for the colours of the website is had. The decision was to stick with the darker blues and reds as the core colours, with having the text in a contrasting colour, either white or grey. After looking at a couple of designs using these colours, white was chosen as it would be easy for the user to see against the dark backgrounds and buttons. 
 
-A set font type still needs to be chosen, the group will individually do research on different fonts that can be used within the website, game and trailer so that these can be added to the prototypes and cataloged for later use. 
+Font types still need to be chosen; the group will individually research different fonts that can be used within the website, game and trailer so that these can be added to the prototypes and catalogued for later use. 
 
 ### Item 2 - Game UI
 
-For the games the UI the same colours that are on the website will be used. Creating consistency when it comes to theme and brand identity. The UI will feature designs using classic horror tropes and themes such as gravestones, bats and dead trees. The start page for the game will feature the building that the game will be taking place in, along with having the title placed above it. 
+For the games, the UI the same colours that are on the website will be used—creating consistency when it comes to theme and brand identity. The UI will feature designs using classic horror tropes and themes such as gravestones, bats and dead trees. The start page for the game will feature the building that the game will be taking place in, along with having the title placed above it. 
 
 ### Item 3 - Update MoSCoW List
 
-The MoSCoW list was updated adding in the functions the user will be able to perform within the games, along with expanding on the non-functional requirements further as the group realised this area of the list had previously been neglected. Before uploading the list to the wiki for feedback, the group decided in a future meeting (within the next couple of weeks) the list will be revisited and finalised. Overall the group is still unsure all the requirements on the list have been met and will seek feedback.
+The MoSCoW list was updated adding the functions the user will be able to perform within the games, along with expanding on the non-functional requirements further as the group realised this area of the list had previously been neglected. Before uploading the list to the wiki for feedback, the group decided in a future meeting (within the next couple of weeks) the list will be revisited and finalised. Overall the group is still unsure all the requirements on the list have been met and will seek feedback.
 
 ### Item 4 - Next Meeting
 
 _1. Go over what has been completed so far_
-_2. Expand on Trello what exactly need to be completed_
+_2. Expand on Trello what exactly needs to be completed_
 
-**Next Meeting Friday 6th November 2020, 12pm, Microsoft Teams**
+**Next Meeting Friday 6th November 2020, 12 pm, Microsoft Teams**
 
