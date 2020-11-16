@@ -527,7 +527,7 @@ The following things MUST be completed by the next meeting:
 > * Loading Screen UI
 > * Poster - Draft
 
-Item 4 - Next Meeting
+### Item 4 - Next Meeting
 
 _1. The majority of prototypes to be completed_
 
@@ -536,3 +536,53 @@ _2. Go through exact colours and fonts that will be used_
 _3. Discussion on tasks to be completed_
 
 **Next Meeting Sunday 15th November 2020, 10 am, Microsoft Teams**
+
+# Meeting 14 - Friday 15th November 2020, 6 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa & Quang
+
+### Item 1 - Completed Prototypes
+
+All the prototypes listed within the previous meeting's notes have been completed and are due to be uploaded to the wiki. These will be uploaded before the next meeting, allowing some time in case of any last-minute edits. 
+
+When it comes to the level design, there are not just different maps completed, but two flow charts. One is a wireframe of the map, the other a wireframe of the level when it comes to gameplay. The chart goes in-depth as to what happens within each room, how to complete puzzles, obtained items and required items.
+
+The UI for the loading screen, inventory and dialogue box have been completed, bar some potential colour and font changes. If these do change, then both version will be uploaded showing the differences within the designs.
+
+The poster for the website has almost been completed. Final decisions on colour and font still need to be chosen for it to be completed.
+
+The storyboard for the website navigation has been completed and is due to be uploaded.
+
+### Item 2 - Game Trailer
+
+Using the mood board previously created and uploaded as a game cinematic storyboard instead, a new storyboard for the trailer is in progress. The drawing section of it will be completed on by Tuesday 17th the latest, and then the text information (music, SFX and description) will be added by the next meeting. 
+
+The trailer will mostly consist of gameplay footage and needs to be storyboarded. So that when it comes to the creation of the trailer, there is a plan in place.
+
+### Item 3 - Colour & Fonts
+
+The colours for the website and game were decided a while ago. However, every member of the group has taken note of which exact shades are used (RGB scale), so there every piece of work for the Artefact is consistent. The shades used are:
+
+> * Red - #53000E
+> * Blue - #000043
+> * Green - #3B542D
+
+When it came to fonts, it was decided a while ago that for the website non-header text and most of the dialogue boxes within the games a Serif or Slab Serif font, so that is clear and easy for the user to read. While the fonts for the games UI and possible headers for the website could be Ornamental to help carry the theme and horror style the Artefact is aimed towards. 
+
+Exact Ornamental fonts considered are:
+
+> *Party let plain font 
+> *Mistral font
+> *Rebucked font
+> *Ransom font
+>*Think Nothing font
+>*Fiendish font
+>*Grimly fiendish font
+
+### Item 4 - Next Meeting
+
+_1. Everything previously mentioned being uploaded to the wiki_
+
+_2. Begin the Heuristic Evaluation_
+
+**Next Meeting Wednesday 18th November 2020, 6 pm, Microsoft Teams**
