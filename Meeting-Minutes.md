@@ -571,13 +571,13 @@ When it came to fonts, it was decided a while ago that for the website non-heade
 
 Exact Ornamental fonts considered are:
 
-> *Party let plain font 
-> *Mistral font
-> *Rebucked font
-> *Ransom font
->*Think Nothing font
->*Fiendish font
->*Grimly fiendish font
+>* Party let plain font 
+>* Mistral font
+>* Rebucked font
+>* Ransom font
+>* Think Nothing font
+>* Fiendish font
+>* Grimly fiendish font
 
 ### Item 4 - Next Meeting
 
