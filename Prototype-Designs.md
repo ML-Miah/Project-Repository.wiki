@@ -115,6 +115,9 @@ High:
 # Storyboard Concept(s) 
 
 Game Cinematic Storyboard: https://pasteboard.co/JA9ZqLt.jpg
+
 Website Navigation: https://pasteboard.co/JAEah4R.png
+
 Game Trailer Storyboard: https://pasteboard.co/JAEb0Gj.png
+
 Game UI Inventory and speech box designs for website game: https://pasteboard.co/JAE9NRI.png
