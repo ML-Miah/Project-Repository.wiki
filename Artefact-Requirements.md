@@ -11,7 +11,7 @@ The list below is the functional and non-functional requirements.
 | **User Function**                      |                  |
 | 1.  Purchase Merchandise               |        C         |
 | 2.  Play Game Demo                     |        M         |
-| 3.  Website Interaction                |        M         |
+| 3.  Website Navigation                 |        M         |
 | 4.  Watch Game Trailer                 |        M         |
 | 5.  Detail about the Game              |        S         |
 | 6.  Advertising Poster                 |        S         |
