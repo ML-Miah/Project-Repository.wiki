@@ -18,6 +18,19 @@ The list below is the functional and non-functional requirements.
 | 10. Save in Game                       |        C         |
 | 11. Change Settings in Game            |        S         |
 | 12. Interact with Rooms and Characters |        M         |
+|                                        |                  |
+| **Process**                            |                  |
+| 1.  Database of Profiles               |        W         |
+| 2.  Game Coding - C#                   |        M         |
+| 3.  HTML and CSS Script for Website    |        M         |
+| 4.  Video and Sound Design             |        M         |
+|                                        |                  |
+| **Security**                           |                  |
+| 1.  Encryption Security - Store        |       S/M        |
+| 2.  Admin Only Access Levels           |        M         |
+| 3.  Username and Password Encryption   |        W         |
+| 4.  Encryption on Saving Data in Game  |        W         |
+
 
 
 
