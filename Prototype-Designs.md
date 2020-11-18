@@ -121,3 +121,7 @@ Website Navigation: https://pasteboard.co/JAEah4R.png
 Game Trailer Storyboard: https://pasteboard.co/JAEb0Gj.png
 
 Game UI Inventory and speech box designs for website game: https://pasteboard.co/JAE9NRI.png
+
+## Game Assets 
+
+Scene Assets: https://pasteboard.co/JAYdrsO.png
