@@ -16,11 +16,13 @@ The list below is the functional and non-functional requirements.
 | 5.  Read Details about the Game        |        M         |
 | 6.  View Advertising Poster            |        S         |
 | 7.  Create a membership profile        |        W         |
-| 8.  Move in Game                       |        M         |
+| 8.  Download Assets                    |        M         |
 | 9.  Use and Inspect Items in Game      |        M         |
-| 10. Save in Game                       |        C         |
+| 10. Move in Game                       |        M         |
 | 11. Change Settings in Game            |        S         |
-| 12. Interact with Rooms and Characters |        M         |
+| 12. Interact with Quicktime Events     |        M         |
+| 13. Save in Game                       |        C         |
+| 14. Interact with Rooms and Characters |        M         |
 |                                        |                  |
 | **Process**                            |                  |
 | 1.  Database of Profiles               |        W         |
