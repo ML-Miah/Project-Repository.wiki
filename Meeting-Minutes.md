@@ -586,3 +586,29 @@ _1. Everything previously mentioned being uploaded to the wiki_
 _2. Begin the Heuristic Evaluation_
 
 **Next Meeting Wednesday 18th November 2020, 6 pm, Microsoft Teams**
+
+# Meeting 15 - Wednesday 18th November 2020, 6 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa 
+
+### Item 1 - Heuristic Evaluation
+
+The group first discussed which three user functions (that must be included within the artefact) would be evaluated. The three chosen are:
+> * Navigate through the website
+> * Read Details about the game (how to play)
+> * Download Assets (featured within the game)
+
+Once these three user functions were chosen the group discussed the five different heuristics would be used for the evaluate. As a group further research was one into each heuristic, so make sure everyone understood what they meant and how they would be relevant to the prototypes created and the artefact as a whole. 
+
+All five were chosen from the list of Nielsen's 10 Usability Heuristics list, as it was felt this list would be most relevant to the core part of the artefact (the website).
+
+The five chosen are:
+> * Consistency and Standards
+> * Aesthetic and Minimalist Design
+> * Recognition rather than recall
+> * Match between system and the real world
+> * Help and Documentation
+
+Once all the user functions and heuristics were decided the meeting end and the group split off to work on their own evaluations.
+
+Next meeting??
