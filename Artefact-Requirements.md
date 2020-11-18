@@ -1,3 +1,5 @@
+> 
+***
 # Requirements 
 
 The list below is the functional and non-functional requirements. 
@@ -48,6 +50,27 @@ The list below is the functional and non-functional requirements.
 
 
 
+| Non-Functional Requirements            | Priority (MoSCoW |
+| -------------------------------------- | ---------------- |
+|                                        |                  |
+| **Performance**                        |                  |
+| 1.  Work on a Desktop                  |        M         |
+| 2.  File Size for Game is Compatible   |        S         |
+| 3.  Code Performance is Functional     |        M         |
+| 4.  No Lagging within Website or Game  |        S         |
+|                                        |                  |
+| **Design**                             |                  |
+| 1.  Volume adjustable by User          |        C         |
+| 2.  Compatible Operating Systems       |        S         |
+| 3.  No Errors within Coding            |        M         |
+| 4.  Clear layout of Navigation         |        M         |
+|                                        |                  |
+| **Quality**                            |                  |
+| 1.  Serve multiple users               |        S         |
+| 2.  No Loss of Game Picture Quality    |        S         |
+| 3.  Image Quality on Website           |        S         |
+| 4.  Sound Quality                      |        S         |
+|                                        |                  |
 
 
 
