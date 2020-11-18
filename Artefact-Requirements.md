@@ -13,7 +13,7 @@ The list below is the functional and non-functional requirements.
 | 2.  Play Game Demo                     |        M         |
 | 3.  Navigate the Website               |        M         |
 | 4.  Watch Game Trailer                 |        M         |
-| 5.  Detail about the Game              |        S         |
+| 5.  Read Detail about the Game         |        M         |
 | 6.  View Advertising Poster            |        S         |
 | 7.  Create a membership profile        |        W         |
 | 8.  Move in Game                       |        M         |
