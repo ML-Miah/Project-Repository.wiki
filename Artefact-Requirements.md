@@ -34,11 +34,11 @@ The list below is the functional and non-functional requirements.
 |                                        |                  |
 | **User Interface**                     |                  |
 | 1.  Text field on Website - Information|        M         |
-| 2.  Admin Only Access Levels           |        S         |
-| 3.  Username and Password Encryption   |        M         |
-| 4.  Encryption on Saving Data in Game  |        M         |
-| 5.  Encryption on Saving Data in Game  |        M         |
-| 6.  Encryption on Saving Data in Game  |        M         |
+| 2.  Dark Theme through Game and Website|        S         |
+| 3.  Sound in Trailer, Game and Demo    |        M         |
+| 4.  Buttons in Game and Website        |        M         |
+| 5.  Typography and Style               |        M         |
+| 6.  Logo                               |        M         |
 
 
 
