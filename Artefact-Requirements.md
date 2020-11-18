@@ -39,6 +39,12 @@ The list below is the functional and non-functional requirements.
 | 4.  Buttons in Game and Website        |        M         |
 | 5.  Typography and Style               |        M         |
 | 6.  Logo                               |        M         |
+|                                        |                  |
+| **External Interface**                 |                  |
+| 1.  App Integration                    |        W         |
+| 2.  Hardware Integration               |        C         |
+| 3.  Sound Effects for Game and Website |        C         |
+| 4.  Software Integration               |        C         |
 
 
 
