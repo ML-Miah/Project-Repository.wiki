@@ -5,6 +5,7 @@ The list below is the functional and non-functional requirements.
 
 | Functional Requirements                | Priority (MoSCoW |
 | -------------------------------------- | ---------------- |
+|                                        |                  |
 | **User Function**                      |                  |
 | 1.  Purchase Merchandise               |        C         |
 | 2.  Play Game Demo                     |        M         |
@@ -30,6 +31,15 @@ The list below is the functional and non-functional requirements.
 | 2.  Admin Only Access Levels           |        M         |
 | 3.  Username and Password Encryption   |        W         |
 | 4.  Encryption on Saving Data in Game  |        W         |
+|                                        |                  |
+| **User Interface**                     |                  |
+| 1.  Text field on Website - Information|        M         |
+| 2.  Admin Only Access Levels           |        S         |
+| 3.  Username and Password Encryption   |        M         |
+| 4.  Encryption on Saving Data in Game  |        M         |
+| 5.  Encryption on Saving Data in Game  |        M         |
+| 6.  Encryption on Saving Data in Game  |        M         |
+
 
 
 
