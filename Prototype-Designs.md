@@ -107,7 +107,7 @@ High:
 
 Low:
 
-Medium: https://snipboard.io/tdD8Ac.jpg
+Medium: https://snipboard.io/2Hp4k1.jpg
 
 High:
 
