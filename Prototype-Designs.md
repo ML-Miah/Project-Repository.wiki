@@ -57,7 +57,7 @@ Loading Screen: https://snipboard.io/AnDQgJ.jpg
 
 Low:
 
-Medium: https://snipboard.io/zqV3JM.jpg
+Medium: https://snipboard.io/ods7Vv.jpg
 
 High:
 
