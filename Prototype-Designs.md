@@ -112,7 +112,7 @@ Medium: https://snipboard.io/2Hp4k1.jpg
 High:
 
 
-# Storyboard Concept(s) 
+# Storyboard Concepts 
 
 Game Cinematic Storyboard: https://pasteboard.co/JA9ZqLt.jpg
 
