@@ -113,14 +113,14 @@ High:
 
 # Storyboard Concepts 
 
-Game Cinematic Storyboard: https://pasteboard.co/JA9ZqLt.jpg
+Game Cinematic Storyboard: ![High Fidelity Game Cinematic ](https://pasteboard.co/JA9ZqLt.jpg)
 
-Website Navigation: https://pasteboard.co/JAEah4R.png
+Website Navigation: ![Website Navigation](https://pasteboard.co/JAEah4R.png)
 
-Game Trailer Storyboard: https://pasteboard.co/JAEb0Gj.png
+Game Trailer Storyboard: ![Game Trailer](https://pasteboard.co/JAEb0Gj.png)
 
-Game UI Inventory and speech box designs for website game: https://pasteboard.co/JAE9NRI.png
+Game UI Inventory and speech box designs for website game: ![Game UI Inventory and Speech Boxes](https://pasteboard.co/JAE9NRI.png)
 
 ## Game Assets 
 
-Scene Assets: https://pasteboard.co/JAYdrsO.png
+Scene Assets: ![Game Assets](https://pasteboard.co/JAYdrsO.png)
