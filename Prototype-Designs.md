@@ -113,7 +113,7 @@ High:
 
 # Storyboard Concepts 
 
-Game Cinematic Storyboard: ![High Fidelity Game Cinematic ](https://pasteboard.co/JA9ZqLt.jpg)
+Game Cinematic Storyboard: ![Cinematic](https://pasteboard.co/JA9ZqLt.jpg)
 
 Website Navigation: ![Website Navigation](https://pasteboard.co/JAEah4R.png)
 
