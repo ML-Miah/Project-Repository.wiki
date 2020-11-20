@@ -16,13 +16,13 @@ Medium Fidelity: https://snipboard.io/N5vW3A.jpg
 
 Low Fidelity: https://pasteboard.co/Jzbx1S1.png
 
-Medium Fidelity: https://snipboard.io/FWd9Qs.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/FWd9Qs.jpg)
 
 **Assets Page:** 
 
 Low Fidelity: https://pasteboard.co/JzbxgCb.png
 
-Medium Fidelity: https://snipboard.io/MJWDhT.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
 
 **Store Page:**
 
