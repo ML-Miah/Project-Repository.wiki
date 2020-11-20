@@ -90,7 +90,8 @@ High:
 
 Low:
 
-Medium: https://snipboard.io/cQbydp.jpg
+Medium: https://snipboard.io/cQbydp.jpg 
+* (https://pasteboard.co/JBe9QpB.png)
 
 High:
 
