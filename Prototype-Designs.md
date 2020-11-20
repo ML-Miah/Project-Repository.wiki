@@ -10,7 +10,7 @@ Medium Fidelity: ![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
 
 Low Fidelity: https://pasteboard.co/JzbwQc7.png
 
-Medium Fidelity: https://snipboard.io/N5vW3A.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/N5vW3A.jpg)
 
 **Game Page:**
 
@@ -28,29 +28,28 @@ Medium Fidelity: ![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
 
 Low Fidelity: https://pasteboard.co/JzbxrBs.png
 
-Medium Fidelity: https://snipboard.io/Zb2zrB.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/Zb2zrB.jpg)
 
 **Store Checkout Page:**
 
 Low Fidelity: https://snipboard.io/Fkd4J7.jpg
 
-Medium Fidelity: https://snipboard.io/xy0pZW.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 
 
 # Game Menu Designs
 
-Main Menu: https://snipboard.io/ed7t4k.jpg
+Main Menu: ![Main Menu](https://snipboard.io/ed7t4k.jpg)
 
-Pause Menu: https://snipboard.io/D2bkQx.jpg
+Pause Menu: ![Pause Menu](https://snipboard.io/D2bkQx.jpg)
 
-Game Over Menu: https://snipboard.io/e13y4g.jpg
+Game Over Menu: ![Game Over Menu](https://snipboard.io/e13y4g.jpg)
 
-Settings Menu: https://snipboard.io/pru6aB.jpg
+Settings Menu: ![Settings Menu](https://snipboard.io/pru6aB.jpg)
 
-Controls Menu: https://snipboard.io/1H6ngw.jpg
+Controls Menu: ![Controls Menu](https://snipboard.io/1H6ngw.jpg)
 
-Loading Screen: https://snipboard.io/AnDQgJ.jpg
-
+Loading Screen: ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
 # Game Maps
 
 **Overall:**
