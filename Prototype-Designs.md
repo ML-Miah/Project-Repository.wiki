@@ -4,7 +4,7 @@
 
 Low Fidelity: https://pasteboard.co/JzbwlXa.png
 
-Medium Fidelity: https://snipboard.io/KrB2PL.jpg
+Medium Fidelity: ![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
 
 **About Page:** 
 
