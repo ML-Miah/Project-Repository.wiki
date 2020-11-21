@@ -36,33 +36,39 @@ Low Fidelity: https://snipboard.io/Fkd4J7.jpg
 
 Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 
-
-# Game Menu Designs
-
-Main Menu: ![Main Menu](https://snipboard.io/ed7t4k.jpg)
-
-Pause Menu: ![Pause Menu](https://snipboard.io/D2bkQx.jpg)
-
-Game Over Menu: ![Game Over Menu](https://snipboard.io/e13y4g.jpg)
-
-Settings Menu: ![Settings Menu](https://snipboard.io/pru6aB.jpg)
-
-Controls Menu: ![Controls Menu](https://snipboard.io/1H6ngw.jpg)
-
-Loading Screen: ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
-
 # Game
+
+## Game Menu UI Designs
+
+### Main Menu 
+![Main Menu](https://snipboard.io/ed7t4k.jpg)
+
+### Pause Menu
+![Pause Menu](https://snipboard.io/D2bkQx.jpg)
+
+### Game Over Menu
+![Game Over Menu](https://snipboard.io/e13y4g.jpg)
+
+### Settings Menu
+![Settings Menu](https://snipboard.io/pru6aB.jpg)
+
+###Controls Menu
+![Controls Menu](https://snipboard.io/1H6ngw.jpg)
+
+###Loading Screen
+![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
+
 
 ## Level Map
 
 Within these maps the rooms have been combined into one map. This was to make it easier to view the level as a whole. Each different room will have it's own loading zone, this will reduce processing power.
 
-Low:
+### Low
 
 ### Medium 
 ![Level Map Med](https://snipboard.io/ods7Vv.jpg)
 
-High:
+### High
 ![Level Map High](https://snipboard.io/ARGCxP.jpg)
 
 
