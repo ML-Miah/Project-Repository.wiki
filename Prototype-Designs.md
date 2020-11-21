@@ -100,75 +100,75 @@ Within these maps the rooms have been combined into one map. This was to make it
 
 ### Game Trailer
 
-_Music:_ Purple Planet Music - Space Journey (Played throughout trailer)
+**Music:** Purple Planet Music - Space Journey (Played throughout trailer)
 
-_Font:_ Rebucked
+**Font:** Rebucked
 
 **Frame 1**
  
-_SFX:_ Lighting Flash, Button Click, Girl Laughing
+**SFX:** Lighting Flash, Button Click, Girl Laughing
 
-_Text:_ Tales of Undead Distortion
+**Text:**Tales of Undead Distortion
 
-_Action:_ The mansion stands alone, a flash of lighting and the words "Tales of Undead Distortion". The game selection screen fades in. A mouse cursor moves onto the screen and hesitantly clicks "Start New Game". Once "start new game" has been clicked, a girl's wicked laugh can be heard as the camera zooms towards the door of the mansion.
+**Action:** The mansion stands alone, a flash of lighting and the words "Tales of Undead Distortion". The game selection screen fades in. A mouse cursor moves onto the screen and hesitantly clicks "Start New Game". Once "start new game" has been clicked, a girl's wicked laugh can be heard as the camera zooms towards the door of the mansion.
 
 ![Frame1](https://snipboard.io/Tg0eli.jpg)
 
 **Frame 2**
  
-_SFX:_ N/A
+**SFX:** N/A
 
-_Text:_ Will you save them? Will you fail them?
+**Text:** Will you save them? Will you fail them?
 
-_Action:_ Portrait style images of each character featured within the game appear one by one. The text will slide across the screen, above and below the pictures. Each is pausing in the middle for a brief moment before continuing.
+**Action:** Portrait style images of each character featured within the game appear one by one. The text will slide across the screen, above and below the pictures. Each is pausing in the middle for a brief moment before continuing.
 
 ![Frame2](https://snipboard.io/GTCHeB.jpg)
 
 **Frame 3**
  
-_SFX:_  Zombie Groans
+**SFX:**  Zombie Groans
 
-_Text:_ Fight for their lives
+**Text:** Fight for their lives
 
-_Action:_ Gameplay footage of a quick time event, showing the player will repeatedly need to press X within the events to succeed. The footage will show the player fighting back from a zombie attack. The text will appear above.
+**Action:** Gameplay footage of a quick time event, showing the player will repeatedly need to press X within the events to succeed. The footage will show the player fighting back from a zombie attack. The text will appear above.
 
 ![Frame3](https://snipboard.io/vVcSnQ.jpg)
 
 **Frame 4**
  
-_SFX:_  Safe Clicks
+**SFX:** Safe Clicks
 
-_Text:_ Will they follow the clues
+**Text:** Will they follow the clues
 
-_Action Top Frame:_ Gameplay footage will show the dialogue between the player character and the gardener ghost, talking about the music box the garden ghost wants. Once this has been established, the lower screen will play.
+**Action Top Frame:** Gameplay footage will show the dialogue between the player character and the gardener ghost, talking about the music box the garden ghost wants. Once this has been established, the lower screen will play.
 
-_Action Bottom Frame:_ Will show the player inputting the safe code into the safe into the bedroom, and the following cut scene of the safe clicking open.
+**Action Bottom Frame:** Will show the player inputting the safe code into the safe into the bedroom, and the following cut scene of the safe clicking open.
 
 ![Frame4](https://snipboard.io/nGSiRF.jpg)
 
 **Frame 5**
  
-_SFX:_  N/A
+**SFX:** N/A
 
-_Text:_ And find the way out
+**Text:** And find the way out
 
-_Action:_ Gameplay footage above it will show the character walking and exploring different rooms—every time the character takes a few steps the room changes.
+**Action:** Gameplay footage above it will show the character walking and exploring different rooms—every time the character takes a few steps the room changes.
 
 ![Frame5](https://snipboard.io/Cmltvy.jpg)
 
 **Frame 6**
  
-_SFX:_  Girl Laughing
+**SFX:**  Girl Laughing
 
-_Text:_ Or be trapped within the distortion forever?
+**Text:** Or be trapped within the distortion forever?
 
-_Action:_ A compilation of multiple "scary moments within the game."
-•	The bats flying towards the player in the bathroom
-•	The zombie falling out of the painting in the reception
-•	The zombie/ghost crawling out of bed in the nursey
-•	The zombies coming out of the kitchen
-•	The spirit screaming/jump scaring the player at the attic entrance
-•	The horde of zombies approaching in the basement
+**Action:**A compilation of multiple "scary moments within the game."
+> * The bats flying towards the player in the bathroom
+> * The zombie falling out of the painting in the reception
+> * The zombie/ghost crawling out of bed in the nursery
+> * The zombies coming out of the kitchen
+> * The spirit screaming/jump scaring the player at the attic entrance
+> * The horde of zombies approaching in the basement
 The last few second will show a silhouette of the girl ghost. The girls laugh used previously will play again, and the text "Welcome to this tale", will appear below.
 
 ![Frame6](https://snipboard.io/C9Drfu.jpg)
