@@ -78,7 +78,6 @@
 ### Inventory and Speech box 
 ![InventoryndSpeechBox](https://snipboard.io/94ofIV.jpg)
 
-
 ## Level Map
 
 Within these maps the rooms have been combined into one map. This was to make it easier to view the level as a whole. Each different room will have it's own loading zone, this will reduce processing power.
@@ -91,6 +90,12 @@ Within these maps the rooms have been combined into one map. This was to make it
 
 ### High
 ![Level Map High](https://snipboard.io/ARGCxP.jpg)
+
+## Level Flow
+
+Linked is a mind map which shows all the different aspects of the level, such a cut scene triggers (and what happens within them), items required to progress and where to get the items from.
+
+https://share.mindmanager.com/#publish/JYD6TnYsmXI_fg0ltVMc2fLLSU37oWtGN1zyZE9k
 
 
 ## Storyboards
