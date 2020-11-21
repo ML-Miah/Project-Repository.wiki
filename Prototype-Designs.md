@@ -5,7 +5,7 @@
 ### Home
 
 **Low** 
-https://pasteboard.co/JzbwlXa.png
+![Low Fiedlity](https://snipboard.io/06DPkQ.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
@@ -13,7 +13,7 @@ https://pasteboard.co/JzbwlXa.png
 ## About
 
 **Low**
-https://pasteboard.co/JzbwQc7.png
+![Low Fidelity](https://snipboard.io/AxJykG.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/N5vW3A.jpg)
@@ -21,7 +21,7 @@ https://pasteboard.co/JzbwQc7.png
 ### Game Page
 
 **Low**
- https://pasteboard.co/Jzbx1S1.png
+![Low Fidelity](https://snipboard.io/ExBqM2.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/FWd9Qs.jpg)
@@ -29,7 +29,7 @@ https://pasteboard.co/JzbwQc7.png
 ### Assets Page 
 
 **Low**
-https://pasteboard.co/JzbxgCb.png
+![Low Fidelity](https://snipboard.io/NVogrX.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
@@ -37,7 +37,7 @@ https://pasteboard.co/JzbxgCb.png
 ### Store Page
 
 **Low**
-https://pasteboard.co/JzbxrBs.png
+![Low Fidelity](https://snipboard.io/7IMxQ5.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/Zb2zrB.jpg)
@@ -45,7 +45,7 @@ https://pasteboard.co/JzbxrBs.png
 ### Store Checkout Page
 
 **Low**
-https://snipboard.io/Fkd4J7.jpg
+![Low Fidelity](https://snipboard.io/b2mtfC.jpg)
 
 **Medium**
 ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
