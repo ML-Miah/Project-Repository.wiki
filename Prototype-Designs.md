@@ -50,66 +50,18 @@ Settings Menu: ![Settings Menu](https://snipboard.io/pru6aB.jpg)
 Controls Menu: ![Controls Menu](https://snipboard.io/1H6ngw.jpg)
 
 Loading Screen: ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
-# Game Maps
 
-**Overall:**
+# Game
+
+**Level Map:**
 
 Low:
 
-Medium: https://snipboard.io/ods7Vv.jpg
+Medium: ![Level Map Med](https://snipboard.io/ods7Vv.jpg)
 
 High:
 
-**Entrance Hall:**
 
-Low:
-
-Medium: https://snipboard.io/lHSdBM.jpg
-
-High:
-
-**Dining Hall & Kitchen:**
-
-Low:
-
-Medium: https://snipboard.io/WyIFEK.jpg
-
-High: 
-
-**East Hall - Floor 1 & Basement:**
-
-Low:
-
-(East Hall) Medium: https://snipboard.io/uBYrhw.jpg
-
-(Basement) Medium: https://snipboard.io/G4Sg05.jpg
-
-High:
-
-**East Passage - Floor 2:**
-
-Low:
-
-Medium: https://snipboard.io/cQbydp.jpg 
-* (https://pasteboard.co/JBe9QpB.png)
-
-High:
-
-**West Hall - Floor 1:**
-
-Low:
-
-Medium: https://snipboard.io/y1hmkP.jpg
-
-High:
-
-**West Passage - Floor 2:**
-
-Low:
-
-Medium: https://snipboard.io/2Hp4k1.jpg
-
-High:
 
 
 # Storyboard Concepts 
