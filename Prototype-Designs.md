@@ -58,6 +58,9 @@ Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 ### Loading Screen
 ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
 
+### Inventory and Speech box 
+![InventoryndSpeechBox](https://pasteboard.co/JAE9NRI.png)
+
 
 ## Level Map
 
@@ -80,7 +83,6 @@ Website Navigation: https://pasteboard.co/JAEah4R.png
 
 Game Trailer Storyboard: https://pasteboard.co/JAEb0Gj.png
 
-Game UI Inventory and speech box designs for website game: https://pasteboard.co/JAE9NRI.png
 
 ## Game Assets 
 
