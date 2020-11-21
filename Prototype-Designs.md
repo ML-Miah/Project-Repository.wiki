@@ -52,10 +52,10 @@ Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 ### Settings Menu
 ![Settings Menu](https://snipboard.io/pru6aB.jpg)
 
-###Controls Menu
+### Controls Menu
 ![Controls Menu](https://snipboard.io/1H6ngw.jpg)
 
-###Loading Screen
+### Loading Screen
 ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
 
 
