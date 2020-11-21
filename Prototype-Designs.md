@@ -1,40 +1,54 @@
-# Wire Frame Website Designs
+# Website
 
-**Home Page:** 
+## Wire Frame
 
-Low Fidelity: https://pasteboard.co/JzbwlXa.png
+### Home
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
+**Low** 
+https://pasteboard.co/JzbwlXa.png
 
-**About Page:** 
+**Medium**
+![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
 
-Low Fidelity: https://pasteboard.co/JzbwQc7.png
+## About
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/N5vW3A.jpg)
+**Low**
+https://pasteboard.co/JzbwQc7.png
 
-**Game Page:**
+**Medium**
+![Medium Fidelity](https://snipboard.io/N5vW3A.jpg)
 
-Low Fidelity: https://pasteboard.co/Jzbx1S1.png
+### Game Page
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/FWd9Qs.jpg)
+**Low**
+ https://pasteboard.co/Jzbx1S1.png
 
-**Assets Page:** 
+**Medium**
+![Medium Fidelity](https://snipboard.io/FWd9Qs.jpg)
 
-Low Fidelity: https://pasteboard.co/JzbxgCb.png
+### Assets Page 
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
+**Low**
+https://pasteboard.co/JzbxgCb.png
 
-**Store Page:**
+**Medium**
+![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
 
-Low Fidelity: https://pasteboard.co/JzbxrBs.png
+### Store Page
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/Zb2zrB.jpg)
+**Low**
+https://pasteboard.co/JzbxrBs.png
 
-**Store Checkout Page:**
+**Medium**
+![Medium Fidelity](https://snipboard.io/Zb2zrB.jpg)
 
-Low Fidelity: https://snipboard.io/Fkd4J7.jpg
+### Store Checkout Page
 
-Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
+**Low**
+https://snipboard.io/Fkd4J7.jpg
+
+**Medium**
+![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 
 # Game
 
