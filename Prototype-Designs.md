@@ -59,7 +59,7 @@ Medium Fidelity: ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
 
 ### Inventory and Speech box 
-![InventoryndSpeechBox](https://pasteboard.co/JAE9NRI.png)
+![InventoryndSpeechBox](https://snipboard.io/94ofIV.jpg)
 
 
 ## Level Map
