@@ -105,4 +105,4 @@ Within these maps the rooms have been combined into one map. This was to make it
 ## Game Assets 
 
 ### Scene Assets
-![Scene Assests](https://snipboard.io/kOfqSd.jpgg)
+![Scene Assests](https://snipboard.io/kOfqSd.jpg)
