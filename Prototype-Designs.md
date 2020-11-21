@@ -50,6 +50,9 @@
 **Medium**
 ![Medium Fidelity](https://snipboard.io/xy0pZW.jpg)
 
+## Navigation Storyboard
+![NavigationStoryboard](https://snipboard.io/v512If.jpg)
+
 # Game
 
 ## Game Menu UI Designs
