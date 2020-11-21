@@ -84,6 +84,7 @@
 Within these maps the rooms have been combined into one map. This was to make it easier to view the level as a whole. Each different room will have it's own loading zone, this will reduce processing power.
 
 ### Low
+![Level Map Low](https://snipboard.io/efzwuE.jpg)
 
 ### Medium 
 ![Level Map Med](https://snipboard.io/ods7Vv.jpg)
