@@ -53,15 +53,17 @@ Loading Screen: ![Loading Screen](https://snipboard.io/AnDQgJ.jpg)
 
 # Game
 
-**Level Map:**
+## Level Map
+
+Within these maps the rooms have been combined into one map. This was to make it easier to view the level as a whole. Each different room will have it's own loading zone, this will reduce processing power.
 
 Low:
 
-Medium: ![Level Map Med](https://snipboard.io/ods7Vv.jpg)
+### Medium 
+![Level Map Med](https://snipboard.io/ods7Vv.jpg)
 
 High:
-
-
+![Level Map High](https://snipboard.io/ARGCxP.jpg)
 
 
 # Storyboard Concepts 
