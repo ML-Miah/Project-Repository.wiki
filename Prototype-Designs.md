@@ -114,7 +114,7 @@ https://share.mindmanager.com/#publish/JYD6TnYsmXI_fg0ltVMc2fLLSU37oWtGN1zyZE9k
  
 **SFX:** Lighting Flash, Button Click, Girl Laughing
 
-**Text:**Tales of Undead Distortion
+**Text:** Tales of Undead Distortion
 
 **Action:** The mansion stands alone, a flash of lighting and the words "Tales of Undead Distortion". The game selection screen fades in. A mouse cursor moves onto the screen and hesitantly clicks "Start New Game". Once "start new game" has been clicked, a girl's wicked laugh can be heard as the camera zooms towards the door of the mansion.
 
@@ -168,7 +168,7 @@ https://share.mindmanager.com/#publish/JYD6TnYsmXI_fg0ltVMc2fLLSU37oWtGN1zyZE9k
 
 **Text:** Or be trapped within the distortion forever?
 
-**Action:**A compilation of multiple "scary moments within the game."
+**Action:** A compilation of multiple "scary moments within the game."
 > * The bats flying towards the player in the bathroom
 > * The zombie falling out of the painting in the reception
 > * The zombie/ghost crawling out of bed in the nursery
