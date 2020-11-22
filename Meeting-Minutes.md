@@ -598,7 +598,7 @@ The group first discussed which three user functions (that must be included with
 > * Read Details about the game (how to play)
 > * Download Assets (featured within the game)
 
-Once these three user functions were chosen the group discussed the five different heuristics would be used for the evaluate. As a group further research was one into each heuristic, so make sure everyone understood what they meant and how they would be relevant to the prototypes created and the artefact as a whole. 
+Once these three user functions were chosen, the group discussed the five different heuristics would be used for the evaluate. As a group, further research was one into each heuristic, so make sure everyone understood what they meant and how they would be relevant to the prototypes created and the artefact as a whole. 
 
 All five were chosen from the list of Nielsen's 10 Usability Heuristics list, as it was felt this list would be most relevant to the core part of the artefact (the website).
 
@@ -609,6 +609,24 @@ The five chosen are:
 > * Match between system and the real world
 > * Help and Documentation
 
-Once all the user functions and heuristics were decided the meeting end and the group split off to work on their own evaluations.
+Once all the user functions and heuristics were decided the meeting ended, and the group split off to work on their own evaluations.
 
-Next meeting??
+**Next Meeting Friday 20th November 2020, 10 am, Microsoft Teams**
+
+# Meeting 16 - Friday 20th November 2020, 10 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa 
+
+### Item 1 - Solo Work
+
+The group was focused on solo work (Report and Evaluation) during this meeting. Members of the group did assist each other by discussing websites and games that could be used for the market analysis section of the report. The leading websites that can and will be used in the market analysis are currently on the wiki.
+
+### Item 2 - Other Business
+
+It was confirmed for the group that each member should analyse and evaluate different Heuristics and User Functions in their evaluation. This is to create a broader view and analysis of the artefact.
+
+### Item 3 - Next Meeting
+
+_1. Go through the wiki and check everything that is needed is there_
+
+**Next Meeting Sunday 22nd November 2020, 6 pm, Microsoft Teams**
