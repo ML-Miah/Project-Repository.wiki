@@ -221,16 +221,16 @@ The discussion continued looking into the sub-genre of horror we wish to achieve
 
 Narrowing down the items on the diagram (link in previous meetings minutes) we decided that before the next non-lecture based meeting we would all research the design, style, tropes and themes of these four games in particular.
 
-> *  Mad Father (REF)
+> *  Mad Father (Sen, 2012)
 A small RPG Survival game.
 
-> * Doki Doki Literature Club (REF)
+> * Doki Doki Literature Club (Team Salvato, 2017)
 An interactive narrative game. More of a psychological horror. Gore heavy and unsettling imagery
 
-> * Corpse Party Series (REF)
+> * Corpse Party Series (Team GrisGris, 1996)
 Another RPG style game, with player choice and multiple endings. Has a total of five games. Includes a four-part mini-series taking place in an alternate timeline. Uses Japanese folklore for the story. Gore Heavy.
 
-> * Silent Hill Series (REF)
+> * Silent Hill Series (Konami Computer Entertainment Tokyo, 1999)
 It is spanning over multiple games and movies which tie together. Each game plays on the player characters mental state (fears, depression, etc.). A world that changes from a familiar and somewhat safe place, into a dark, deadly and scary. Ionic sound design and music. Games are also quite cinematic.
 
 
