@@ -9,6 +9,7 @@ EA Vancouver and EA Romania (2019). Fifa 20. [Video Game] (Microsoft Windows, Pl
 Illumix and Cawthon, S. (2019). Five Nights at Freddy’s AR: Special Delivery. [iOS, Android] US: Illumix.
 
 Infinity Ward (2003). Call of Duty. [Video Game] (Microsoft Windows, OS X, N-Gage) Santa Monica, California, US. Austin, Texas, U.S.: Activision, Aspyr.
+
 InnerSloth (2018). Among Us. [Video Game] (Android, iOS, Microsoft Windows) Redmond, Washington, US: InnerSloth.
 
 Konami Computer Entertainment Tokyo (1999). Silent Hill. [PlayStation] Ginza, Chūō, Tokyo, Japan: Konami.
