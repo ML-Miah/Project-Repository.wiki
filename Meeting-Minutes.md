@@ -131,7 +131,7 @@ There was also discussion on what the Horror would be based around. We considere
 >* Covid-19
 >* Dystopia?
 
-Along with this, a discussion was had on basing the "movie" on a pre-existing horror media piece. This could be done as long as what is created comes under fair use/fair deal **(Will insert definition later)**. However, that could still come back to bite us.
+Along with this, a discussion was had on basing the "movie" on a pre-existing horror media piece. This could be done as long as what is created comes under fair use/fair dealing. However, that could still come back to bite us.
 
 ### Item 3 - Disney Method Spoiler/Critic
 
