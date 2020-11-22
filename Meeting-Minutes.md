@@ -194,8 +194,7 @@ Quang:
 
 ### Item 3 - Horror Research
 
-The general research into the horror genre was pulled together and placed into a diagram.
->INSERT LINK<
+The general research into the horror genre was pulled together and discussed.
 
 Everyone will look into the games/movies in the diagram that they are unfamiliar with so that everyone has a base understanding of the themes, style and mechanics. This will be important to do before the next meeting so that a fuller discussion on everyone's preferences can be had.
 
@@ -219,7 +218,7 @@ After taking a more in-depth look into the different horror sub-genres and diffe
 
 The discussion continued looking into the sub-genre of horror we wish to achieve. Going with the Anime art style, it was decided that Horror Anime games/Series/Movies and general Japanese horror would be best suited. 
 
-Narrowing down the items on the diagram (link in previous meetings minutes) we decided that before the next non-lecture based meeting we would all research the design, style, tropes and themes of these four games in particular.
+Narrowing down the items previously discussed we decided that before the next non-lecture based meeting we would all research the design, style, tropes and themes of these four games in particular.
 
 > *  Mad Father (Sen, 2012)
 A small RPG Survival game.
