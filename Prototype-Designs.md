@@ -182,5 +182,8 @@ The last few second will show a silhouette of the girl ghost. The girls laugh us
 
 ## Game Assets 
 
+### Character Assets
+![Scene Assets](https://snipboard.io/njQEKp.jpg)
+
 ### Scene Assets
-![Scene Assests](https://snipboard.io/kOfqSd.jpg)
+![Scene Assets](https://snipboard.io/kOfqSd.jpg)
