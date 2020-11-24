@@ -5,7 +5,7 @@
 ### Home
 
 **Low** 
-![Low Fiedlity](https://snipboard.io/06DPkQ.jpg)
+![Low Fidelity](https://snipboard.io/06DPkQ.jpg)
 
 **High**
 ![High Fidelity](https://snipboard.io/ZMgUbW.jpg)
