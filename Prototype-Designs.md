@@ -7,8 +7,8 @@
 **Low** 
 ![Low Fiedlity](https://snipboard.io/06DPkQ.jpg)
 
-**Medium**
-![Medium Fidelity](https://snipboard.io/KrB2PL.jpg)
+**High**
+![High Fidelity](https://snipboard.io/ZMgUbW.jpg)
 
 ## About
 
