@@ -15,8 +15,8 @@
 **Low**
 ![Low Fidelity](https://snipboard.io/AxJykG.jpg)
 
-**Medium**
-![Medium Fidelity](https://snipboard.io/N5vW3A.jpg)
+**High**
+![High Fidelity](https://snipboard.io/cVkI1q.jpg)
 
 ### Game Page
 
