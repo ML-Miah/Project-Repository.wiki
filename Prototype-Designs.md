@@ -31,8 +31,8 @@
 **Low**
 ![Low Fidelity](https://snipboard.io/NVogrX.jpg)
 
-**Medium**
-![Medium Fidelity](https://snipboard.io/MJWDhT.jpg)
+**High**
+![High Fidelity](https://snipboard.io/qUFSnu.jpg)
 
 ### Store Page
 
