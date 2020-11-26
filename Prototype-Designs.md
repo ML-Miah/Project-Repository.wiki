@@ -53,6 +53,10 @@
 ## Navigation Storyboard
 ![NavigationStoryboard](https://snipboard.io/v512If.jpg)
 
+# Poster
+
+[!PosterDesign](https://snipboard.io/lFUbnm.jpg)
+
 # Game
 
 ## Game Menu UI Designs
@@ -89,7 +93,7 @@ Within these maps the rooms have been combined into one map. This was to make it
 ![Level Map Med](https://snipboard.io/ods7Vv.jpg)
 
 ### High
-![Level Map High](https://snipboard.io/ARGCxP.jpg)
+![Level Map High](https://snipboard.io/owNXhe.jpg)
 
 ## Level Flow
 
@@ -183,7 +187,9 @@ The last few second will show a silhouette of the girl ghost. The girls laugh us
 ## Game Assets 
 
 ### Character Assets
-![Scene Assets](https://snipboard.io/njQEKp.jpg)
+![Character Assets 1](https://snipboard.io/njQEKp.jpg)
+
+![Character Assets 2](https://snipboard.io/5EgAdl.jpg)
 
 ### Scene Assets
 ![Scene Assets](https://snipboard.io/kOfqSd.jpg)
