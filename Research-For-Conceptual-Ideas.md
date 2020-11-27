@@ -8,6 +8,7 @@ Game Demo Promotion Websites - layout and information
 * Call of Duty: https://www.callofduty.com/home
 * Five Nights at Freddy’s: https://fnafar.com/
 * Fall Guys: https://fallguys.com/
+* Identity V: https://idv.163.com/
 
 Most new games are either promoted through large platforms, such as social media, YouTube and collective gaming websites such as Steam. Therefore, our design needs to be bold and interactive so that the user does not loose interest.
 
