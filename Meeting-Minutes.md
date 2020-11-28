@@ -626,6 +626,4 @@ It was confirmed for the group that each member should analyse and evaluate diff
 
 ### Item 3 - Next Meeting
 
-_1. Go through the wiki and check everything that is needed is there_
-
-**Next Meeting Sunday 22nd November 2020, 6 pm, Microsoft Teams**
+This will be final meeting of this term, in regards to group work.
