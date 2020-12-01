@@ -2,9 +2,9 @@
 
 ## Term One
 
-![Term1](https://snipboard.io/qF3HC7.jpg)
+![Term1](https://snipboard.io/bxhBIf.jpg)
 
 
 ## Term Two
 
-![Term2](https://snipboard.io/luLhmI.jpg)
+![Term2](https://snipboard.io/W5XGYZ.jpg)
