@@ -55,7 +55,7 @@
 
 # Poster
 
-[!PosterDesign](https://snipboard.io/lFUbnm.jpg)
+![PosterDesign](https://snipboard.io/lFUbnm.jpg)
 
 # Game
 
