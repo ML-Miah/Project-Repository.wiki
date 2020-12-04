@@ -627,3 +627,5 @@ It was confirmed for the group that each member should analyse and evaluate diff
 ### Item 3 - Next Meeting
 
 This will be final meeting of this term, in regards to group work.
+
+# This page was contributed to by Vanessa, Daisy and Mia.
