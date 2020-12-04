@@ -2,6 +2,8 @@
 ***
 # Requirements 
 
+## Contributors: Daisy, Mia and Vanessa
+
 The list below is the functional and non-functional requirements. 
 
 
