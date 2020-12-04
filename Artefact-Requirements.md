@@ -19,7 +19,7 @@ The list below is the functional and non-functional requirements.
 | 8.  Download Assets                    |        M         |
 | 9.  Use and Inspect Items in Game      |        M         |
 | 10. Move in Game                       |        M         |
-| 11. Change Settings in Game            |        S         |
+| 11. Change Settings in Game            |        M         |
 | 12. Interact with Quicktime Events     |        S         |
 | 13. Save in Game                       |        C         |
 | 14. Interact with Rooms and Characters |        M         |
