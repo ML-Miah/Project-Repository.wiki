@@ -1,5 +1,7 @@
 # Brainstorming
 
+## Contributors: Daisy, Mia and Vanessa
+
 When it came to brainstorming for an initial idea, the group decided to use a combination of two different brainstorming techniques. This was done to generate a lot of different ideas quite quickly. Combining two different techniques would also allow the group to look at each brainstorming session and see which themes, technology, domains, etc., were reoccurring. This would help narrow down which ideas and thoughts were most prevalent and which the group seemed to be leaning more towards for the initial idea of the Artefact.
 
 ## Bootlegging Technique 
@@ -108,6 +110,8 @@ The group discussed the possibility of using current events and linking them int
 
 
 # Conceptual Design
+
+## Contributors: Daisy, Mia and Vanessa
 
 The product/service that is going to be created is a website, that is designed to promote a Game. The website will host a small demo of the game in question. Along with a trailer for the full game, information about the game using text and images, a poster and other artwork work promoting the game and if time allows there will be a store selling merchandise, feature artwork and designs used within the game and other promotional material. The style of the game will be a 2D RPG survival horror with puzzle elements. The genre being used is horror, specifically using zombie horror as the core inspiration. The art style used through the artefact will be Japanese animation (commonly referred to as anime). The method of gameplay is a puzzle and interaction-based role-playing game, commonly featured in many popular Japanese Games. 
 
