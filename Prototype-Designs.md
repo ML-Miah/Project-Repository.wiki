@@ -1,4 +1,4 @@
-# Website
+# Website - Contributors: Daisy, Mia and Vanessa
 
 ## Wire Frame
 
@@ -57,7 +57,7 @@
 
 ![PosterDesign](https://snipboard.io/lFUbnm.jpg)
 
-# Game
+# Game - Contributors: Daisy, Mia and Vanessa
 
 ## Game Menu UI Designs
 
@@ -102,7 +102,7 @@ Linked is a mind map which shows all the different aspects of the level, such a 
 https://share.mindmanager.com/#publish/JYD6TnYsmXI_fg0ltVMc2fLLSU37oWtGN1zyZE9k
 
 
-## Storyboards
+## Storyboards - Contributors: Daisy, Mia and Vanessa
 
 ### Game Cinematic 
 ![Game Cinematic](https://snipboard.io/wkIFjq.jpg)
@@ -184,7 +184,7 @@ The last few second will show a silhouette of the girl ghost. The girls laugh us
 ![Frame6](https://snipboard.io/C9Drfu.jpg)
 
 
-## Game Assets 
+## Game Assets - Contributors: Daisy, Mia and Vanessa
 
 ### Character Assets
 ![Character Assets 1](https://snipboard.io/njQEKp.jpg)
