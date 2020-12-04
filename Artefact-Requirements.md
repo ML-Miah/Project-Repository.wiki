@@ -38,7 +38,7 @@ The list below is the functional and non-functional requirements.
 |                                        |                  |
 | **User Interface**                     |                  |
 | 1.  Text field on Website - Information|        M         |
-| 2.  Dark Theme through Game and Website|        S         |
+| 2.  Dark Theme through Game and Website|        M         |
 | 3.  Sound in Trailer, Game and Demo    |        M         |
 | 4.  Buttons in Game and Website        |        M         |
 | 5.  Typography and Style               |        M         |
