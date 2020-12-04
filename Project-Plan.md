@@ -1,5 +1,7 @@
 # Gantt Chart
 
+## Contributors: Daisy, Mia and Vanessa
+
 ## Term One
 
 ![Term1](https://snipboard.io/bxhBIf.jpg)
