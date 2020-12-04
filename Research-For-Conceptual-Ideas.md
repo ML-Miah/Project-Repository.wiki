@@ -1,6 +1,8 @@
-Research Notes:
+#Research Notes:
 
-Game Demo Promotion Websites - layout and information
+## Contributors: Daisy, Mia and Vanessa
+
+## Game Demo Promotion Websites - layout and information
 
 * Among Us: https://among-us.io/
 * F1 Game: https://www.formula1game.com/2020
