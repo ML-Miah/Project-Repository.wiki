@@ -7,7 +7,7 @@
 The list below is the functional and non-functional requirements. 
 
 
-| Functional Requirements                | Priority (MoSCoW |
+| Functional Requirements                | Priority(MoSCoW) |
 | -------------------------------------- | ---------------- |
 |                                        |                  |
 | **User Function**                      |                  |
@@ -54,7 +54,7 @@ The list below is the functional and non-functional requirements.
 
 
 
-| Non-Functional Requirements            | Priority (MoSCoW |
+| Non-Functional Requirements            | Priority(MoSCoW) |
 | -------------------------------------- | ---------------- |
 |                                        |                  |
 | **Performance**                        |                  |
