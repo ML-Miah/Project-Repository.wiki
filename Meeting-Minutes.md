@@ -644,16 +644,19 @@ The user functions that are to be worked on first the first sprint is website na
 
 These larger user functions can be broken down into more specific tasks for the week:
 
-**Website Navigation**: Creation of a fully functioning home page
-                        Creation of fully functioning navigation bar
-                        Creation of website logo
+**Website Navigation**: 
+> *Creation of a fully functioning home page
+> *Creation of fully functioning navigation bar
+> *Creation of website logo
 
-**Reading information**: Creation of the about page on the website
+**Reading information**: 
+> *Creation of the about page on the website
 
-**Playing the game**: Game Main Menu, with working buttons
-                      Games setting Menu with working settings
-                      Artwork for the Menus and buttons
-                      Creation of basic player controls
+**Playing the game**: 
+> *Game Main Menu, with working buttons
+> *Games setting Menu with working settings
+> *Artwork for the Menus and buttons
+> * Creation of basic player controls
                       
 
 As the developer Vanessa will be focusing on the creation of the game, as the artist Mia will be creating all the artwork required, and Daisy will be focusing on any design elements within each area. Due to the missing member this week, who is also a developer, the group will be working together to build and create the pages for the website. 
