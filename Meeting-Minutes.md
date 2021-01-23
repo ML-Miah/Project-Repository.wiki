@@ -1,3 +1,5 @@
+# Term 1
+
 # Meeting 1 - Friday 2nd October 2020, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
@@ -627,5 +629,39 @@ It was confirmed for the group that each member should analyse and evaluate diff
 ### Item 3 - Next Meeting
 
 This will be final meeting of this term, in regards to group work.
+
+# Term 2
+
+# Meeting 1 - Friday 22/1/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - SCRUM Sprint 1
+
+For the first sprint, the group decided that Daisy will be scrum master. 
+
+The user functions that are to be worked on first the first sprint is website navigation, reading information regarding the game the website is promoting, playing the game and the user being able to move around within the game. 
+
+These larger user functions can be broken down into more specific tasks for the week:
+
+**Website Navigation**: Creation of a fully functioning home page
+                        Creation of fully functioning navigation bar
+                        Creation of website logo
+
+**Reading information**: Creation of the about page on the website
+
+**Playing the game**: Game Main Menu, with working buttons
+                      Games setting Menu with working settings
+                      Artwork for the Menus and buttons
+                      Creation of basic player controls
+                      
+
+As the developer Vanessa will be focusing on the creation of the game, as the artist Mia will be creating all the artwork required, and Daisy will be focusing on any design elements within each area. Due to the missing member this week, who is also a developer, the group will be working together to build and create the pages for the website. 
+
+## Item 2 - Other Business
+
+As a group it was decided that there will be additional mid-week meetings on either Tuesdays or Wednesdays. These meeting will be used to get an idea on the progress that is happening during that week, and whether any member of the team requires additional support with their tasks. No extra tasks will be assigned, that aren't already part of the plan for that weeks sprint. 
+
+**Next Meeting Tuesday 26th January 2021, 6 pm, Microsoft Teams**
 
 # This page was contributed to by Vanessa, Daisy and Mia.
