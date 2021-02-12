@@ -83,5 +83,4 @@ This weeks sprint review was held on 5/02/2021 and was attended by all members.
 
 To summarise this weeks sprint, the list of tasks stated above were all completed within the given time frame for both the game and Website. Additional tasks such as the dialogue system and animations for sprites are still to be completed for the beta version of the game.
 
-The decision of this review was to keep to the high standard already created, while keeping to the intended timescale. If this process is continued across all four sprint reports, then the artefact will be presented to a high level of quality within the deadline.
-
+The second run of the sprint review was designed to maintain the high standard quality of work produced in the first sprint run. This ensures that all members sustain a high level of work and have a given timeframe for the work to be delivered. This keeps everyone on track and allows any issues to be sorted out.
