@@ -31,3 +31,15 @@ All of the tasks stated above were completed within the time frame given for the
 The decision of this review was to keep to the high standard already created, while keeping to the intended timescale. If this process is continued across all four sprint reports, then the artefact will be presented to a high level of quality within the deadline.
 
 
+
+***
+# Week 2
+
+Sprint number: 2
+
+**Dates:** 22/01/2021 – 29/01/2021
+
+**Scrum Master:** Mia Lockhart-Miah
+
+Tasks set for this weeks Sprint (Sprint Backlog):
+
