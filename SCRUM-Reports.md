@@ -37,43 +37,51 @@ The decision of this review was to keep to the high standard already created, wh
 
 Sprint number: 2
 
-**Dates:** 29/01/2021 – 16/02/2021
+**Dates:** 5/02/2021 – 16/02/2021
 
 **Scrum Master:** Mia Lockhart-Miah
 
-Tasks set for this weeks Sprint (Sprint Backlog):
-
 Tasks set for the Sprint (Sprint Backlog):
 
-Music:
-•	Walking sound effect for player
-•	
-Artwork:  Functional Requirements (User function and interface)
+**Music:** Functional Requirements (User Interface) – Source music for player walking effect
 
-•	Collectable/ interactable items -
-•	Player Sprite sheet -
-•	Mansion room flooring -
+**Artwork:** Functional Requirements (User Function and requirements) – Play game demo, Interactable objects.
 
-User Function requirements:
-Play game demo
-Interaction between objects, rooms, and characters 
+•	Collectable/ interactable items 
 
-Game Demo:  Functional Requirements (User function and process)
+•	Player Sprite sheet 
+
+•	Mansion room flooring 
+
+
+**Game Demo:** Functional Requirements (User Function and Process) – Inventory system and inspect Items, interact with items, rooms etc.
 
 •	Put together the UI menu
-•	Walk/cycle animation for player and enemy
-•	Coding for player and item interaction 
-•	Inventory system 
-•	
-User Function requirements:
-Inventory systems and inspect items – interact with items and rooms
 
-Website: 
+•	Walk/cycle animation for player and enemy
+
+•	Coding for player and item interaction 
+
+•	Inventory system 
+
+
+**Website:** Functional Requirements (User Function, Process and User Interface) – Have Downloadable game assets 
 
 •	Code for the downloadable assets 
-•	Add content for other pages – Character synopsis, 
+
+•	Add content for other pages – Character synopsis
+
 •	Background music for website/ button sound effects 
 
-User Function requirements:
-Have downloadable assets
+
+
+
+
+## Sprint Review - Report on what has been done and what still needs to be addressed: 
+
+This weeks sprint review was held on 5/02/2021 and was attended by all members.
+
+To summarise this weeks sprint, the list of tasks stated above were all completed within the given time frame for both the game and Website. Additional tasks such as the dialogue system and animations for sprites are still to be completed for the beta version of the game.
+
+The decision of this review was to keep to the high standard already created, while keeping to the intended timescale. If this process is continued across all four sprint reports, then the artefact will be presented to a high level of quality within the deadline.
 
