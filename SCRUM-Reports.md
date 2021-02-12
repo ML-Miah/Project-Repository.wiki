@@ -37,9 +37,43 @@ The decision of this review was to keep to the high standard already created, wh
 
 Sprint number: 2
 
-**Dates:** 22/01/2021 – 29/01/2021
+**Dates:** 29/01/2021 – 16/02/2021
 
 **Scrum Master:** Mia Lockhart-Miah
 
 Tasks set for this weeks Sprint (Sprint Backlog):
+
+Tasks set for the Sprint (Sprint Backlog):
+
+Music:
+•	Walking sound effect for player
+•	
+Artwork:  Functional Requirements (User function and interface)
+
+•	Collectable/ interactable items -
+•	Player Sprite sheet -
+•	Mansion room flooring -
+
+User Function requirements:
+Play game demo
+Interaction between objects, rooms, and characters 
+
+Game Demo:  Functional Requirements (User function and process)
+
+•	Put together the UI menu
+•	Walk/cycle animation for player and enemy
+•	Coding for player and item interaction 
+•	Inventory system 
+•	
+User Function requirements:
+Inventory systems and inspect items – interact with items and rooms
+
+Website: 
+
+•	Code for the downloadable assets 
+•	Add content for other pages – Character synopsis, 
+•	Background music for website/ button sound effects 
+
+User Function requirements:
+Have downloadable assets
 
