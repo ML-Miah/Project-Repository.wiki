@@ -1,10 +1,12 @@
 Scrum Reports:
 
-## Week 1
+# Week 1
 
 Sprint number: 1
 Dates: 22/01/2021 – 29/01/2021
+
 Scrum Master: Daisy Bain
+
 Tasks set for the Sprint (Sprint Backlog):
 
 Music: Functional Requirements (User Interface) – Source music for the Sound in Trailer, Game and Demo.
@@ -19,7 +21,7 @@ Website: Functional Requirements (User Function, Process and User Interface) –
 This is so the user can Navigate the Website and Read Details about the Game, through the process of HTML and CSS Script for Website. The User Interface will include Text information fields on the Website, while implementing the Dark Field through Game and Website with Typography and Style, alongside completing and embodying the Logo.
 
 
-Sprint Review - Report on what has been done and how: 
+## Sprint Review - Report on what has been done and how: 
 
 The sprint review was held on 29/01/2021 and was attended by all members.
 
