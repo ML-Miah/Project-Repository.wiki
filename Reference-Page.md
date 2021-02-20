@@ -42,3 +42,67 @@ BlankMediaGames (2014). Town of Salem [Video Game] (Microsoft Windows, macOS) Au
 
 Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Washington, US: Valve.
 
+# References for Sound files
+
+### [https://www.purple-planet.com: ](https://www.purple-planet.com/creepy)
+
+•	House on The Hill.mp3 
+
+•	Wrong Turn.mp3 
+
+•	Inqusition.mp3 
+
+•	Space Journey.mp3  
+
+•	Night Terrors.mp3 
+
+
+### [https://freesound.org/:](https://freesound.org/)
+
+•	Girl Laughing - https://freesound.org/s/218308/
+
+•	Girl Scream - https://freesound.org/s/235592/
+
+•	Woman Crying - https://freesound.org/s/171946/
+
+•	Boy Scream - https://freesound.org/s/219878/
+
+•	Zombie Moan 1 - https://freesound.org/s/384414/
+
+•	Zombie Moan 2 - https://freesound.org/s/541612/
+
+•	Crackling Fire - https://freesound.org/s/414767/
+
+•	Floorboard Creaking - https://freesound.org/s/321883/
+
+•	Thunder and Lightning - https://freesound.org/s/238302/
+
+•	Rain - https://freesound.org/s/56311/
+
+•	Digging - https://freesound.org/s/513866/
+
+•	Safe Clicks - https://freesound.org/s/198854/
+
+•	Banging on Door - https://freesound.org/s/412857/
+
+•	Piano - https://freesound.org/s/449787/
+
+•	Bats - https://freesound.org/s/483397/
+
+•	Page Turning - https://freesound.org/s/484910/
+
+•	Door Closing - https://freesound.org/s/431118/
+
+•	Walking - https://freesound.org/s/444146/
+
+•	Grand Piano - https://freesound.org/s/444146/
+
+•	Music Box - https://freesound.org/s/72651/
+
+•	“Behind You” Whisper - https://freesound.org/s/223412/
+
+•	Gave Over Menu - https://freesound.org/s/473919/
+
+•	Button Clicks - https://freesound.org/s/453302/
+
+
