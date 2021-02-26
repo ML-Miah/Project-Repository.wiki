@@ -106,3 +106,15 @@ Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Wa
 •	Button Clicks - https://freesound.org/s/453302/
 
 
+# References for Text files
+
+### Title Page 
+
+• Rebucked: https://www.dafont.com/search.php?q=rebucked/
+
+### Dialogue Box
+
+• Open-Dyslexic: https://www.dafont.com/open-dyslexic.font/
+
+• Arial: https://www.downloadfonts.io/downloads/arial-font/
+
