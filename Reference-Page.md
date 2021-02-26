@@ -118,3 +118,9 @@ Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Wa
 
 • Arial: https://www.downloadfonts.io/downloads/arial-font/
 
+
+# References for Website Store Images
+
+• T Shirt template: http://clipart-library.com/free/black-tee-shirt-png.html
+
+• Green Hat template: [https://www.firelabel.co.uk/caps-and-bags/headwear/caps/](https://www.firelabel.co.uk/caps-and-bags/headwear/caps/bb10-beechfield-original-cotton-cap.html?colour=bottle_green&gclid=CjwKCAiA1eKBBhBZEiwAX3gql2MyVzJchKcyO8XfpnhiCiISY5agqFl0eORHqzGr4t9qWQdKS2iEeBoC80AQAvD_BwE)
