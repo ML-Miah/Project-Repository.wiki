@@ -131,4 +131,4 @@ Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Wa
 
 • Store Pillow Template: [https://www.zazzle.co.uk/pillow](https://www.zazzle.co.uk/solid_colour_black_000000_pillow_template-189390851746816714)
 
-• Store Mug Template: https://www.psdgraphics.com/graphics/psd-white-coffee-mug/
+• Store Mug Template: [https://www.zazzle.co.uk/blank_mug](https://www.zazzle.co.uk/blank_mug_template-168390825740004001)
