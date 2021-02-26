@@ -114,7 +114,7 @@ Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Wa
 
 ### Dialogue Box
 
-• Open-Dyslexic: https://www.dafont.com/open-dyslexic.font/
+• Open-Dyslexic: https://www.dafont.com/search.php?q=open+dyslexic
 
 • Arial: https://www.downloadfonts.io/downloads/arial-font/
 
