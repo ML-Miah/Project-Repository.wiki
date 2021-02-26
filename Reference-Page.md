@@ -124,3 +124,5 @@ Valve (2013). Dota 2. [Video Game] (Microsoft Windows, Linux, OS X) Bellevue, Wa
 • T Shirt template: http://clipart-library.com/free/black-tee-shirt-png.html
 
 • Green Hat template: [https://www.firelabel.co.uk/caps-and-bags/headwear/caps/](https://www.firelabel.co.uk/caps-and-bags/headwear/caps/bb10-beechfield-original-cotton-cap.html?colour=bottle_green&gclid=CjwKCAiA1eKBBhBZEiwAX3gql2MyVzJchKcyO8XfpnhiCiISY5agqFl0eORHqzGr4t9qWQdKS2iEeBoC80AQAvD_BwE)
+
+• Store Hoodie template: https://wallsheaven.com/photos/white-hoodie/
