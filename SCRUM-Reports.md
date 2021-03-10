@@ -96,9 +96,9 @@ The second run of the sprint review was designed to maintain the high standard q
 
 # Week 4
 
-Sprint number: 1
+Sprint number: 4
 
-**Dates:** 22/01/2021 – 29/01/2021
+**Dates:** 26/01/2021 – 12/03/2021
 
 **Scrum Master:** Daisy Bain
 
@@ -109,7 +109,7 @@ Tasks set for the Sprint (Sprint Backlog):
 **Artwork:** Functional Requirements (User Function and User Interface) – The last of the assets and objects for the Game Demo to be drawn and imported into Unity. 
 This is so the user can Play Game Demo, Use and Inspect Items in Game and Interact with Rooms and Characters easily. 
 
-**Game:** Functional Requirements (User Function and Process) – Creation of cut scene, transporting to different rooms, interacting with objects and following the narrative for the Game Demo.
+**Game:** Functional Requirements (User Function and Process) – Creation of Cut Scene, Transporting to different rooms, Interacting with Objects and following the narrative for the Game Demo.
 This is so the user can Play Game Demo, Use and Inspect Items in Game and Interact with Rooms and Characters easily. The process of Game Coding (C#) will be used to complete this.
 
 **Website:** Functional Requirements (User Function, Process and User Interface) – Adding the finishing components to the store page, alongside completing the About page by adding screenshots of the game, alongside implementing the trailer.
