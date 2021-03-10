@@ -84,3 +84,36 @@ This weeks sprint review was held on 5/02/2021 and was attended by all members.
 To summarise this weeks sprint, the list of tasks stated above were all completed within the given time frame for both the game and Website. Additional tasks such as the dialogue system and animations for sprites are still to be completed for the beta version of the game.
 
 The second run of the sprint review was designed to maintain the high standard quality of work produced in the first sprint run. This ensures that all members sustain a high level of work and have a given timeframe for the work to be delivered. This keeps everyone on track and allows any issues to be sorted out.
+
+
+
+
+
+
+
+
+
+
+# Week 4
+
+Sprint number: 1
+
+**Dates:** 22/01/2021 – 29/01/2021
+
+**Scrum Master:** Daisy Bain
+
+Tasks set for the Sprint (Sprint Backlog):
+
+**Music:** Functional Requirements (User Interface) – Edit and Implement the Sound in Trailer, Game and Demo.
+
+**Artwork:** Functional Requirements (User Function and User Interface) – The last of the assets and objects for the Game Demo to be drawn and imported into Unity. 
+This is so the user can Play Game Demo, Use and Inspect Items in Game and Interact with Rooms and Characters easily. 
+
+**Game:** Functional Requirements (User Function and Process) – Creation of cut scene, transporting to different rooms, interacting with objects and following the narrative for the Game Demo.
+This is so the user can Play Game Demo, Use and Inspect Items in Game and Interact with Rooms and Characters easily. The process of Game Coding (C#) will be used to complete this.
+
+**Website:** Functional Requirements (User Function, Process and User Interface) – Adding the finishing components to the store page, alongside completing the About page by adding screenshots of the game, alongside implementing the trailer.
+This is so the user can Read Details about the Game, Watch the Game Trailer (through the process of HTML and CSS Script for Website), and also Purchase/view upcoming Merchandise related to the game. The User Interface will include Text information fields on the Website, while following the Dark atmosphere through the Game and Website, with Typography and Style.
+
+
+## Sprint Review - Report on what has been done and how: 
