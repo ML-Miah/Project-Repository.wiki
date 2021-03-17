@@ -89,7 +89,7 @@ The second run of the sprint review was designed to maintain the high standard q
 
 Sprint number 3:
 
-** Dates:** 19/02/2021 - 26/02/2021
+**Dates:** 19/02/2021 - 26/02/2021
 
 **Scrum Master:** Vanessa Pointer
 
@@ -131,6 +131,39 @@ Tasks set for the Sprint (Sprint Backlog):
 ## Sprint Review - Report on what has been done and how: 
 
 The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vanessa.
+
+**Artist - Mia:** 
+> * Artwork for many key items has been created. There are only a few left to create.
+> * Garden game enviroment has been created and added to the game.
+> * Sprite sheets for the spirit flames and bats have been created. Zombies will be coming soon.
+> * Health UI artwork has been made and uploaded into Unity.
+
+**Designer - Daisy:**
+> * Title fonts have been added to the unity project. Text font has been added but is non-functional.
+> * Website store base has been created.
+> * All sound effects and music that will be used within the game have been added to the unity project.
+> * Assests button on the website has been changed to Artwork to be more user friendly.
+> * Game demo button has been made more prominent.
+> * Scroll down button has been added to the home page, however the design aspect of it is not yet completed.
+
+**Developer - Vanessa:**
+> * Inventory system has been completed.
+> * Locking and unlocking system has been coded, tested and will soon be fully implemented into the game level.
+> * Safe system has been created, with a complete safe panel. Currently there is a bug where the item within the safe on deactivate even if it has already been picked up by the player. This will be fixed in the next sprint.
+> * All areas within the game have been built. There are some areas with place holder sprites as those item sprites have not been created yet.
+> * All items (including the ones with place holder sprites) have the relevant scripts, interaction and dialogue attached to them.
+> * Health and game over system has been created, including the implementation of the required UI.
+
+**Developer - Quang**
+> * Idle animation has not been created.
+> * Animations for bats, spirit flames have no been created. **Picked up by Vanessa.**
+> * Zombie animation has not been created - this may be due to the sprite sheet not being completed.
+> * Sound effects for player movement has been created.
+> * Code for the on trigger sound effects in the environment has not been completed **Picked up by Daisy and Vanessa.**
+
+**Overall**
+
+Overall the majority of tasks set out for this sprint have been completed, and are at a high standard of quality. The majority of Must items from the artefact requirements list have been completed and some progress is being made on Should items (such as the website store). For the most part the team is communicating well and being realistic with what tasks they are able to complete. For the small amount of tasks that have no been completed, other team members, where possible, are going to (or have already) picked up the work to ensure its completion. 
 
 
 # Week 4
