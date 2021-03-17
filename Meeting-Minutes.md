@@ -685,7 +685,7 @@ If someone is unable to attend a meeting, they should inform the group and ensur
 
 **Next Meeting Friday 29th January 2021, 10 am, Microsoft Teams**
 
-# Meeting 3 - Friday 29/1/21, 10 pm, Microsoft Teams
+# Meeting 3 - Friday 29/1/21, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa and Quang
 
@@ -707,6 +707,33 @@ The developers will focus on the game demo, designer will focus on the websites 
 
 There will be no mid-week meeting this coming week due unavailability  of multiple members of the team, on different days. 
 
-**Next Meeting Friday 5th January 2021, 10 am, Microsoft Teams**
+**Next Meeting Friday 12th January 2021, 10 am, Microsoft Teams**
+
+# Meeting 4 - Friday 12/2/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia and Vanessa
+
+### Item 1 - Sprint 2 Review
+
+Daisy, Mia and Vanessa have completed all the tasks that were set for them. Quang has completed the tasks set, but has not currently updated the unity collaborate project.
+
+Currently the artefact is on track to be completed by it's due date. 
+
+Mia has written up the sprint review and will upload it to the wiki.
+
+There are already plans in place, for the group to pull together if some tasks are not completed in the future.
+
+
+### Item 2 - Beta 
+
+Vanessa will record the game play footage and voice over for the beta preview of the game demo. Daisy will record the footage and voice over for the beta preview of the website. The two different recordings will be edited together to create a full beta video which will be uploaded to the wiki tonight.
+
+### Item 3 - Sprint 3
+
+Vanessa is the new scrum master. Rather than break the tasks out into parts of the artefact being developed, the tasks will be broken down into roles/individuals. There is a lot of work to be done in order to remain on track, however as a group it was decided the tasks laid out are achievable. 
+
+This is the second to last sprint and the majority of the must haves are completed, and some should have are able to start being implemented. Most notably the website and its store.
+
+**Next Meeting Tuesday 16th January 2021, 6 pm, Microsoft Teams**
 
 # This page was contributed to by Vanessa, Daisy and Mia.
