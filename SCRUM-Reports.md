@@ -37,7 +37,7 @@ The decision of this review was to keep to the high standard already created, wh
 
 Sprint number: 2
 
-**Dates:** 5/02/2021 – 19/02/2021
+**Dates:** 29/01/2021 – 12/02/2021
 
 **Scrum Master:** Mia Lockhart-Miah
 
@@ -79,7 +79,7 @@ Tasks set for the Sprint (Sprint Backlog):
 
 ## Sprint Review - Report on what has been done and what still needs to be addressed: 
 
-This weeks sprint review was held on 19/02/2021 and was attended by all members.
+This weeks sprint review was held on 12/02/2021 and was attended by all members.
 
 To summarise this weeks sprint, the list of tasks stated above were all completed within the given time frame for both the game and Website. Additional tasks such as the dialogue system and animations for sprites are still to be completed for the beta version of the game.
 
@@ -89,7 +89,7 @@ The second run of the sprint review was designed to maintain the high standard q
 
 Sprint number 3:
 
-**Dates:** 19/02/2021 - 26/02/2021
+**Dates:** 12/02/2021 - 26/02/2021
 
 **Scrum Master:** Vanessa Pointer
 
