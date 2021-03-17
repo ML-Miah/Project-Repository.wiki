@@ -707,7 +707,7 @@ The developers will focus on the game demo, designer will focus on the websites 
 
 There will be no mid-week meeting this coming week due unavailability  of multiple members of the team, on different days. 
 
-**Next Meeting Friday 12th January 2021, 10 am, Microsoft Teams**
+**Next Meeting Friday 12th February 2021, 10 am, Microsoft Teams**
 
 # Meeting 4 - Friday 12/2/21, 10 am, Microsoft Teams
 
@@ -734,6 +734,21 @@ Vanessa is the new scrum master. Rather than break the tasks out into parts of t
 
 This is the second to last sprint and the majority of the must haves are completed, and some should have are able to start being implemented. Most notably the website and its store.
 
-**Next Meeting Tuesday 16th January 2021, 6 pm, Microsoft Teams**
+**Next Meeting Tuesday 16th February 2021, 6 pm, Microsoft Teams**
+
+# Meeting 5 - Tuesday 16/2/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia and Vanessa
+
+### Item 1 - Personal Deadlines
+
+A discussion was hate on setting each member of the group personal deadlines, prior to the sprint review deadlines. Personal deadlines were created and every member of the group was notified and made aware as to what their deadlines are.
+
+If a member fails to meet their personal deadline another member of the team will undertake the task. If a team member has notified the group that a task will not be completed by their deadline, a small couple day extension will be added, rather than the work that they have done towards the task going to waste.
+
+This will reduce the likely hood of tasks not being completed in time and the potential of falling behind.
+
+**Next Meeting Friday 19th February 2021, 10 am, Microsoft Teams**
+
 
 # This page was contributed to by Vanessa, Daisy and Mia.
