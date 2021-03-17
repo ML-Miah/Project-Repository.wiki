@@ -117,3 +117,9 @@ This is so the user can Read Details about the Game, Watch the Game Trailer (thr
 
 
 ## Sprint Review - Report on what has been done and how: 
+
+The sprint review was held on 12/03/2021 and was attended by Daisy, Mia and Vanessa.
+
+All of the tasks stated above were completed within the time frame given for the report and were shown to be of high quality. As this was the last sprint report, all ending tasks to make the product as high quality as possible were completed on time to allow room for error improvements and polishing touches to the three assets being submitted. 
+
+The last task that will be completed before the deadline will include a presentation with all components to demonstrate these assets formally. 
