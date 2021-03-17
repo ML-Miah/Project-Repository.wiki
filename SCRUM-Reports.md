@@ -37,7 +37,7 @@ The decision of this review was to keep to the high standard already created, wh
 
 Sprint number: 2
 
-**Dates:** 5/02/2021 – 16/02/2021
+**Dates:** 5/02/2021 – 19/02/2021
 
 **Scrum Master:** Mia Lockhart-Miah
 
@@ -79,26 +79,65 @@ Tasks set for the Sprint (Sprint Backlog):
 
 ## Sprint Review - Report on what has been done and what still needs to be addressed: 
 
-This weeks sprint review was held on 5/02/2021 and was attended by all members.
+This weeks sprint review was held on 19/02/2021 and was attended by all members.
 
 To summarise this weeks sprint, the list of tasks stated above were all completed within the given time frame for both the game and Website. Additional tasks such as the dialogue system and animations for sprites are still to be completed for the beta version of the game.
 
-The second run of the sprint review was designed to maintain the high standard quality of work produced in the first sprint run. This ensures that all members sustain a high level of work and have a given timeframe for the work to be delivered. This keeps everyone on track and allows any issues to be sorted out.
+The second run of the sprint review was designed to maintain the high standard quality of work produced in the first sprint run. This ensures that all members sustain a high level of work and have a given time frame for the work to be delivered. This keeps everyone on track and allows any issues to be sorted out.
 
 # Week 3
 
+Sprint number 3:
 
+** Dates:** 19/02/2021 - 26/02/2021
 
+**Scrum Master:** Vanessa Pointer
 
+Tasks set for the Sprint (Sprint Backlog):
 
+**Artist - Mia:** Functional Requirements (User Functions, User Interface) - Play Game, Use and inspect items in game, interact with rooms and characters and dark themes.
 
+> * Continue to create artwork for key game items.
+> * Create artwork for garden game environment - Floor and wall tiles.
+> * Create sprite sheets from spirit flames, bats and zombies.
+> * Create health UI artwork.
+
+**Designer - Daisy:** Functional Requirements (User functions, User interface,  Performance and Design) - Purchase Merchandise, Dark theme, Buttons within the website, Code Performance is functional and No errors within code.
+
+> * Source and implement suitable fonts for the game titles and text boxes.
+> * Create the base for the website store.
+> * Source sound effects and music to be used within the game.
+> * Rename the assets button to a more user friendly name.
+> * Move the game demo button so it is more prominent.
+> * Create a scroll down button on the home page.
+
+**Developer - Vanessa:** Functional Requirements (User functions, Performance and Design) - Play game demo, Use and inspect items, interact with objects and character, code Performance is functional, No errors within the code.
+
+> * Add finishing touches to inventory system.
+> * Create a locking and unlocking system.
+> * Create a safe code panel, with unlocking system.
+> * Begin building each area of the game world.
+> * Construct each items dialogue, name and inventory description.
+> * Create health and game over system.
+
+**Developer - Quang:** Functional Requirements (User functions, Performance and Design) - Play game demo, code performance is functional and no errors within the code. 
+
+> * Using player sprite sheet create idle animation for player.
+> * Implement animations for bats, spirit flames and zombies.
+> * Create checkpoints within the game.
+> * Implement sound effects for player movement.
+> * Code the on trigger sound effects for the environment.
+
+## Sprint Review - Report on what has been done and how: 
+
+The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vanessa.
 
 
 # Week 4
 
 Sprint number: 4
 
-**Dates:** 26/01/2021 – 12/03/2021
+**Dates:** 26/02/2021 – 12/03/2021
 
 **Scrum Master:** Daisy Bain
 
