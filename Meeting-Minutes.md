@@ -667,4 +667,46 @@ As a group it was decided that there will be additional mid-week meetings on eit
 
 **Next Meeting Tuesday 26th January 2021, 6 pm, Microsoft Teams**
 
+# Meeting 2 - Tuesday 26/1/21, 6 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa and Quang
+
+### Item 1 - Sprint 1 Check Up
+
+The group had an open discussion on the current progress happening within this sprint. Overall progress is clear and going smoothly. Currently all the tasks set for this sprint will be fully completed by the next meeting, which will also be the date of this sprints sprint report.
+
+### Item 2 - Meetings
+
+The importance of attending the Friday meetings (which is the lab hours of the class) as to make sure that every member of the team is up to date with the tasks at hand, who is scrum master.
+
+This also makes it so that half of the mid-week meeting isn't spent catching up the missing team member on what happened.
+
+If someone is unable to attend a meeting, they should inform the group and ensure they are up to date with the current sprint plan and their individual task (according to their role) before the next meeting.
+
+**Next Meeting Friday 29th January 2021, 10 am, Microsoft Teams**
+
+# Meeting 3 - Friday 29/1/21, 10 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa and Quang
+
+### Item 1 - Sprint 1 Review
+
+All tasks that where uncompleted from the last meeting have been completed by their respective tasks. Daisy filled out their sprint review and will be adding it to the wiki.
+
+### Item 2 - Sprint 2
+
+Mia is the new Scrum master. The focus for this sprint is still making sure all the Musts from the requirements list are created, implemented and functioning to a high standard. Mia has broken down the tasks into four categories:
+> * Music
+> * Artwork
+> * Game Demo
+> * Website
+
+The developers will focus on the game demo, designer will focus on the websites design and the music design and the artist will be focusing on the artwork.
+
+### Item 3 - Other Business 
+
+There will be no mid-week meeting this coming week due unavailability  of multiple members of the team, on different days. 
+
+**Next Meeting Friday 5th January 2021, 10 am, Microsoft Teams**
+
 # This page was contributed to by Vanessa, Daisy and Mia.
