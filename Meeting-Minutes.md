@@ -632,7 +632,7 @@ This will be final meeting of this term, in regards to group work.
 
 # Term 2
 
-# Meeting 1 - Friday 22/1/21, 10 am, Microsoft Teams
+# Meeting 1 - Friday 22nd January 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
@@ -665,9 +665,16 @@ As the developer Vanessa will be focusing on the creation of the game, as the ar
 
 As a group it was decided that there will be additional mid-week meetings on either Tuesdays or Wednesdays. These meeting will be used to get an idea on the progress that is happening during that week, and whether any member of the team requires additional support with their tasks. No extra tasks will be assigned, that aren't already part of the plan for that weeks sprint. 
 
+### Item 3 - Next Meeting
+
+_1. Sprint 1 Progress_
+
+_2. Importance of meetings_
+
+
 **Next Meeting Tuesday 26th January 2021, 6 pm, Microsoft Teams**
 
-# Meeting 2 - Tuesday 26/1/21, 6 pm, Microsoft Teams
+# Meeting 2 - Tuesday 26th January 2021, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa and Quang
 
@@ -683,9 +690,15 @@ This also makes it so that half of the mid-week meeting isn't spent catching up 
 
 If someone is unable to attend a meeting, they should inform the group and ensure they are up to date with the current sprint plan and their individual task (according to their role) before the next meeting.
 
+### Item 3 - Next Meeting
+
+_1. Sprint 1 Review_
+
+_2. Sprint 2 Start_
+
 **Next Meeting Friday 29th January 2021, 10 am, Microsoft Teams**
 
-# Meeting 3 - Friday 29/1/21, 10 am, Microsoft Teams
+# Meeting 3 - Friday 29th January 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa and Quang
 
@@ -707,9 +720,17 @@ The developers will focus on the game demo, designer will focus on the websites 
 
 There will be no mid-week meeting this coming week due unavailability  of multiple members of the team, on different days. 
 
+### Item 4 - Next Meeting
+
+_1. Sprint 2 Review_
+
+_2. Creation of the Beta_
+
+_3. Sprint 3 Start_
+
 **Next Meeting Friday 12th February 2021, 10 am, Microsoft Teams**
 
-# Meeting 4 - Friday 12/2/21, 10 am, Microsoft Teams
+# Meeting 4 - Friday 12th February 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia and Vanessa
 
@@ -734,9 +755,13 @@ Vanessa is the new scrum master. Rather than break the tasks out into parts of t
 
 This is the second to last sprint and the majority of the must haves are completed, and some should have are able to start being implemented. Most notably the website and its store.
 
+### Item 4 - Next Meeting
+
+_1. Personal Deadlines_
+
 **Next Meeting Tuesday 16th February 2021, 6 pm, Microsoft Teams**
 
-# Meeting 5 - Tuesday 16/2/21, 6 pm, Microsoft Teams
+# Meeting 5 - Tuesday 16th February 2021, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia and Vanessa
 
@@ -748,9 +773,16 @@ If a member fails to meet their personal deadline another member of the team wil
 
 This will reduce the likely hood of tasks not being completed in time and the potential of falling behind.
 
+### Item 2 - Next Meeting
+
+_1. Beta feedback_
+
+_2. Sprint 3 Progress_
+
+
 **Next Meeting Friday 19th February 2021, 10 am, Microsoft Teams**
 
-# Meeting 6 - Friday 19/2/21, 10 am, Microsoft Teams
+# Meeting 6 - Friday 19th February 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa and Quang
 
@@ -767,9 +799,14 @@ The improvements that can and will be made are the following:
 
 The game demo (the beta version) has been embedded into the website. With this being done the settings menu was able to be tested. From this test it was found that the resolution settings and full screen toggle were no longer usable, thus they will be removed. The volume and quality settings will remain, as they do still have an effect on the game.
 
+### Item 3 - Next Meeting
+
+_1. Beta feedback - Implementation_
+
+
 **Next Meeting Wednesday 24th February 2021, 6 pm, Microsoft Teams**
 
-# Meeting 7 - Wednesday 24/2/21, 6 pm, Microsoft Teams
+# Meeting 7 - Wednesday 24th February 2021, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa
 
@@ -781,9 +818,17 @@ All the suggestions from the beta feedback have been fully implemented, and test
 
 Due to a member of the team not meeting their personal deadlines with a number of tasks Daisy and Vanessa took up the bulk to the tasks that are unfinished. Mia is to focus on the artwork and their is a large amount of artwork that needs to be completed.
 
+### Item 3 - Next Meeting
+
+_1. General Feedback_
+
+_2. Sprint 3 review_
+
+_3. Sprint 4 Start_
+
 **Next Meeting Friday 26th February 2021, 10 am, Microsoft Teams**
 
-# Meeting 8 - Friday 26/2/21, 10 am, Microsoft Teams
+# Meeting 8 - Friday 26th February 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa
 
@@ -807,9 +852,14 @@ Daisy split the tasks by category, while also assigning the tasks to individual 
 
 There will be no mid-week meeting this coming week.
 
+### Item 3 - Next Meeting
+
+_1. Testing_
+
+
 **Next Meeting Friday 5th March 2021, 10 am, Microsoft Teams**
 
-# Meeting 9 - Friday 5/3/21, 10 am, Microsoft Teams
+# Meeting 9 - Friday 5th March 2021, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa
 
@@ -820,5 +870,10 @@ The group began looking at white box testing, after some discussion and research
 Results for these tests can be found on the testing wiki page.
 
 Initial game tests show the game has a couple of minor bugs and issues which Vanessa in look into and see if there is a way to fix them. Deeper tests and double checking will continue to take place between meetings.
+
+### Item 2 - Next Meeting
+
+_1. Sprint 4 Progress_
+
 
 **Next Meeting Wednesday 10th March 2021, 6 pm, Microsoft Teams**
