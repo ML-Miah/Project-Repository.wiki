@@ -736,7 +736,7 @@ This is the second to last sprint and the majority of the must haves are complet
 
 **Next Meeting Tuesday 16th February 2021, 6 pm, Microsoft Teams**
 
-# Meeting 5 - Tuesday 16/2/21, 10 am, Microsoft Teams
+# Meeting 5 - Tuesday 16/2/21, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia and Vanessa
 
@@ -749,6 +749,25 @@ If a member fails to meet their personal deadline another member of the team wil
 This will reduce the likely hood of tasks not being completed in time and the potential of falling behind.
 
 **Next Meeting Friday 19th February 2021, 10 am, Microsoft Teams**
+
+# Meeting 6 - Friday 19/2/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa and Quang
+
+### Item 1 - Beta Feedback
+
+The feedback received from the beta video was that there is clear progress happening with the project, along with clear alignment with the tasks set out during the sprint. 
+
+The improvements that can and will be made are the following: 
+> * Websites game demo button needs to be moved up the page and made more prominent.
+> * The assets tab on the website needs to be renamed, to be more user friendly. 
+> * The character animation for the player needed to be added to the game.
+
+### Item 2 - Sprint 3 Progress
+
+The game demo (the beta version) has been embedded into the website. With this being done the settings menu was able to be tested. From this test it was found that the resolution settings and full screen toggle were no longer usable, thus they will be removed. The volume and quality settings will remain, as they do still have an effect on the game.
+
+**Next Meeting Wednesday 24th February 2021, 6 pm, Microsoft Teams**
 
 
 # This page was contributed to by Vanessa, Daisy and Mia.
