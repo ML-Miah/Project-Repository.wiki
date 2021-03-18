@@ -877,3 +877,23 @@ _1. Sprint 4 Progress_
 
 
 **Next Meeting Wednesday 10th March 2021, 6 pm, Microsoft Teams**
+
+# Meeting 10 - Wednesday 10th March 2021, 6 pm, Microsoft Teams
+
+## Item 1 - Sprint 4 Progress
+
+The website is almost complete, it is currently only missing the final game trailer, final game demo and a few in game screenshots.
+
+There is good progress being made on the game, however development has been slowed due to it coming down to only one developer actively working on it. In turn this has cause the production on the trailer to come to a stand still as Vanessa is 100% focused on the game currently, and Daisy/Vanessa can not create anymore of the trailer without game play footage.
+
+The game will be at a stage where game footage can be recorded by the next meeting, if not before then.
+
+All missing sprite artwork for the game will be completed and added to the game by Fridays meeting.
+
+## Item 2 - Next Meeting
+
+_1. Sprint 4 Progress_
+
+_2. Post Production_
+
+**Next Meeting Friday 12th March 2021, 10 am, Microsoft Teams**
