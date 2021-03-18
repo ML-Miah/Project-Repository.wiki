@@ -892,8 +892,36 @@ All missing sprite artwork for the game will be completed and added to the game 
 
 ## Item 2 - Next Meeting
 
-_1. Sprint 4 Progress_
+_1. Sprint 4 Review_
 
 _2. Post Production_
 
 **Next Meeting Friday 12th March 2021, 10 am, Microsoft Teams**
+
+# Meeting 11 - Friday 12th March 2021, 10 am, Microsoft Teams
+
+## Item 1 - Sprint 4 Review
+
+The game just requires a few final touches and polishing for it to be complete and embedded within the website. The missing sprites have been created, and just need to be uploaded into the unity project and placed within the game. This will take place during the meeting, and should be finished before the meeting ends.
+
+The trailer has been created and is fully embedded within the website.
+
+Apart from the game not being on the website, everything else is complete.
+
+## Item 2 - Post Production
+
+During the coming week the group will have multiple meetings to ensure all testing is completed and added to the relevant pages of the wiki. The creation of closing kit will take place ensuring everything is in order to be uploaded to moodle by a member of the team.
+
+A postmortem will be carried out, detailing the experiences and challenges that took place during the production phase.
+
+Finally a presentation will be created discussing the production and post production. The presentation will also include a demonstration on the website, trailer and game.
+
+### Item 3 - Next Meeting
+
+_1. Checking game and website compatibility_ 
+
+_2. Begin Creating presentation_
+
+_3. Discussion on closing kit_
+
+**Next Meeting Tuesday 16th March 2021, 6 pm, Microsoft Teams**
