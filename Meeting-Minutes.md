@@ -781,4 +781,30 @@ All the suggestions from the beta feedback have been fully implemented, and test
 
 Due to a member of the team not meeting their personal deadlines with a number of tasks Daisy and Vanessa took up the bulk to the tasks that are unfinished. Mia is to focus on the artwork and their is a large amount of artwork that needs to be completed.
 
-**Next Meeting Friday 26th February 2021, 10 am, Microsoft Teams 
+**Next Meeting Friday 26th February 2021, 10 am, Microsoft Teams**
+
+# Meeting 7 - Friday 26/2/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa
+
+### Item 1 - General Feedback
+
+We must make sure that the promotion for the full version of the game is continuous and obvious within the demo. This will be done through UI and interactions that take place during game play.
+
+Along with this it is of vital importance that the game demo, website and trailer are completed by week 8 (2 weeks away). This will ensure the group has enough time to complete all post-production, postmortem and the presentation. 
+
+### Item 2 - Sprint 3 Review
+
+The majority of all the tasks set have been completed, however there are some minor parts, from each member of the team that have no been completed. These will be the top priority, and will likely be completed over the coming weekend. The larger tasks that have not been completed have been shared among the group members. 
+
+### Item 3 - Sprint 4
+
+It was decided that because Quang was at this meeting, Daisy will be the final scrum master. This was decided as she had the shortest sprint at the start of the development phase of the project.
+
+Daisy split the tasks by category, while also assigning the tasks to individual members. Daisy and Vanessa would focus on the creation of the game trailer, Vanessa and Quang would focus any remaining tasks and elements of the game, Daisy would focus on finalizing the website and Mia would focus on any remaining artwork required for the trailer, game or website.
+
+### Item 4 - Other Business 
+
+There will be no mid-week meeting this coming week.
+
+**Next Meeting Friday 5th March 2021, 10 am, Microsoft Teams**
