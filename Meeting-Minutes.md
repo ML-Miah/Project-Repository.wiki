@@ -769,5 +769,16 @@ The game demo (the beta version) has been embedded into the website. With this b
 
 **Next Meeting Wednesday 24th February 2021, 6 pm, Microsoft Teams**
 
+# Meeting 7 - Wednesday 24/2/21, 6 pm, Microsoft Teams
 
-# This page was contributed to by Vanessa, Daisy and Mia.
+## Attendees: Daisy, Mia, Vanessa
+
+### Item 1 - Beta Feedback
+
+All the suggestions from the beta feedback have been fully implemented, and tested by the group.
+
+### Item 2 - Work Pick Up
+
+Due to a member of the team not meeting their personal deadlines with a number of tasks Daisy and Vanessa took up the bulk to the tasks that are unfinished. Mia is to focus on the artwork and their is a large amount of artwork that needs to be completed.
+
+**Next Meeting Friday 26th February 2021, 10 am, Microsoft Teams 
