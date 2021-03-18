@@ -880,7 +880,9 @@ _1. Sprint 4 Progress_
 
 # Meeting 10 - Wednesday 10th March 2021, 6 pm, Microsoft Teams
 
-## Item 1 - Sprint 4 Progress
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Sprint 4 Progress
 
 The website is almost complete, it is currently only missing the final game trailer, final game demo and a few in game screenshots.
 
@@ -890,7 +892,7 @@ The game will be at a stage where game footage can be recorded by the next meeti
 
 All missing sprite artwork for the game will be completed and added to the game by Fridays meeting.
 
-## Item 2 - Next Meeting
+### Item 2 - Next Meeting
 
 _1. Sprint 4 Review_
 
@@ -900,7 +902,9 @@ _2. Post Production_
 
 # Meeting 11 - Friday 12th March 2021, 10 am, Microsoft Teams
 
-## Item 1 - Sprint 4 Review
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Sprint 4 Review
 
 The game just requires a few final touches and polishing for it to be complete and embedded within the website. The missing sprites have been created, and just need to be uploaded into the unity project and placed within the game. This will take place during the meeting, and should be finished before the meeting ends.
 
@@ -908,7 +912,7 @@ The trailer has been created and is fully embedded within the website.
 
 Apart from the game not being on the website, everything else is complete.
 
-## Item 2 - Post Production
+### Item 2 - Post Production
 
 During the coming week the group will have multiple meetings to ensure all testing is completed and added to the relevant pages of the wiki. The creation of closing kit will take place ensuring everything is in order to be uploaded to moodle by a member of the team.
 
@@ -920,8 +924,34 @@ Finally a presentation will be created discussing the production and post produc
 
 _1. Checking game and website compatibility_ 
 
-_2. Begin Creating presentation_
+_2. Discussion on closing kit_
 
-_3. Discussion on closing kit_
+
 
 **Next Meeting Tuesday 16th March 2021, 6 pm, Microsoft Teams**
+
+# Meeting 11 - Tuesday 16th March 2021, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Game & Website compatibility
+
+During this part of the meeting the game was exported and added to the website, with a brief run through making note of any changes that needed to be made to the game due to the set resolution of the box the game was placed in.
+
+There were some minor UI issues, most notably with title texts, this was quickly fixed and now there appears no issues with text being cut off from the users view.
+
+### Item 2 - Closing Kit
+
+From what we understand of the closing kit requiring the source files from each part of the project we have currently broken it down into sections:
+
+> *  Game - Unity Project file, containing all the scripts and assets used within the game. Unity game exported.
+> *  Website - All scripts used to create the website.
+> * Trailer - The adobe file, along with the exported version as well.
+> * Artwork - All source files for all artwork created.
+> * Music - We are currently unsure whether the source music files will need to be uploaded separately as they will be present in the Unity and trailer sources.
+
+### Item 3 - Next Meeting
+
+_1. Presentation_
+
+**Next Meeting Wednesday 17th March 2021, 6 pm, Microsoft Teams**
