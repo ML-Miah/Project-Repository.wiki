@@ -783,7 +783,7 @@ Due to a member of the team not meeting their personal deadlines with a number o
 
 **Next Meeting Friday 26th February 2021, 10 am, Microsoft Teams**
 
-# Meeting 7 - Friday 26/2/21, 10 am, Microsoft Teams
+# Meeting 8 - Friday 26/2/21, 10 am, Microsoft Teams
 
 ## Attendees: Daisy, Mia, Vanessa
 
@@ -808,3 +808,17 @@ Daisy split the tasks by category, while also assigning the tasks to individual 
 There will be no mid-week meeting this coming week.
 
 **Next Meeting Friday 5th March 2021, 10 am, Microsoft Teams**
+
+# Meeting 9 - Friday 5/3/21, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia, Vanessa
+
+### Item 1 - White Box Testing
+
+The group began looking at white box testing, after some discussion and research as to how the tests would be carried out and by who it was decided that Vanessa would focus on game testing, Daisy would focus on the website testing and Mia would assist with both sets of testing to ensure results carried out during these tests are accurate.
+
+Results for these tests can be found on the testing wiki page.
+
+Initial game tests show the game has a couple of minor bugs and issues which Vanessa in look into and see if there is a way to fix them. Deeper tests and double checking will continue to take place between meetings.
+
+**Next Meeting Wednesday 10th March 2021, 6 pm, Microsoft Teams**
