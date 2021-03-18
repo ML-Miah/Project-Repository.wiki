@@ -107,8 +107,7 @@ Tasks set for the Sprint (Sprint Backlog):
 > * Source and implement suitable fonts for the game titles and text boxes.
 > * Create the base for the website store.
 > * Source sound effects and music to be used within the game.
-> * Rename the assets button to a more user friendly name.
-> * Move the game demo button so it is more prominent.
+> * Beta of game (as place holder) to be embedded into website. 
 > * Create a scroll down button on the home page.
 
 **Developer - Vanessa:** Functional Requirements (User functions, Performance and Design) - Play game demo, Use and inspect items, interact with objects and character, code Performance is functional, No errors within the code.
@@ -118,6 +117,7 @@ Tasks set for the Sprint (Sprint Backlog):
 > * Create a safe code panel, with unlocking system.
 > * Begin building each area of the game world.
 > * Construct each items dialogue, name and inventory description.
+> * Create enemy movement and damage.
 > * Create health and game over system.
 
 **Developer - Quang:** Functional Requirements (User functions, Performance and Design) - Play game demo, code performance is functional and no errors within the code. 
@@ -134,7 +134,7 @@ The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vane
 
 **Artist - Mia:** 
 > * Artwork for many key items has been created. There are only a few left to create.
-> * Garden game enviroment has been created and added to the game.
+> * Garden game environment has been created and added to the game.
 > * Sprite sheets for the spirit flames and bats have been created. Zombies will be coming soon.
 > * Health UI artwork has been made and uploaded into Unity.
 
@@ -142,8 +142,7 @@ The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vane
 > * Title fonts have been added to the unity project. Text font has been added but is non-functional.
 > * Website store base has been created.
 > * All sound effects and music that will be used within the game have been added to the unity project.
-> * Assests button on the website has been changed to Artwork to be more user friendly.
-> * Game demo button has been made more prominent.
+> * Beta of game (as place holder) was successfully embedded into the website. Along with the beta video as a placeholder for the trailer.
 > * Scroll down button has been added to the home page, however the design aspect of it is not yet completed.
 
 **Developer - Vanessa:**
@@ -152,6 +151,7 @@ The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vane
 > * Safe system has been created, with a complete safe panel. Currently there is a bug where the item within the safe on deactivate even if it has already been picked up by the player. This will be fixed in the next sprint.
 > * All areas within the game have been built. There are some areas with place holder sprites as those item sprites have not been created yet.
 > * All items (including the ones with place holder sprites) have the relevant scripts, interaction and dialogue attached to them.
+> * Enemy movement (AI) and damage was created.
 > * Health and game over system has been created, including the implementation of the required UI.
 
 **Developer - Quang**
