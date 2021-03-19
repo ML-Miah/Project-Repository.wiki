@@ -98,7 +98,7 @@ Tasks set for the Sprint (Sprint Backlog):
 **Artist - Mia:** Functional Requirements (User Functions, User Interface) - Play Game, Use and inspect items in game, interact with rooms and characters and dark themes.
 
 > * Continue to create artwork for key game items.
-> * Create artwork for garden game environment - Floor and wall tiles.
+> * Create artwork for the garden game environment - Floor and wall tiles.
 > * Create sprite sheets from spirit flames, bats and zombies.
 > * Create health UI artwork.
 
@@ -107,7 +107,7 @@ Tasks set for the Sprint (Sprint Backlog):
 > * Source and implement suitable fonts for the game titles and text boxes.
 > * Create the base for the website store.
 > * Source sound effects and music to be used within the game.
-> * Beta of game (as place holder) to be embedded into website. 
+> * Beta of the game (as a place holder) to be embedded into the website. 
 > * Create a scroll down button on the home page.
 
 **Developer - Vanessa:** Functional Requirements (User functions, Performance and Design) - Play game demo, Use and inspect items, interact with objects and character, code Performance is functional, No errors within the code.
@@ -133,7 +133,7 @@ Tasks set for the Sprint (Sprint Backlog):
 The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vanessa.
 
 **Artist - Mia:** 
-> * Artwork for many key items has been created. There are only a few left to create.
+> * Artwork for many key items has been created. There are only a few left to complete.
 > * Garden game environment has been created and added to the game.
 > * Sprite sheets for the spirit flames and bats have been created. Zombies will be coming soon.
 > * Health UI artwork has been made and uploaded into Unity.
@@ -142,16 +142,16 @@ The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vane
 > * Title fonts have been added to the unity project. Text font has been added but is non-functional.
 > * Website store base has been created.
 > * All sound effects and music that will be used within the game have been added to the unity project.
-> * Beta of game (as place holder) was successfully embedded into the website. Along with the beta video as a placeholder for the trailer.
-> * Scroll down button has been added to the home page, however the design aspect of it is not yet completed.
+> * Beta of the game (as a place holder) was successfully embedded into the website, along with the beta video as a placeholder for the trailer.
+> * Scroll down button has been added to the home page. However, the design aspect of it is not yet completed.
 
 **Developer - Vanessa:**
-> * Inventory system has been completed.
+> * The inventory system has been completed.
 > * Locking and unlocking system has been coded, tested and will soon be fully implemented into the game level.
-> * Safe system has been created, with a complete safe panel. Currently there is a bug where the item within the safe on deactivate even if it has already been picked up by the player. This will be fixed in the next sprint.
+> * Safe system has been created, with a complete safe panel. Currently, there is a bug where the item within the safe will not deactivate even if it has already been picked up. 
 > * All areas within the game have been built. There are some areas with place holder sprites as those item sprites have not been created yet.
 > * All items (including the ones with place holder sprites) have the relevant scripts, interaction and dialogue attached to them.
-> * Enemy movement (AI) and damage was created.
+> * Enemy movement (AI) and damage were created.
 > * Health and game over system has been created, including the implementation of the required UI.
 
 **Developer - Quang**
@@ -163,7 +163,7 @@ The sprint review was held on 26/02/2021 and was attended by Daisy, Mia and Vane
 
 **Overall**
 
-Overall the majority of tasks set out for this sprint have been completed, and are at a high standard of quality. The majority of Must items from the artefact requirements list have been completed and some progress is being made on Should items (such as the website store). For the most part the team is communicating well and being realistic with what tasks they are able to complete. For the small amount of tasks that have no been completed, other team members, where possible, are going to (or have already) picked up the work to ensure its completion. 
+Overall, most tasks set out for this sprint have been completed and are at a high standard of quality. The majority of Must items from the artefact requirements list have been completed, and some progress is being made on Should items (such as the website store). For the most part, the team communicates well and is realistic with what tasks they can complete. For the small number of tasks that have no been completed, other team members, where possible, are going to (or have already) picked up the work to ensure its completion. 
 
 
 # Week 4
