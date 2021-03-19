@@ -1,4 +1,6 @@
-# Game - Testing - Vanessa
+# Game - Testing 
+
+### Completed by Vanessa
 
 ## Character Controls
 
@@ -22,7 +24,9 @@
 ![Safe Testing](https://snipboard.io/T35zOk.jpg)
 
 
-# Website - Testing - Daisy
+# Website - Testing
+
+### Completed by Vanessa
 
 ## HTML
 
