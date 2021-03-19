@@ -930,7 +930,7 @@ _2. Discussion on closing kit_
 
 **Next Meeting Tuesday 16th March 2021, 6 pm, Microsoft Teams**
 
-# Meeting 11 - Tuesday 16th March 2021, 10 am, Microsoft Teams
+# Meeting 12 - Tuesday 16th March 2021, 6 pm, Microsoft Teams
 
 ## Attendees: Daisy, Mia & Vanessa
 
@@ -955,3 +955,55 @@ From what we understand of the closing kit requiring the source files from each 
 _1. Presentation_
 
 **Next Meeting Wednesday 17th March 2021, 6 pm, Microsoft Teams**
+
+# Meeting 13 - Wednesday 17th March 2021, 6 pm, Microsoft Teams
+
+## Attendees: Daisy, Mia & Vanessa
+
+### Item 1 - Presentation
+
+A discussion was had on the information that needs to be present for the presentation. It was decided production and post production should be broken down into three categories: Game, Trailer and Website. This made the most sense rather than breaking it down by roles. This is due to many roles overlapping, into different parts of the project. While these discussions were happening, the beginnings of the presentation were being created on the google drive, allows us to work on it together live.
+
+Vanessa and Quang will cover all the information about the development of the game, how each member contributed individually and as a group. Vanessa and Quang were chosen for this as the game was their main focus.
+Daisy will cover the development of the website, again stating how different members of the group contributed. Daisy was chosen for this as the website was her main focus.
+Mia will discuss the trailer. Mia was chosen for this simply because her artwork is featured throughout all three parts of the artefact.
+
+When it comes to the presentation there are two plans in place. The first presenting with all team members present, the second is being prepared for a team member to be missing. It is important for us to prepare as a group for both possibilities.
+
+In the day between this meeting and the next (on Friday), everyone has agreed to have their slides for the presentation created and ready to be submitted. Doing so will ensure there is no last minute rushing or mistakes. There may be some edits to make on Friday as well depending on the feedback received. 
+
+### Item 2 - Next Meeting
+
+_1. Combining and uploading closing kit_ 
+
+_2. Presentation Feedback and edits_
+
+**Next Meeting Friday 19th March 2021, 10 am, Microsoft Teams**
+
+# Meeting 14 - Friday 19th March 2021, 10 am, Microsoft Teams
+
+## Attendees: Daisy, Mia and Vanessa
+
+### Item 1 - Combing Closing kit
+
+During this time we ensured everything required for the closing kit was present. 
+> * Game Source file
+> * Game Executable
+> * Art files
+> * Music files
+> * Website source code
+> * Website executable
+
+It was also decided that Daisy will be the uploaded as she has the original files for the website, trailer and most of the music.
+
+Mia and Vanessa uploaded their respective files into the google drive for easy download.
+
+### Item 2 - Presentation
+
+After receiving some feedback for the presentation the necessary edits and cuts were made.
+
+It is of vital importance that in the coming week the group rehearses the presentation and the demo play through to ensure that everything is clear, all the information is present and that we do not go over or too under time. 
+
+### Item 3 - Next Meeting
+
+This is the final meeting for this project, bar the rehearsals for the presentation. These rehearsals will not be recorded in the minutes.
